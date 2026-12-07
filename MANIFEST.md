@@ -2,25 +2,32 @@
 
 Generated from [casperwy.gov](https://www.casperwy.gov) via the site sitemaps and the [city council documents page](https://www.casperwy.gov/government/city_council/documents.php) (approved document storage redirect scope: `https://cms2.revize.com/revize/casperwy/`).
 
-- **Sitemaps fetched:** 1
+- **Sitemaps fetched:** 0
 - **Sitemap `<loc>` entries:** 691
-- **Direct document `<loc>` entries in sitemaps:** 287
-- **Sitemap HTML pages queued:** 290
-- **HTML pages scanned (sweep total / this run / remaining):** 5 / 1 / 285
-- **Unique Casper documents discovered:** 1515
-- **Archived documents:** 0 (0 bytes / 0.00 MiB)
-- **Needs follow-up run to finish sweep:** yes (max_seconds_reached (2700s))
-- **Archive run:** 2026-11-22T03:13:16+00:00
+- **Direct document `<loc>` entries in sitemaps:** 0
+- **Sitemap HTML pages queued:** 0
+- **HTML pages scanned (sweep total / this run / remaining):** 5 / 0 / 0
+- **Unique Casper documents discovered:** 1760
+- **Archived documents:** 5 (4,400,755 bytes / 4.20 MiB)
+- **Needs follow-up run to finish sweep:** yes (max_new_reached (5))
+- **Archive run:** 2026-12-07T02:15:38+00:00
 
 ## Summary
 
 | Status | Count |
 | --- | --- |
-| pending | 688 |
+| archived | 5 |
+| failed | 4 |
+| oversized | 1 |
+| pending | 923 |
 | robots_refused | 827 |
 
 ## Not archived
 
+- **failed** — http://cms2.revize.com/revize/casperwy/Casper%20Navigating%202055_Final%20Plan%2020250821.pdf
+  - reason: <urlopen error timed out>
+- **failed** — http://cms2.revize.com/revize/casperwy/Documents/Government/MPO/Past%20Project%20Index/Casper%20Complete%20Streets%20Plan%20and%20Policy%20Appendix.pdf
+  - reason: <urlopen error _ssl.c:994: The handshake operation timed out>
 - **robots_refused** — https://www.casperwy.gov/01-08-25 Special Work Session Minutes.pdf?t=202602051126110
   - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/01-08-25%20Special%20Work%20Session%20Minutes.pdf?t=202602051126110
 - **robots_refused** — https://www.casperwy.gov/01-13-26 Special Meeting Minutes.pdf?t=202602021428010
@@ -35,6 +42,164 @@ Generated from [casperwy.gov](https://www.casperwy.gov) via the site sitemaps an
   - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/12-30-25%20Special%20Council%20Meeting%20Agenda.pdf?t=202512261416410
 - **robots_refused** — https://www.casperwy.gov/12-30-25 Special Meeting Minutes.pdf?t=202602021427220
   - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/12-30-25%20Special%20Meeting%20Minutes.pdf?t=202602021427220
+- **oversized** — https://cms2.revize.com/revize/casperwy/2025%20Casper%20Police%20Department%20Annual%20Report.pdf?t=202602231233580&utm_source=chatgpt.com
+  - reason: file too large (streamed bytes: 56303083 > 52428800 bytes)
+- **failed** — https://cms2.revize.com/revize/casperwy/8.29.25%20IP.pdf
+  - reason: HTTP Error 404: NOT FOUND
+- **failed** — https://cms2.revize.com/revize/casperwy/9.5.25%20IP.pdf
+  - reason: HTTP Error 404: NOT FOUND
+- **pending** — https://cms2.revize.com/revize/casperwy/ARAJPB%20agendas%20and%20minutes/March%202026%20Minutes%20-%20signed.pdf
+  - reason: deferred (max_new_reached (5))
+- **pending** — https://cms2.revize.com/revize/casperwy/ARAJPB%20agendas%20and%20minutes/September%202025%20signed%20Minutes.pdf
+  - reason: deferred (max_new_reached (5))
+- **pending** — https://cms2.revize.com/revize/casperwy/behavioral-interviewing.pdf
+  - reason: deferred (max_new_reached (5))
+- **pending** — https://cms2.revize.com/revize/casperwy/Casper%20Fire-EMS%20Unifrom%20RFP%202026.pdf?t=202603191627480&t=202603191627480
+  - reason: deferred (max_new_reached (5))
+- **pending** — https://cms2.revize.com/revize/casperwy/CCPD%20Bylaws%2010.28.24.pdf
+  - reason: deferred (max_new_reached (5))
+- **pending** — https://cms2.revize.com/revize/casperwy/Civil%20Service%20Commission%20Minutes/Civil%20Service%20Commission%20Minutes%20August%206,%202025.pdf
+  - reason: deferred (max_new_reached (5))
+- **pending** — https://www.casperwy.gov/common/pages/DisplayFile.aspx?itemId=12940803
+  - reason: deferred (max_new_reached (5))
+- **pending** — https://www.casperwy.gov/common/pages/DownloadFileByUrl.aspx?key=q8wvIL13MxpByBgLCWf%2fq6gHfBDwagLt9ZLL%2fxE2cMPW3cf6j2vVz5uMjibUfqzOv%2bAf8Kqt1LSGUG1Gu8jJWPmfKrPgra3TI9av4lvKiShEd1PMPncbV77B2S6NBT9m3EtZdRbiBtIvJcvWjX6y4BtMOFftXALRFJ0I8j0CyYW9v1Qf0xSvkm%2f0xC3PXVGI4r9WfLYSJZ7%2bMXgsjK1Bgz9moQJ2QKZ%2fsxCk4Jb3GzD7vYt4
+  - reason: deferred (max_new_reached (5))
+- **pending** — https://cms2.revize.com/revize/casperwy/Community%20Development/Building%20Division/Annual%20Building%20Reports/2020%20Annual%20Building%20Report.pdf
+  - reason: deferred (max_new_reached (5))
+- **pending** — https://cms2.revize.com/revize/casperwy/Community%20Development/Building%20Division/Annual%20Building%20Reports/Annual%20Building%20Report%202023.pdf?t=202602021229580
+  - reason: deferred (max_new_reached (5))
+- **pending** — https://cms2.revize.com/revize/casperwy/Community%20Development/Building%20Division/Annual%20Building%20Reports/Annual%20Building%20Report%202025.pdf
+  - reason: deferred (max_new_reached (5))
+- **pending** — https://cms2.revize.com/revize/casperwy/Community%20Development/Building%20Division/Annual%20Building%20Reports/BUILDING%20DIVISION%202021%20End%20of%20Year.pdf
+  - reason: deferred (max_new_reached (5))
+- **pending** — https://cms2.revize.com/revize/casperwy/Community%20Development/Building%20Division/December%202025%20Monthly%20Building%20Report.pdf
+  - reason: deferred (max_new_reached (5))
+- **pending** — https://cms2.revize.com/revize/casperwy/Community%20Development/Building%20Division/July%202025%20Monthly%20Building%20Report.pdf
+  - reason: deferred (max_new_reached (5))
+- **pending** — https://cms2.revize.com/revize/casperwy/Community%20Development/Building%20Division/Monthly%20Building%20Reports/Building%20Report%20April%202026.pdf?t=202605051535020
+  - reason: deferred (max_new_reached (5))
+- **pending** — https://cms2.revize.com/revize/casperwy/Community%20Development/Building%20Division/Monthly%20Building%20Reports/Building%20Report%20February%202026.pdf
+  - reason: deferred (max_new_reached (5))
+- **pending** — https://cms2.revize.com/revize/casperwy/Community%20Development/Building%20Division/Monthly%20Building%20Reports/Building%20Report%20January%202026.pdf
+  - reason: deferred (max_new_reached (5))
+- **pending** — https://cms2.revize.com/revize/casperwy/Community%20Development/Building%20Division/Monthly%20Building%20Reports/Building%20Report%20June%202026.pdf
+  - reason: deferred (max_new_reached (5))
+- **pending** — https://cms2.revize.com/revize/casperwy/Community%20Development/Building%20Division/Monthly%20Building%20Reports/Building%20Report%20March%202026.pdf
+  - reason: deferred (max_new_reached (5))
+- **pending** — https://cms2.revize.com/revize/casperwy/Community%20Development/Building%20Division/Monthly%20Building%20Reports/Building%20Report%20May%202026.pdf
+  - reason: deferred (max_new_reached (5))
+- **pending** — https://cms2.revize.com/revize/casperwy/Community%20Development/License%20Applications/Contractor%20License%20Change%20Application%20Revised.pdf?t=202602061700030&t=202602061700030
+  - reason: deferred (max_new_reached (5))
+- **pending** — https://cms2.revize.com/revize/casperwy/Community%20Development/License%20Applications/Electrical%20Contractor%20License%20Information%20PDF.pdf?t=202602061654040&t=202602061654040
+  - reason: deferred (max_new_reached (5))
+- **pending** — https://cms2.revize.com/revize/casperwy/Community%20Development/License%20Applications/Electrical%20Contractor%20Revised%20Application%20Form.pdf?t=202602061655160&t=202602061655160
+  - reason: deferred (max_new_reached (5))
+- **pending** — https://cms2.revize.com/revize/casperwy/Community%20Development/License%20Applications/General%20Contractor%20Application%20Revised%20Cover%20Sheet%20(Current%20Fees).pdf
+  - reason: deferred (max_new_reached (5))
+- **pending** — https://cms2.revize.com/revize/casperwy/Community%20Development/License%20Applications/General%20Contractor%20Revised%20Application%20Form.pdf
+  - reason: deferred (max_new_reached (5))
+- **pending** — https://cms2.revize.com/revize/casperwy/Community%20Development/License%20Applications/Plumbing%20and%20Mechanical%20Revised%20Application%20Form.pdf
+  - reason: deferred (max_new_reached (5))
+- **pending** — https://cms2.revize.com/revize/casperwy/Community%20Development/License%20Applications/Plumbing%20and%20Mechanical%20Revised%20Cover%20Sheet%20(Current%20Fees).pdf
+  - reason: deferred (max_new_reached (5))
+- **pending** — https://cms2.revize.com/revize/casperwy/Community%20Development/License%20Applications/Reciprocal%20License%20Revised%20Application%20Form.pdf?t=202602061659040&t=202602061659040
+  - reason: deferred (max_new_reached (5))
+- **pending** — https://cms2.revize.com/revize/casperwy/Community%20Development/Licensed%20Contractos/Currently%20Licensed%20Contractors%20April%201,%202026.pdf
+  - reason: deferred (max_new_reached (5))
+- **pending** — https://cms2.revize.com/revize/casperwy/Community%20Development/Licensed%20Contractos/May%201,%202026%20Licensed%20Contractors.pdf
+  - reason: deferred (max_new_reached (5))
+- **pending** — https://cms2.revize.com/revize/casperwy/Community%20Development/Transit/Documents/Reduced%20Fare/LINK%20Registration%20Form%20-%20Fillable.pdf?t=202511181716220&t=202511181716220
+  - reason: deferred (max_new_reached (5))
+- **pending** — https://cms2.revize.com/revize/casperwy/Community%20Development/Transit/Documents/Reduced%20Fare/LINK%20Registration%20Form%20-%20PDF.pdf
+  - reason: deferred (max_new_reached (5))
+- **pending** — https://cms2.revize.com/revize/casperwy/Community%20Development/Transit/Press%20Release/General%20Press%20Release/Press%20Release-Fare%20Increase%20Effective%20October%201%202025.docx
+  - reason: deferred (max_new_reached (5))
+- **pending** — https://cms2.revize.com/revize/casperwy/Community%20Development/Transit/Press%20Release/Holiday%20Press%20Release/FINAL-%20Thanksgiving%20Holiday%20Casper%20Area%20Transit%202025%20Schedule.docx.pdf
+  - reason: deferred (max_new_reached (5))
+- **pending** — https://cms2.revize.com/revize/casperwy/CWRWS/Agendas/2025.07.15%20CWRWS%20JPB%20Agenda.pdf
+  - reason: deferred (max_new_reached (5))
+- **pending** — https://cms2.revize.com/revize/casperwy/CWRWS/Agendas/2025.08.19%20CWRWS%20JPB%20Agenda.pdf
+  - reason: deferred (max_new_reached (5))
+- **pending** — https://cms2.revize.com/revize/casperwy/CWRWS/Agendas/2025.10.21%20CWRWS%20JPB%20Agenda.pdf
+  - reason: deferred (max_new_reached (5))
+- **pending** — https://cms2.revize.com/revize/casperwy/CWRWS/Agendas/2025.12.16%20CWRWS%20JPB%20Agenda.pdf?t=202603311658430&t=202603311658430
+  - reason: deferred (max_new_reached (5))
+- **pending** — https://cms2.revize.com/revize/casperwy/CWRWS/Agendas/2026.02.17%20CWRWS%20JPB%20Agenda.pdf
+  - reason: deferred (max_new_reached (5))
+- **pending** — https://cms2.revize.com/revize/casperwy/CWRWS/Agendas/2026/2026.01.20%20CWRWS%20JPB%20Agenda.pdf?t=202603311701290&t=202603311701290
+  - reason: deferred (max_new_reached (5))
+- **pending** — https://cms2.revize.com/revize/casperwy/CWRWS/Agendas/2026/2026.03.17%20CWRWS%20JPB%20Agenda.pdf?t=202603311702100&t=202603311702100
+  - reason: deferred (max_new_reached (5))
+- **pending** — https://cms2.revize.com/revize/casperwy/CWRWS/Minutes/2023/20230117%20CWRWS%20JPB%20Minutes%20PDF.pdf
+  - reason: deferred (max_new_reached (5))
+- **pending** — https://cms2.revize.com/revize/casperwy/CWRWS/Minutes/2023/20230221%20CWRWS%20JPB%20Minutes%20PDF.pdf
+  - reason: deferred (max_new_reached (5))
+- **pending** — https://cms2.revize.com/revize/casperwy/CWRWS/Minutes/2023/20230321%20CWRWS%20JPB%20Minutes%20PDF.pdf
+  - reason: deferred (max_new_reached (5))
+- **pending** — https://cms2.revize.com/revize/casperwy/CWRWS/Minutes/2023/20230418%20CWRWS%20JPB%20Minutes%20PDF.pdf
+  - reason: deferred (max_new_reached (5))
+- **pending** — https://cms2.revize.com/revize/casperwy/CWRWS/Minutes/2023/20230516%20CWRWS%20JPB%20Minutes%20PDF.pdf?t=202604101836010&t=202604101836010
+  - reason: deferred (max_new_reached (5))
+- **pending** — https://cms2.revize.com/revize/casperwy/CWRWS/Minutes/2023/20230620%20CWRWS%20JPB%20Minutes%20PDF.pdf?t=202604101836460&t=202604101836460
+  - reason: deferred (max_new_reached (5))
+- **pending** — https://cms2.revize.com/revize/casperwy/CWRWS/Minutes/2023/20230718%20CWRWS%20JPB%20Minutes%20PDF.pdf
+  - reason: deferred (max_new_reached (5))
+- **pending** — https://cms2.revize.com/revize/casperwy/CWRWS/Minutes/2023/20230815%20CWRWS%20JPB%20Minutes%20PDF.pdf?t=202604101838000&t=202604101838000
+  - reason: deferred (max_new_reached (5))
+- **pending** — https://cms2.revize.com/revize/casperwy/CWRWS/Minutes/2023/20230919%20CWRWS%20JPB%20Minutes%20PDF.pdf?t=202604101838300&t=202604101838300
+  - reason: deferred (max_new_reached (5))
+- **pending** — https://cms2.revize.com/revize/casperwy/CWRWS/Minutes/2023/20231017%20CWRWS%20JPB%20Minutes%20PDF.pdf
+  - reason: deferred (max_new_reached (5))
+- **pending** — https://cms2.revize.com/revize/casperwy/CWRWS/Minutes/2023/20231114%20CWRWS%20JPB%20Minutes%20PDF.pdf
+  - reason: deferred (max_new_reached (5))
+- **pending** — https://cms2.revize.com/revize/casperwy/CWRWS/Minutes/2023/20231212%20CWRWS%20JPB%20Minutes%20PDF.pdf
+  - reason: deferred (max_new_reached (5))
+- **pending** — https://cms2.revize.com/revize/casperwy/CWRWS/Minutes/2024/20240116%20CWRWS%20JPB%20Minutes%20PDF.pdf
+  - reason: deferred (max_new_reached (5))
+- **pending** — https://cms2.revize.com/revize/casperwy/CWRWS/Minutes/2024/20240227%20CWRWS%20JPB%20Minutes%20PDF.pdf
+  - reason: deferred (max_new_reached (5))
+- **pending** — https://cms2.revize.com/revize/casperwy/CWRWS/Minutes/2024/20240319%20CWRWS%20JPB%20Minutes%20PDF.pdf
+  - reason: deferred (max_new_reached (5))
+- **pending** — https://cms2.revize.com/revize/casperwy/CWRWS/Minutes/2024/20240416%20CWRWS%20JPB%20Minutes%20PDF.pdf
+  - reason: deferred (max_new_reached (5))
+- **pending** — https://cms2.revize.com/revize/casperwy/CWRWS/Minutes/2024/20240521%20CWRWS%20JPB%20Minutes%20PDF.pdf?t=202604101824380&t=202604101824380
+  - reason: deferred (max_new_reached (5))
+- **pending** — https://cms2.revize.com/revize/casperwy/CWRWS/Minutes/2024/20240618%20CWRWS%20JPB%20Minutes%20PDF.pdf
+  - reason: deferred (max_new_reached (5))
+- **pending** — https://cms2.revize.com/revize/casperwy/CWRWS/Minutes/2024/20240820%20CWRWS%20JPB%20Minutes%20PDF.pdf
+  - reason: deferred (max_new_reached (5))
+- **pending** — https://cms2.revize.com/revize/casperwy/CWRWS/Minutes/2024/20240917%20CWRWS%20JPB%20Minutes%20PDF.pdf?t=202604101821300&t=202604101821300
+  - reason: deferred (max_new_reached (5))
+- **pending** — https://cms2.revize.com/revize/casperwy/CWRWS/Minutes/2024/20241015%20CWRWS%20JPB%20Minutes%20PDF.pdf
+  - reason: deferred (max_new_reached (5))
+- **pending** — https://cms2.revize.com/revize/casperwy/CWRWS/Minutes/2024/20241217%20CWRWS%20JPB%20Minutes%20PDF.pdf
+  - reason: deferred (max_new_reached (5))
+- **pending** — https://cms2.revize.com/revize/casperwy/CWRWS/Minutes/2025/2025.05.20%20CWRWS%20JPB%20Minutes%20PDF.pdf
+  - reason: deferred (max_new_reached (5))
+- **pending** — https://cms2.revize.com/revize/casperwy/CWRWS/Minutes/2025/2025.07.15%20CWRWS%20JPB%20Minutes.pdf
+  - reason: deferred (max_new_reached (5))
+- **pending** — https://cms2.revize.com/revize/casperwy/CWRWS/Minutes/2025/2025.09.16%20CWRWS%20JBP%20Minutes.pdf
+  - reason: deferred (max_new_reached (5))
+- **pending** — https://cms2.revize.com/revize/casperwy/CWRWS/Minutes/2025/2025.10.21%20CWRWS%20JPB%20Minutes.pdf
+  - reason: deferred (max_new_reached (5))
+- **pending** — https://cms2.revize.com/revize/casperwy/CWRWS/Minutes/2025/2025.11.18%20CWRWS%20JPB%20Minutes.pdf
+  - reason: deferred (max_new_reached (5))
+- **pending** — https://cms2.revize.com/revize/casperwy/CWRWS/Minutes/2025/20250121%20CWRWS%20JPB%20Minutes%20PDF.pdf
+  - reason: deferred (max_new_reached (5))
+- **pending** — https://cms2.revize.com/revize/casperwy/CWRWS/Minutes/2025/20250218%20CWRWS%20JPB%20Minutes%20PDF.pdf?t=202604101818110&t=202604101818110
+  - reason: deferred (max_new_reached (5))
+- **pending** — https://cms2.revize.com/revize/casperwy/CWRWS/Minutes/2025/20250318%20CWRWS%20JPB%20Minutes%20PDF.pdf?t=202604101817010&t=202604101817010
+  - reason: deferred (max_new_reached (5))
+- **pending** — https://cms2.revize.com/revize/casperwy/CWRWS/Minutes/2025/20250415%20CWRWS%20JPB%20Minutes%20PDF.pdf
+  - reason: deferred (max_new_reached (5))
+- **pending** — https://cms2.revize.com/revize/casperwy/CWRWS/Minutes/2026/2025.06.17%20CWRWS%20JPB%20Minutes.pdf
+  - reason: deferred (max_new_reached (5))
+- **pending** — https://cms2.revize.com/revize/casperwy/CWRWS/Minutes/2026/2026.02.17%20CWRWS%20JPB%20Minutes.pdf?t=202603311722460&t=202603311722460
+  - reason: deferred (max_new_reached (5))
+- **pending** — https://cms2.revize.com/revize/casperwy/Documents/Business/Bids/2026%20Holiday%20Square%20RFP%20Combined.pdf
+  - reason: deferred (max_new_reached (5))
+- **pending** — https://cms2.revize.com/revize/casperwy/Documents/Business/Bids/Confined%20Space%20Prop%20RFP.pdf
+  - reason: deferred (max_new_reached (5))
 - **robots_refused** — https://www.casperwy.gov/Documents/Business/Bids/One (1) New 53' Box Van Trailer.docx?t=202508180936090
   - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Business/Bids/One%20(1)%20New%2053'%20Box%20Van%20Trailer.docx?t=202508180936090
 - **robots_refused** — https://www.casperwy.gov/Documents/Business/Bids/One (1) New Compact Pickup Truck.doc?t=202508180936090
@@ -43,6 +208,8 @@ Generated from [casperwy.gov](https://www.casperwy.gov) via the site sitemaps an
   - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Business/Bids/One%20(1)%20New%20One-Ton%20Crew%20Cab%20Pickup%20Truck.docx?t=202508261044040
 - **robots_refused** — https://www.casperwy.gov/Documents/Business/Bids/One (1) New Rear-Loading, 20 yard, Sanitation Truck.docx?t=202508180936090
   - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Business/Bids/One%20(1)%20New%20Rear-Loading,%2020%20yard,%20Sanitation%20Truck.docx?t=202508180936090
+- **pending** — https://cms2.revize.com/revize/casperwy/Documents/Business/Bids/Public%20Hearing%20Notice%20-%20CDBG%20-%20August%202025.pdf
+  - reason: deferred (max_new_reached (5))
 - **robots_refused** — https://www.casperwy.gov/Documents/Business/Bids/RFP Tree Lighting Services 2025.pdf?t=202508221259500
   - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Business/Bids/RFP%20Tree%20Lighting%20Services%202025.pdf?t=202508221259500
 - **robots_refused** — https://www.casperwy.gov/Documents/Business/Bids/Six (6) New 19,000 lb. Portable Lifts.doc?t=202508180936120
@@ -51,6 +218,8 @@ Generated from [casperwy.gov](https://www.casperwy.gov) via the site sitemaps an
   - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Business/Bids/TRIB%20AD%20FOR%20Homax%20Oil%20Sales.rtf?t=202508180936140
 - **robots_refused** — https://www.casperwy.gov/Documents/Business/Bids/TRIB AD FOR JJM HYT CPR Hospitality.rtf?t=202508180936140
   - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Business/Bids/TRIB%20AD%20FOR%20JJM%20HYT%20CPR%20Hospitality.rtf?t=202508180936140
+- **pending** — https://cms2.revize.com/revize/casperwy/Documents/Business/Bids/Two%20(2)%20New%20Front%20Loading,%2040%20yard,%20Sanitation%20Truck.doc
+  - reason: deferred (max_new_reached (5))
 - **robots_refused** — https://www.casperwy.gov/Documents/Business/Bids/Two (2) New Front-Loading Sanitation Trucks.docx?t=202508180936140
   - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Business/Bids/Two%20(2)%20New%20Front-Loading%20Sanitation%20Trucks.docx?t=202508180936140
 - **robots_refused** — https://www.casperwy.gov/Documents/Business/Bids/Two (2) New Side-Loading, 27 yard, Sanitation Trucks.docx?t=202508180936140
@@ -59,6 +228,70 @@ Generated from [casperwy.gov](https://www.casperwy.gov) via the site sitemaps an
   - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Business/Fee%20Schedules/Resolution%20No.%2017-220%20Community%20Development%20Fee%20Schedule.pdf?t=202508180936110
 - **robots_refused** — https://www.casperwy.gov/Documents/Business/Fee Schedules/Resolution No. 18-96 Wireless Communications Facilities Application Fees.pdf?t=202508180936110
   - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Business/Fee%20Schedules/Resolution%20No.%2018-96%20Wireless%20Communications%20Facilities%20Application%20Fees.pdf?t=202508180936110
+- **pending** — https://cms2.revize.com/revize/casperwy/Documents/Community/%20Fire-EMS/Training/DrillTowerSpotlight.pdf
+  - reason: deferred (max_new_reached (5))
+- **pending** — https://cms2.revize.com/revize/casperwy/Documents/Community/%20Fire-EMS/Training/HazmatEquipmentSpotlightPID2011.pdf
+  - reason: deferred (max_new_reached (5))
+- **pending** — https://cms2.revize.com/revize/casperwy/Documents/Community/Environment%20and%20Waste/Platte%20River%20Revival/Study%20and%20Design%20North%20Platte%20River%20Restoration/2016-Robertson-Annual%20Monitoring%20Report%20for%20the%20North%20Platte%20River%20Restoration%20Project.pdf
+  - reason: deferred (max_new_reached (5))
+- **pending** — https://cms2.revize.com/revize/casperwy/Documents/Community/Environment%20and%20Waste/Platte%20River%20Revival/Study%20and%20Design%20North%20Platte%20River%20Restoration/As-Built%20Drawings%20-%20NPRR%201st%20Street%20Reach%20-%202019-2020.pdf
+  - reason: deferred (max_new_reached (5))
+- **pending** — https://cms2.revize.com/revize/casperwy/Documents/Community/Environment%20and%20Waste/Platte%20River%20Revival/Study%20and%20Design%20North%20Platte%20River%20Restoration/Citizen%20Science%20RussianOlive-QAQC_RPT%202018.pdf
+  - reason: deferred (max_new_reached (5))
+- **pending** — https://cms2.revize.com/revize/casperwy/Documents/Community/Environment%20and%20Waste/Platte%20River%20Revival/Study%20and%20Design%20North%20Platte%20River%20Restoration/Field_Observations_N_Platte-Knife%20River%20Reach.pdf
+  - reason: deferred (max_new_reached (5))
+- **pending** — https://cms2.revize.com/revize/casperwy/Documents/Community/Environment%20and%20Waste/Platte%20River%20Revival/Study%20and%20Design%20North%20Platte%20River%20Restoration/Monitoring%20report%20-%20Morad%20-%20year3_2018.pdf?t=202508180936080
+  - reason: deferred (max_new_reached (5))
+- **pending** — https://cms2.revize.com/revize/casperwy/Documents/Community/Environment%20and%20Waste/Platte%20River%20Revival/Study%20and%20Design%20North%20Platte%20River%20Restoration/Morad_Park_As_Built_signed.pdf
+  - reason: deferred (max_new_reached (5))
+- **pending** — https://cms2.revize.com/revize/casperwy/Documents/Community/Environment%20and%20Waste/Platte%20River%20Revival/Study%20and%20Design%20North%20Platte%20River%20Restoration/North%20Casper%20and%20Knife%20River%20Gantt%20Table.xlsx
+  - reason: deferred (max_new_reached (5))
+- **pending** — https://cms2.revize.com/revize/casperwy/Documents/Community/Environment%20and%20Waste/Platte%20River%20Revival/Study%20and%20Design%20North%20Platte%20River%20Restoration/North%20Platte%20Master%20Plan_FINAL%2005-27-2012_llb_ra%20FULL%20(1).pdf
+  - reason: deferred (max_new_reached (5))
+- **pending** — https://cms2.revize.com/revize/casperwy/Documents/Community/Environment%20and%20Waste/Platte%20River%20Revival/Study%20and%20Design%20North%20Platte%20River%20Restoration/North%20Platte%20River%20Restoration%20Cultural%20Evaluation_SWCA%20(1)%20(1).docx
+  - reason: deferred (max_new_reached (5))
+- **pending** — https://cms2.revize.com/revize/casperwy/Documents/Community/Environment%20and%20Waste/Platte%20River%20Revival/Study%20and%20Design%20North%20Platte%20River%20Restoration/North%20Platte%20River%20Restoration%20WY%20Blvd-WTP%20Reach%20As-Builts%20(2).pdf
+  - reason: deferred (max_new_reached (5))
+- **pending** — https://cms2.revize.com/revize/casperwy/Documents/Community/Environment%20and%20Waste/Platte%20River%20Revival/Study%20and%20Design%20North%20Platte%20River%20Restoration/NPlatte_River_Existing_Erosion_Rates.pdf
+  - reason: deferred (max_new_reached (5))
+- **pending** — https://cms2.revize.com/revize/casperwy/Documents/Community/Environment%20and%20Waste/Platte%20River%20Revival/Study%20and%20Design%20North%20Platte%20River%20Restoration/Proposed%20Habitat%20Connectivity%20map.pdf
+  - reason: deferred (max_new_reached (5))
+- **pending** — https://cms2.revize.com/revize/casperwy/Documents/Community/Environment%20and%20Waste/Platte%20River%20Revival/Study%20and%20Design%20North%20Platte%20River%20Restoration/TM1_VegSoils_PrelimResults_20221219.pdf
+  - reason: deferred (max_new_reached (5))
+- **pending** — https://cms2.revize.com/revize/casperwy/Documents/Community/Environment%20and%20Waste/Platte%20River%20Revival/WWNRT%20Closeout%20Report/2016-Robertson-Annual%20Monitoring%20Report%20for%20the%20North%20Platte%20River%20Restoration%20Project.pdf
+  - reason: deferred (max_new_reached (5))
+- **pending** — https://cms2.revize.com/revize/casperwy/Documents/Community/Environment%20and%20Waste/Platte%20River%20Revival/WWNRT%20Closeout%20Report/2022_yr-1_NPFST_SQT_Report%20SMALLER.pdf
+  - reason: deferred (max_new_reached (5))
+- **pending** — https://cms2.revize.com/revize/casperwy/Documents/Community/Environment%20and%20Waste/Platte%20River%20Revival/WWNRT%20Closeout%20Report/Monitoring%20report%20-%20Morad%20-%20year3_2018.pdf
+  - reason: deferred (max_new_reached (5))
+- **pending** — https://cms2.revize.com/revize/casperwy/Documents/Community/Environment%20and%20Waste/Platte%20River%20Revival/WWNRT%20Closeout%20Report/Monitoring%20report%20-%20Wy%20Blvd%20Water%20Trt%20-%20year3%20-%202019.pdf
+  - reason: deferred (max_new_reached (5))
+- **pending** — https://cms2.revize.com/revize/casperwy/Documents/Community/Highland%20Cemetery/Decorations%20Policy/Highland%20Cemetery%20Rules%20and%20Regulations.pdf
+  - reason: deferred (max_new_reached (5))
+- **pending** — https://cms2.revize.com/revize/casperwy/Documents/Community/Metro%20Animal%20Services/File%20A%20Complaint/cpd_complaint.pdf
+  - reason: deferred (max_new_reached (5))
+- **pending** — https://cms2.revize.com/revize/casperwy/Documents/Community/Police/Employment/Police%20Officer%20Jobs/Current%20Hiring%20Process/behavioral-interviewing.pdf
+  - reason: deferred (max_new_reached (5))
+- **pending** — https://cms2.revize.com/revize/casperwy/Documents/Community/Police/Employment/Police%20Officer%20Jobs/Female-PT-Numbers-1.pdf
+  - reason: deferred (max_new_reached (5))
+- **pending** — https://cms2.revize.com/revize/casperwy/Documents/Community/Police/Employment/Police%20Officer%20Jobs/Male-PT-Numbers.pdf
+  - reason: deferred (max_new_reached (5))
+- **pending** — https://cms2.revize.com/revize/casperwy/Documents/Community/Urban%20Renewal/2002%20Casper%20Urban%20Renewal%20Plan%20-%20No%20Appendix.pdf
+  - reason: deferred (max_new_reached (5))
+- **pending** — https://cms2.revize.com/revize/casperwy/Documents/Community/Urban%20Renewal/AdoptedMasterPlan_Sept07.pdf
+  - reason: deferred (max_new_reached (5))
+- **pending** — https://cms2.revize.com/revize/casperwy/Documents/Community/Urban%20Renewal/Final%20Land%20Use%20Plan_2016.pdf
+  - reason: deferred (max_new_reached (5))
+- **pending** — https://cms2.revize.com/revize/casperwy/Documents/Community/Urban%20Renewal/OYD%20Marketing%20Book.pdf
+  - reason: deferred (max_new_reached (5))
+- **pending** — https://cms2.revize.com/revize/casperwy/Documents/Explore/Fort%20Caspar%20Museum/Membership/2017%20New%20Logo%20Membership%20Brochure.pdf
+  - reason: deferred (max_new_reached (5))
+- **pending** — https://cms2.revize.com/revize/casperwy/Documents/Explore/Parks%20and%20Trails/Fees%20and%20Policies/HANDOUT%20Band%20Shell%20Rules%2004-2025.pdf
+  - reason: deferred (max_new_reached (5))
+- **pending** — https://cms2.revize.com/revize/casperwy/Documents/Explore/Parks%20and%20Trails/Marion%20Kreiner/ARC%20concepts.pdf?t=202509101531220&t=202509101531220
+  - reason: deferred (max_new_reached (5))
+- **pending** — https://cms2.revize.com/revize/casperwy/Documents/Explore/Parks%20and%20Trails/Support/Resolution%20No.%2019-195%20Donations,%20Memorials,%20and%20Sponsorship%20Contributions.pdf
+  - reason: deferred (max_new_reached (5))
 - **robots_refused** — https://www.casperwy.gov/Documents/Government/Boards and Commissions/Casper Historic Preservation Commission/HistoricalWalkingTour_03-19-2024.pdf
   - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/Boards%20and%20Commissions/Casper%20Historic%20Preservation%20Commission/HistoricalWalkingTour_03-19-2024.pdf
 - **robots_refused** — https://www.casperwy.gov/Documents/Government/Boards and Commissions/Casper Historic Preservation Commission/Monuments & Markers Tour.pdf
@@ -79,8 +312,12 @@ Generated from [casperwy.gov](https://www.casperwy.gov) via the site sitemaps an
   - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/Boards%20and%20Commissions/LGBTQ%20Advisory%20Committee/Copy%20of%20NDO%20Flyers%20Print.pdf%20(%20Flyer%20(5.5%20x%208.5))-5.pdf?t=202508180936030
 - **robots_refused** — https://www.casperwy.gov/Documents/Government/Boards and Commissions/LGBTQ Advisory Committee/Non-Discrimination Policies.pdf?t=202508180936090
   - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/Boards%20and%20Commissions/LGBTQ%20Advisory%20Committee/Non-Discrimination%20Policies.pdf?t=202508180936090
+- **pending** — https://cms2.revize.com/revize/casperwy/Documents/Government/Boards%20and%20Commissions/LGBTQ%20Advisory%20Committee/Police%20Anti-Bias%20Training%20and%20Mental%20Health%20Resources.pdf
+  - reason: deferred (max_new_reached (5))
 - **robots_refused** — https://www.casperwy.gov/Documents/Government/Boards and Commissions/Planning and Zoning Commission/2025/2025 P and Z Meetings.pdf?t=202508180935570
   - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/Boards%20and%20Commissions/Planning%20and%20Zoning%20Commission/2025/2025%20P%20and%20Z%20Meetings.pdf?t=202508180935570
+- **pending** — https://cms2.revize.com/revize/casperwy/Documents/Government/Boards%20and%20Commissions/Planning%20and%20Zoning%20Commission/2026/2026%20P%20and%20Z%20Meetings.docx
+  - reason: deferred (max_new_reached (5))
 - **robots_refused** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/2021/Agendas/01-05-21 Agenda.pdf?t=202508180935490
   - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/City%20Council/Agendas%20and%20Minutes/2021/Agendas/01-05-21%20Agenda.pdf?t=202508180935490
 - **robots_refused** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/2021/Agendas/01-19-21 Agenda.pdf?t=202508180935500
@@ -1761,6 +1998,8 @@ Generated from [casperwy.gov](https://www.casperwy.gov) via the site sitemaps an
   - reason: deferred (max_seconds_reached (2700s))
 - **pending** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Pre Meetings/2026/Packet/3-3-2026 Pre-Meeting Packet.pdf?t=202602271652090
   - reason: deferred (max_seconds_reached (2700s))
+- **pending** — https://cms2.revize.com/revize/casperwy/Documents/Government/City%20Council/Agendas%20and%20Minutes/Pre%20Meetings/Pre-meeting-%20East%207th%20Street%20-%20resized.pdf
+  - reason: deferred (max_new_reached (5))
 - **pending** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2021/Agendas/01-12-20 Work Session Agenda.pdf?t=202508180935500
   - reason: deferred (max_seconds_reached (2700s))
 - **pending** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2021/Agendas/01-26-20 Work Session Agenda.pdf?t=202508180935500
@@ -2525,6 +2764,8 @@ Generated from [casperwy.gov](https://www.casperwy.gov) via the site sitemaps an
   - reason: requeued under approved https://cms2.revize.com/revize/casperwy/ redirect rule
 - **pending** — https://www.casperwy.gov/Documents/Government/City Council/Documents/FY26 Council Priorities.pdf?t=202508180936050
   - reason: requeued under approved https://cms2.revize.com/revize/casperwy/ redirect rule
+- **pending** — https://cms2.revize.com/revize/casperwy/Documents/Government/City%20Council/Elections/Municipal_Offices_Application_for_Nomination_by_Primary%20(2).pdf
+  - reason: deferred (max_new_reached (5))
 - **pending** — https://www.casperwy.gov/Documents/Government/City Council/Gaming Location Survey.pdf?t=202609141130230
   - reason: requeued under approved https://cms2.revize.com/revize/casperwy/ redirect rule
 - **pending** — https://www.casperwy.gov/Documents/Government/City Council/Proclamations/Proclamation Example A (Arbor Day) 2023.pdf
@@ -2697,10 +2938,16 @@ Generated from [casperwy.gov](https://www.casperwy.gov) via the site sitemaps an
   - reason: requeued under approved https://cms2.revize.com/revize/casperwy/ redirect rule
 - **pending** — https://www.casperwy.gov/Documents/Government/Finance/CAPITAL BOOK - FY 2026 - WORK SESSION - 25 03 04.pdf?t=202508180936010
   - reason: requeued under approved https://cms2.revize.com/revize/casperwy/ redirect rule
+- **pending** — https://cms2.revize.com/revize/casperwy/Documents/Government/Finance/Current%20Budget%20Year/FY%202027%20City%20of%20Casper%20Adopted%20Budget.pdf?t=202609111747070
+  - reason: deferred (max_new_reached (5))
+- **pending** — https://cms2.revize.com/revize/casperwy/Documents/Government/Finance/Current%20Budget%20Year/FY2026%20Adopted%20Budget.pdf
+  - reason: deferred (max_new_reached (5))
 - **pending** — https://www.casperwy.gov/Documents/Government/Finance/Current Budget Year/FY25 Budget Adopted.pdf
   - reason: requeued under approved https://cms2.revize.com/revize/casperwy/ redirect rule
 - **pending** — https://www.casperwy.gov/Documents/Government/Finance/Fiscal Year 2024 Casper ACFR.pdf?t=202508180936050
   - reason: requeued under approved https://cms2.revize.com/revize/casperwy/ redirect rule
+- **pending** — https://cms2.revize.com/revize/casperwy/Documents/Government/Finance/Fiscal%20Year%202025%20Casper%20ACFR.pdf?t=202603131402130&t=202603131402130
+  - reason: deferred (max_new_reached (5))
 - **pending** — https://www.casperwy.gov/Documents/Government/Finance/Five Year Capital Improvement Plan/Capital Book - Adopted - FY25 - 24 07 22.pdf?t=202508180936010
   - reason: requeued under approved https://cms2.revize.com/revize/casperwy/ redirect rule
 - **pending** — https://www.casperwy.gov/Documents/Government/Finance/Five Year Capital Improvement Plan/CAPITAL BOOK - FY 2026 - WORK SESSION - 25 03 04.pdf?t=202508180936010
@@ -2711,6 +2958,8 @@ Generated from [casperwy.gov](https://www.casperwy.gov) via the site sitemaps an
   - reason: requeued under approved https://cms2.revize.com/revize/casperwy/ redirect rule
 - **pending** — https://www.casperwy.gov/Documents/Government/Finance/Monthly Financial Reports/August 2024 Financial Report.pdf?t=202508180936000
   - reason: requeued under approved https://cms2.revize.com/revize/casperwy/ redirect rule
+- **pending** — https://cms2.revize.com/revize/casperwy/Documents/Government/Finance/Monthly%20Financial%20Reports/August%202025%20Financial%20Report.pdf
+  - reason: deferred (max_new_reached (5))
 - **pending** — https://www.casperwy.gov/Documents/Government/Finance/Monthly Financial Reports/Council Financial Reports_Dec 2024.pdf?t=202508180936030
   - reason: requeued under approved https://cms2.revize.com/revize/casperwy/ redirect rule
 - **pending** — https://www.casperwy.gov/Documents/Government/Finance/Monthly Financial Reports/Council Financial Reports_Working2-May2025.pdf?t=202508180936030
@@ -2721,12 +2970,16 @@ Generated from [casperwy.gov](https://www.casperwy.gov) via the site sitemaps an
   - reason: requeued under approved https://cms2.revize.com/revize/casperwy/ redirect rule
 - **pending** — https://www.casperwy.gov/Documents/Government/Finance/Monthly Financial Reports/July 2024 - Financial Report.pdf?t=202508180936070
   - reason: requeued under approved https://cms2.revize.com/revize/casperwy/ redirect rule
+- **pending** — https://cms2.revize.com/revize/casperwy/Documents/Government/Finance/Monthly%20Financial%20Reports/July%202025-%20Financial%20Report.pdf
+  - reason: deferred (max_new_reached (5))
 - **pending** — https://www.casperwy.gov/Documents/Government/Finance/Monthly Financial Reports/March 2025 Financial Report.pdf?t=202508180936070
   - reason: requeued under approved https://cms2.revize.com/revize/casperwy/ redirect rule
 - **pending** — https://www.casperwy.gov/Documents/Government/Finance/Monthly Financial Reports/November 2024 Financial Reports.pdf?t=202508180936090
   - reason: requeued under approved https://cms2.revize.com/revize/casperwy/ redirect rule
 - **pending** — https://www.casperwy.gov/Documents/Government/Finance/Monthly Financial Reports/October 2024 Financial Reports.pdf?t=202508180936090
   - reason: requeued under approved https://cms2.revize.com/revize/casperwy/ redirect rule
+- **pending** — https://cms2.revize.com/revize/casperwy/Documents/Government/Finance/Monthly%20Financial%20Reports/October%202025%20Financial%20Report.pdf
+  - reason: deferred (max_new_reached (5))
 - **pending** — https://www.casperwy.gov/Documents/Government/Finance/Monthly Financial Reports/September 2024 Financial Report.pdf?t=202508180936120
   - reason: requeued under approved https://cms2.revize.com/revize/casperwy/ redirect rule
 - **pending** — https://www.casperwy.gov/Documents/Government/Finance/Previous Years Financial Documents/2020 City of Casper Audited Financial Statements.pdf?t=202508180935570
@@ -2771,6 +3024,8 @@ Generated from [casperwy.gov](https://www.casperwy.gov) via the site sitemaps an
   - reason: requeued under approved https://cms2.revize.com/revize/casperwy/ redirect rule
 - **pending** — https://www.casperwy.gov/Documents/Government/Finance/Previous Years Financial Documents/September 2023 - Financial Report.pdf?t=202508180936120
   - reason: requeued under approved https://cms2.revize.com/revize/casperwy/ redirect rule
+- **pending** — https://cms2.revize.com/revize/casperwy/Documents/Government/Finance/TRIB%20AD%20FOR%20BREEZY%20BBQ.rtf
+  - reason: deferred (max_new_reached (5))
 - **pending** — https://www.casperwy.gov/Documents/Government/Human Resources/Job Seekers/How do I apply sign up for job alerts.pdf?t=202508180936060
   - reason: requeued under approved https://cms2.revize.com/revize/casperwy/ redirect rule
 - **pending** — https://www.casperwy.gov/Documents/Government/Human Resources/Job Seekers/How to apply for a job.pdf?t=202508180936060
@@ -2825,6 +3080,8 @@ Generated from [casperwy.gov](https://www.casperwy.gov) via the site sitemaps an
   - reason: requeued under approved https://cms2.revize.com/revize/casperwy/ redirect rule
 - **pending** — https://www.casperwy.gov/Documents/Government/MPO/Governing Documents/Casper Area 2021 PPP Combined Reduced.pdf?t=202508180936010
   - reason: requeued under approved https://cms2.revize.com/revize/casperwy/ redirect rule
+- **pending** — https://cms2.revize.com/revize/casperwy/Documents/Government/MPO/Governing%20Documents/Casper%20Navigating%202055_Final%20Plan%2020250821.pdf
+  - reason: deferred (max_new_reached (5))
 - **pending** — https://www.casperwy.gov/Documents/Government/MPO/Governing Documents/FT24047 FAIN letter.pdf?t=202508180936050
   - reason: requeued under approved https://cms2.revize.com/revize/casperwy/ redirect rule
 - **pending** — https://www.casperwy.gov/Documents/Government/MPO/Governing Documents/FY24 - FY27 MTIP Casper Area MPO final signed2.pdf?t=202508180936050
@@ -2877,6 +3134,8 @@ Generated from [casperwy.gov](https://www.casperwy.gov) via the site sitemaps an
   - reason: requeued under approved https://cms2.revize.com/revize/casperwy/ redirect rule
 - **pending** — https://www.casperwy.gov/Documents/Government/MPO/Past Project Index/Antelope Drive and Salt Creek Highway Access Study and Plan Final.pdf?t=202508180935590
   - reason: requeued under approved https://cms2.revize.com/revize/casperwy/ redirect rule
+- **pending** — https://cms2.revize.com/revize/casperwy/Documents/Government/MPO/Past%20Project%20Index/app_RobertsonRd_Corridor_2025-Nov.pdf
+  - reason: deferred (max_new_reached (5))
 - **pending** — https://www.casperwy.gov/Documents/Government/MPO/Past Project Index/Bar Nunn Interchange Feasibility Study.pdf?t=202508180936000
   - reason: requeued under approved https://cms2.revize.com/revize/casperwy/ redirect rule
 - **pending** — https://www.casperwy.gov/Documents/Government/MPO/Past Project Index/Bar Nunn Traffic Study - Draft Report.pdf?t=202508180936000
@@ -2939,6 +3198,8 @@ Generated from [casperwy.gov](https://www.casperwy.gov) via the site sitemaps an
   - reason: requeued under approved https://cms2.revize.com/revize/casperwy/ redirect rule
 - **pending** — https://www.casperwy.gov/Documents/Government/MPO/Past Project Index/Public Participation Plan FINAL.pdf?t=202508180936110
   - reason: requeued under approved https://cms2.revize.com/revize/casperwy/ redirect rule
+- **pending** — https://cms2.revize.com/revize/casperwy/Documents/Government/MPO/Past%20Project%20Index/rep_RobertsonRd_Corridor_2025-Nov.pdf?t=202602041123590&t=202602041123590
+  - reason: deferred (max_new_reached (5))
 - **pending** — https://www.casperwy.gov/Documents/Government/MPO/Past Project Index/rep_w-app_Western_Gateway_Corridor_2023-0715.pdf?t=202508180936110
   - reason: requeued under approved https://cms2.revize.com/revize/casperwy/ redirect rule
 - **pending** — https://www.casperwy.gov/Documents/Government/MPO/Past Project Index/Salt Creek Report.pdf?t=202508180936120
@@ -2969,6 +3230,12 @@ Generated from [casperwy.gov](https://www.casperwy.gov) via the site sitemaps an
   - reason: requeued under approved https://cms2.revize.com/revize/casperwy/ redirect rule
 - **pending** — https://www.casperwy.gov/Documents/Government/MPO/Public Comment/Casper Navigating 2055_Final Plan FOR REVIEW 20250714.pdf?t=202508180936010
   - reason: requeued under approved https://cms2.revize.com/revize/casperwy/ redirect rule
+- **pending** — https://cms2.revize.com/revize/casperwy/Documents/Government/MPO/RFPs/Amoco%20Road%20Study%20web%20post.pdf
+  - reason: deferred (max_new_reached (5))
+- **pending** — https://cms2.revize.com/revize/casperwy/Documents/Government/MPO/RFPs/RFP%2026-02%20Transit%20Route%20and%20Schedule%20Analysis%20web%20posting.pdf
+  - reason: deferred (max_new_reached (5))
+- **pending** — https://cms2.revize.com/revize/casperwy/Documents/Government/MPO/RFPs/RFP%2026-03%20Salt%20Creek%20Highway%20Corridor%20Study%20final.pdf
+  - reason: deferred (max_new_reached (5))
 - **pending** — https://www.casperwy.gov/Documents/Government/MPO/Title VI Statement of Rights.pdf?t=202508180936140
   - reason: requeued under approved https://cms2.revize.com/revize/casperwy/ redirect rule
 - **pending** — https://www.casperwy.gov/Documents/Government/MPO/UPWP Budget Revision FY25.pdf?t=202508180936150
@@ -3003,12 +3270,64 @@ Generated from [casperwy.gov](https://www.casperwy.gov) via the site sitemaps an
   - reason: requeued under approved https://cms2.revize.com/revize/casperwy/ redirect rule
 - **pending** — https://www.casperwy.gov/Documents/Government/Municipal Court/Resources/Bond Schedule for July 2024 Website version.pdf?t=202508180936000
   - reason: requeued under approved https://cms2.revize.com/revize/casperwy/ redirect rule
+- **pending** — https://cms2.revize.com/revize/casperwy/Documents/Government/TRIB%20AD%20FOR%203OH7%20Hospitality,%20LLC.rtf
+  - reason: deferred (max_new_reached (5))
+- **pending** — https://cms2.revize.com/revize/casperwy/Documents/Services/Building%20and%20Inspections/2020%20Year%20end%20report.pdf
+  - reason: deferred (max_new_reached (5))
+- **pending** — https://cms2.revize.com/revize/casperwy/Documents/Services/Building%20and%20Inspections/2021%20Anual%20Building%20report.pdf
+  - reason: deferred (max_new_reached (5))
+- **pending** — https://cms2.revize.com/revize/casperwy/Documents/Services/Building%20and%20Inspections/2022%20Building%20Division%20Annual%20Report.pdf
+  - reason: deferred (max_new_reached (5))
+- **pending** — https://cms2.revize.com/revize/casperwy/Documents/Services/Building%20and%20Inspections/2024%20Building%20Division%20Annual%20Report.pdf
+  - reason: deferred (max_new_reached (5))
+- **pending** — https://cms2.revize.com/revize/casperwy/Documents/Services/Building%20and%20Inspections/Asbestos%20Brochure.pdf
+  - reason: deferred (max_new_reached (5))
+- **pending** — https://cms2.revize.com/revize/casperwy/Documents/Services/Building%20and%20Inspections/Asbestos%20Notification%20Instructions.pdf?t=202508180936000&t=202508180936000
+  - reason: deferred (max_new_reached (5))
+- **pending** — https://cms2.revize.com/revize/casperwy/Documents/Services/Building%20and%20Inspections/Asbestos%20Outreach%20Memo%2002.04.22.pdf
+  - reason: deferred (max_new_reached (5))
+- **pending** — https://cms2.revize.com/revize/casperwy/Documents/Services/Building%20and%20Inspections/Citizen%20Self-Service%20Portal%20Registration%20Guide.pdf
+  - reason: deferred (max_new_reached (5))
+- **pending** — https://cms2.revize.com/revize/casperwy/Documents/Services/Building%20and%20Inspections/Contractor%20Licensing/2025%20Licensed%20Contractors.csv.pdf
+  - reason: deferred (max_new_reached (5))
+- **pending** — https://cms2.revize.com/revize/casperwy/Documents/Services/Building%20and%20Inspections/Contractor%20Licensing/APPLICATION%20FOR%20CASPER%20ELECTRICAL%20LICENSE.pdf
+  - reason: deferred (max_new_reached (5))
+- **pending** — https://cms2.revize.com/revize/casperwy/Documents/Services/Building%20and%20Inspections/Contractor%20Licensing/General%20Contractor%20Employment%20Verification%20(Affidavit).pdf
+  - reason: deferred (max_new_reached (5))
+- **pending** — https://cms2.revize.com/revize/casperwy/Documents/Services/Building%20and%20Inspections/Contractor%20Licensing/Individual%20Contractor%20License%20PDF.pdf
+  - reason: deferred (max_new_reached (5))
+- **pending** — https://cms2.revize.com/revize/casperwy/Documents/Services/Building%20and%20Inspections/Contractor%20Licensing/Journeyman-Master-Installer%20Affidavit.pdf
+  - reason: deferred (max_new_reached (5))
+- **pending** — https://cms2.revize.com/revize/casperwy/Documents/Services/Building%20and%20Inspections/Contractor%20Licensing/Reciprocity%20License%20Application%202.pdf
+  - reason: deferred (max_new_reached (5))
+- **pending** — https://cms2.revize.com/revize/casperwy/Documents/Services/Building%20and%20Inspections/How%20to%20Apply%20Using%20the%20CSS%20Portal.pdf
+  - reason: deferred (max_new_reached (5))
+- **pending** — https://cms2.revize.com/revize/casperwy/Documents/Services/Building%20and%20Inspections/Monthly%20Building%20Reports/Building%20Report%20February%202024.pdf
+  - reason: deferred (max_new_reached (5))
+- **pending** — https://cms2.revize.com/revize/casperwy/Documents/Services/Building%20and%20Inspections/Monthly%20Building%20Reports/Building%20Report%20June%202024.pdf
+  - reason: deferred (max_new_reached (5))
+- **pending** — https://cms2.revize.com/revize/casperwy/Documents/Services/Building%20and%20Inspections/Monthly%20Building%20Reports/February%202025%20Monthly%20Building%20Report.pdf
+  - reason: deferred (max_new_reached (5))
+- **pending** — https://cms2.revize.com/revize/casperwy/Documents/Services/Building%20and%20Inspections/Monthly%20Building%20Reports/January%202024%20Building%20Report.pdf
+  - reason: deferred (max_new_reached (5))
+- **pending** — https://cms2.revize.com/revize/casperwy/Documents/Services/Building%20and%20Inspections/Monthly%20Building%20Reports/July%202024%20Building%20Report.pdf
+  - reason: deferred (max_new_reached (5))
+- **pending** — https://cms2.revize.com/revize/casperwy/Documents/Services/Building%20and%20Inspections/Monthly%20Building%20Reports/June%202025%20Monthly%20Building%20Report.pdf
+  - reason: deferred (max_new_reached (5))
+- **pending** — https://cms2.revize.com/revize/casperwy/Documents/Services/Building%20and%20Inspections/Monthly%20Building%20Reports/March%202024%20Monthly%20Building%20Report.pdf
+  - reason: deferred (max_new_reached (5))
+- **pending** — https://cms2.revize.com/revize/casperwy/Documents/Services/Building%20and%20Inspections/UNSAFE%20STRUCTURES%20PROCEDURE%20Justins%20handout.pdf
+  - reason: deferred (max_new_reached (5))
 - **pending** — https://www.casperwy.gov/Documents/Services/Casper Area Transit/ADA Complaint Form revised 2-1-24.pdf?t=202508180935580
   - reason: requeued under approved https://cms2.revize.com/revize/casperwy/ redirect rule
 - **pending** — https://www.casperwy.gov/Documents/Services/Casper Area Transit/ADA Complaint Process revised 2-1-24.pdf?t=202508180935590
   - reason: requeued under approved https://cms2.revize.com/revize/casperwy/ redirect rule
 - **pending** — https://www.casperwy.gov/Documents/Services/Casper Area Transit/FINAL 2025 Title VI Program for City of Casper.pdf?t=202508180936040
   - reason: requeued under approved https://cms2.revize.com/revize/casperwy/ redirect rule
+- **pending** — https://cms2.revize.com/revize/casperwy/Documents/Services/Casper%20Area%20Transit/LINK%20Public%20Transit/Blended%20Blue%20Green%20Saturday.pdf
+  - reason: deferred (max_new_reached (5))
+- **pending** — https://cms2.revize.com/revize/casperwy/Documents/Services/Casper%20Area%20Transit/LINK%20Public%20Transit/Passenger%20Guidelines%20for%20LINK.pdf
+  - reason: deferred (max_new_reached (5))
 - **pending** — https://www.casperwy.gov/Documents/Services/Casper Area Transit/Riders Guide - Rules and Safety Considerations.pdf?t=202508180936120
   - reason: requeued under approved https://cms2.revize.com/revize/casperwy/ redirect rule
 - **pending** — https://www.casperwy.gov/Documents/Services/Casper Area Transit/Statement of Rights Spanish.pdf?t=202508180936130
@@ -3017,18 +3336,148 @@ Generated from [casperwy.gov](https://www.casperwy.gov) via the site sitemaps an
   - reason: requeued under approved https://cms2.revize.com/revize/casperwy/ redirect rule
 - **pending** — https://www.casperwy.gov/Documents/Services/Casper Area Transit/Title VI Discrimination Complaint Form Revised 4-30-25.pdf?t=202508180936140
   - reason: requeued under approved https://cms2.revize.com/revize/casperwy/ redirect rule
+- **pending** — https://cms2.revize.com/revize/casperwy/Documents/Services/Code%20Enforcement/Fences/17_12_120%20Municipal%20Code-Fences.pdf
+  - reason: deferred (max_new_reached (5))
+- **pending** — https://cms2.revize.com/revize/casperwy/Documents/Services/Code%20Enforcement/Fences/Fence-Accessory%20Building%20Permit%209-17.pdf?t=202508180936040&t=202508180936040
+  - reason: deferred (max_new_reached (5))
+- **pending** — https://cms2.revize.com/revize/casperwy/Documents/Services/Code%20Enforcement/Fences/Figure%2017_12_120A.pdf
+  - reason: deferred (max_new_reached (5))
+- **pending** — https://cms2.revize.com/revize/casperwy/Documents/Services/Code%20Enforcement/Frequently%20Asked%20Questions%20(final).pdf?t=202508180936050&t=202508180936050
+  - reason: deferred (max_new_reached (5))
+- **pending** — https://cms2.revize.com/revize/casperwy/Documents/Services/Code%20Enforcement/Litter%20and%20Trash/8_40_020.pdf
+  - reason: deferred (max_new_reached (5))
+- **pending** — https://cms2.revize.com/revize/casperwy/Documents/Services/Engineering/2%20City%20of%20Casper%20Standard%20Specifications%20%20September%202024.pdf
+  - reason: deferred (max_new_reached (5))
+- **pending** — https://cms2.revize.com/revize/casperwy/Documents/Services/Engineering/Appendix%20F%20part%201.pdf
+  - reason: deferred (max_new_reached (5))
+- **pending** — https://cms2.revize.com/revize/casperwy/Documents/Services/Engineering/Appendix%20F%20part%202.pdf
+  - reason: deferred (max_new_reached (5))
+- **pending** — https://cms2.revize.com/revize/casperwy/Documents/Services/Engineering/Chapters%201%20&2%20FINAL%20Stormwater%20Mgmt%20Master%20Plan_March%202013.pdf?t=202508180936020&t=202508180936020
+  - reason: deferred (max_new_reached (5))
+- **pending** — https://cms2.revize.com/revize/casperwy/Documents/Services/Engineering/City%20of%20Casper%20Standard%20Detail%20Drawings%20-%20September%202024.pdf
+  - reason: deferred (max_new_reached (5))
+- **pending** — https://cms2.revize.com/revize/casperwy/Documents/Services/Engineering/Erosion%20and%20Sediment%20Control%20Best%20Management%20Practices%20Manual.pdf
+  - reason: deferred (max_new_reached (5))
+- **pending** — https://cms2.revize.com/revize/casperwy/Documents/Services/Engineering/Final%20Payment%20Notices/22-061%20Final%20Payment.pdf
+  - reason: deferred (max_new_reached (5))
+- **pending** — https://cms2.revize.com/revize/casperwy/Documents/Services/Engineering/Final%20Payment%20Notices/23-028%20Notice%20of%20Final%20Payment.pdf
+  - reason: deferred (max_new_reached (5))
+- **pending** — https://cms2.revize.com/revize/casperwy/Documents/Services/Engineering/Final%20Payment%20Notices/25-008%20Notice%20of%20Final%20Payment.pdf
+  - reason: deferred (max_new_reached (5))
+- **pending** — https://cms2.revize.com/revize/casperwy/Documents/Services/Engineering/Final%20Payment%20Notices/41%20Day%20Final%20Payment%20Ad%20-%20Metro%20Dog%20Park.pdf
+  - reason: deferred (max_new_reached (5))
+- **pending** — https://cms2.revize.com/revize/casperwy/Documents/Services/Engineering/Final%20Payment%20Notices/NFP%20-%2023-012.pdf
+  - reason: deferred (max_new_reached (5))
+- **pending** — https://cms2.revize.com/revize/casperwy/Documents/Services/Engineering/Final%20Payment%20Notices/NFP%20signed%2021-079.pdf
+  - reason: deferred (max_new_reached (5))
+- **pending** — https://cms2.revize.com/revize/casperwy/Documents/Services/Engineering/Final%20Payment%20Notices/Notice%20of%20Final%20Payment%2023-034.pdf
+  - reason: deferred (max_new_reached (5))
+- **pending** — https://cms2.revize.com/revize/casperwy/Documents/Services/Engineering/QuestCDN%20vBid%20Bidder%20Instructions%20v082018.pdf?t=202508180936110&t=202508180936110
+  - reason: deferred (max_new_reached (5))
+- **pending** — https://cms2.revize.com/revize/casperwy/Documents/Services/Engineering/Stormwater%20Design%20Manual%20Section%201.pdf
+  - reason: deferred (max_new_reached (5))
+- **pending** — https://cms2.revize.com/revize/casperwy/Documents/Services/Engineering/Stormwater%20Design%20Manual%20Section%202.pdf
+  - reason: deferred (max_new_reached (5))
 - **pending** — https://www.casperwy.gov/Documents/Services/Licenses And Permits/Citizen Self Service Portal Registration Guide.pdf?t=202508180936020
   - reason: requeued under approved https://cms2.revize.com/revize/casperwy/ redirect rule
 - **pending** — https://www.casperwy.gov/Documents/Services/Licenses And Permits/How to Reset your Citizen Self Service Account Password.pdf?t=202508180936060
   - reason: requeued under approved https://cms2.revize.com/revize/casperwy/ redirect rule
+- **pending** — https://cms2.revize.com/revize/casperwy/Documents/Services/Licenses%20And%20Permits/Mobile%20Vendor%20Parking%20Permits/Map%20of%20OYD%20Parking%20Spaces.docx
+  - reason: deferred (max_new_reached (5))
+- **pending** — https://cms2.revize.com/revize/casperwy/Documents/Services/Licenses%20And%20Permits/SEG%20v%2018%20for%20meeting%2010.1.2019%20Final.pdf
+  - reason: deferred (max_new_reached (5))
+- **pending** — https://cms2.revize.com/revize/casperwy/Documents/Services/Planning%20and%20Zoning/Planned%20Unit%20Development%20Guidelines/blackmore%20marketplace%20pud.pdf
+  - reason: deferred (max_new_reached (5))
+- **pending** — https://cms2.revize.com/revize/casperwy/Documents/Services/Planning%20and%20Zoning/Planned%20Unit%20Development%20Guidelines/Greenway%20Park%20PUD%20(Planned%20Unit%20Development)%20Guidelines%20-%20Copy.pdf
+  - reason: deferred (max_new_reached (5))
+- **pending** — https://cms2.revize.com/revize/casperwy/Documents/Services/Planning%20and%20Zoning/Planned%20Unit%20Development%20Guidelines/McMurry%20Business%20Park%20PUD%20Guidelines%20%20December%2014.pdf
+  - reason: deferred (max_new_reached (5))
+- **pending** — https://cms2.revize.com/revize/casperwy/Documents/Services/Planning%20and%20Zoning/Planned%20Unit%20Development%20Guidelines/Platte%20River%20Commons.pdf
+  - reason: deferred (max_new_reached (5))
+- **pending** — https://cms2.revize.com/revize/casperwy/Documents/Services/Planning%20and%20Zoning/Planned%20Unit%20Development%20Guidelines/PlatteRiverCommonsDesignGuidelines.pdf
+  - reason: deferred (max_new_reached (5))
+- **pending** — https://cms2.revize.com/revize/casperwy/Documents/Services/Planning%20and%20Zoning/Planned%20Unit%20Development%20Guidelines/PUD%20Guidelines%201-10-20.pdf
+  - reason: deferred (max_new_reached (5))
+- **pending** — https://cms2.revize.com/revize/casperwy/Documents/Services/Planning%20and%20Zoning/Plans%20and%20Studies/2014%20City%20of%20Casper%20Parks%20and%20Open%20Space%20Improvement%20Plan.pdf
+  - reason: deferred (max_new_reached (5))
+- **pending** — https://cms2.revize.com/revize/casperwy/Documents/Services/Planning%20and%20Zoning/Plans%20and%20Studies/Building%20Casper's%20Urban%20Forest.pdf
+  - reason: deferred (max_new_reached (5))
+- **pending** — https://cms2.revize.com/revize/casperwy/Documents/Services/Planning%20and%20Zoning/Plans%20and%20Studies/Casper%20Area%20Trails,%20Path,%20and%20Bikeway%20Plan.pdf
+  - reason: deferred (max_new_reached (5))
+- **pending** — https://cms2.revize.com/revize/casperwy/Documents/Services/Planning%20and%20Zoning/Plans%20and%20Studies/CasperPreservationPlan_FinalDraft_16Aug19.pdf
+  - reason: deferred (max_new_reached (5))
+- **pending** — https://cms2.revize.com/revize/casperwy/Documents/Services/Planning%20and%20Zoning/Plans%20and%20Studies/Entryway%20Corridor%20MPO%20Study.pdf
+  - reason: deferred (max_new_reached (5))
+- **pending** — https://cms2.revize.com/revize/casperwy/Documents/Services/Planning%20and%20Zoning/Plans%20and%20Studies/OYD%20Master%20Plan.pdf
+  - reason: deferred (max_new_reached (5))
 - **pending** — https://www.casperwy.gov/Documents/Services/Planning and Zoning/Plans and Studies/Summer 2017 Generation Casper_Adopted 7.5.17_Reduced.pdf?t=202508180936130
   - reason: requeued under approved https://cms2.revize.com/revize/casperwy/ redirect rule
+- **pending** — https://cms2.revize.com/revize/casperwy/Documents/Services/Planning%20and%20Zoning/Plans%20and%20Studies/Wyoming%20Blvd%20Sidepath%20Report_Final_082613.pdf
+  - reason: deferred (max_new_reached (5))
+- **pending** — https://cms2.revize.com/revize/casperwy/Documents/Services/Utilities/Drinking%20Water%20Quality%20Reports/2023%20City%20of%20Casper%20Drinking%20Water%20Quality%20Report.pdf
+  - reason: deferred (max_new_reached (5))
+- **pending** — https://cms2.revize.com/revize/casperwy/Documents/Services/Utilities/Drinking%20Water%20Quality%20Reports/2024%20CCR%20Report.pdf
+  - reason: deferred (max_new_reached (5))
+- **pending** — https://cms2.revize.com/revize/casperwy/Documents/Services/Utilities/EasyPay%20form%20rev%2004.23.24.pdf
+  - reason: deferred (max_new_reached (5))
+- **pending** — https://cms2.revize.com/revize/casperwy/EDJPB%20Minutes%20and%20Agenda/agenda%2011.18.2025.docx?t=202511121702400&t=202511121702400
+  - reason: deferred (max_new_reached (5))
+- **pending** — https://cms2.revize.com/revize/casperwy/EDJPB%20Minutes%20and%20Agenda/agenda%208.27.2025.docx
+  - reason: deferred (max_new_reached (5))
+- **pending** — https://cms2.revize.com/revize/casperwy/EDJPB%20Minutes%20and%20Agenda/minutes%208.27.2025.docx
+  - reason: deferred (max_new_reached (5))
+- **pending** — https://cms2.revize.com/revize/casperwy/Engineering/20251007113312-%2024-002%20Lift%20Station%20Generator.pdf?t=202510071416190&t=202510071416190
+  - reason: deferred (max_new_reached (5))
+- **pending** — https://cms2.revize.com/revize/casperwy/Engineering/2026%20Regional%20Water%20Metering%20&%20Billing%20Study%20-%20RFP%2008.03.2026.pdf?t=202608031600080
+  - reason: deferred (max_new_reached (5))
+- **pending** — https://cms2.revize.com/revize/casperwy/Engineering/20260313084827-%20Notice%20of%20Final%20Payment%2023-041.pdf
+  - reason: deferred (max_new_reached (5))
+- **pending** — https://cms2.revize.com/revize/casperwy/Engineering/20260622095024-%2025-011%20Notice%20of%20Final%20Payment.pdf
+  - reason: deferred (max_new_reached (5))
+- **pending** — https://cms2.revize.com/revize/casperwy/Engineering/20260702161416-%2024-047%20Notice%20of%20Final%20Payment.pdf
+  - reason: deferred (max_new_reached (5))
+- **pending** — https://cms2.revize.com/revize/casperwy/Engineering/25-054%20Addendum%201,%202,%20and%20RFP%20-%20Water%20Distribution%20Garage%20Building%20Improvements.pdf
+  - reason: deferred (max_new_reached (5))
+- **pending** — https://cms2.revize.com/revize/casperwy/Engineering/25-055%20Morad%20Well%20Field%20Out%20Building.pdf
+  - reason: deferred (max_new_reached (5))
+- **pending** — https://cms2.revize.com/revize/casperwy/Engineering/25-056%20RFP%20Addendum%20No.%201%20-%20%20RFP%20Nicolaysen%20Art%20Museum%20Humidification.pdf
+  - reason: deferred (max_new_reached (5))
+- **pending** — https://cms2.revize.com/revize/casperwy/Engineering/25-059%20%20A1%20and%20RFPLandfill.pdf
+  - reason: deferred (max_new_reached (5))
+- **pending** — https://cms2.revize.com/revize/casperwy/Engineering/25-067%20RFP%20Ad%20-%20Hogadon%20Chair%20Lift-%2025-067.pdf
+  - reason: deferred (max_new_reached (5))
+- **pending** — https://cms2.revize.com/revize/casperwy/Engineering/26-004%20Addendum%20No.%201%20-Service%20Center%20Vehicle%20Access%20Addition.pdf?t=202603031729040&t=202603031729040
+  - reason: deferred (max_new_reached (5))
+- **pending** — https://cms2.revize.com/revize/casperwy/Engineering/26-018%20Ad%20for%20Bid.pdf
+  - reason: deferred (max_new_reached (5))
+- **pending** — https://cms2.revize.com/revize/casperwy/Engineering/26-038%20RFP%20Ad%20-%20Priority%20Water%20Main%20Improvements.pdf
+  - reason: deferred (max_new_reached (5))
+- **pending** — https://cms2.revize.com/revize/casperwy/Engineering/Addendum%202%2025-024.pdf
+  - reason: deferred (max_new_reached (5))
+- **pending** — https://cms2.revize.com/revize/casperwy/Engineering/Addendum%203%2025-024.pdf
+  - reason: deferred (max_new_reached (5))
 - **pending** — https://www.casperwy.gov/Engineering/Baler Building Dust Collectors RFP.pdf?t=202508251812020
   - reason: requeued under approved https://cms2.revize.com/revize/casperwy/ redirect rule
+- **pending** — https://cms2.revize.com/revize/casperwy/Engineering/MEP-Water%20Tank%20and%20Make-Up%20Air%20Unit.pdf
+  - reason: deferred (max_new_reached (5))
+- **pending** — https://cms2.revize.com/revize/casperwy/Engineering/PUBLISHD%20RFP%20and%20PSC%20Template%20-%20Laundry%20Services%202026.pdf
+  - reason: deferred (max_new_reached (5))
 - **pending** — https://www.casperwy.gov/Engineering/RFP - Alley Paving.pdf?t=202508251754040
   - reason: requeued under approved https://cms2.revize.com/revize/casperwy/ redirect rule
+- **pending** — https://cms2.revize.com/revize/casperwy/Engineering/RFP%20-%20CWRWS%20Raw%20Water%20Building%20Intake%20Improvements.pdf
+  - reason: deferred (max_new_reached (5))
 - **pending** — https://www.casperwy.gov/Engineering/RFP - Missouri Ave 15th to 21st.pdf?t=202508251758590
   - reason: requeued under approved https://cms2.revize.com/revize/casperwy/ redirect rule
+- **pending** — https://cms2.revize.com/revize/casperwy/Fourteen%20(14)%20New%20Four%20Door%20Half-Ton%204x4%20Pickup%20Truck%20Police%20Vehicles.pdf
+  - reason: deferred (max_new_reached (5))
+- **pending** — https://cms2.revize.com/revize/casperwy/Fourteen%20(14)%20New%20Mid-Size%20Police%20Interceptor%20AWD%20Utility%20Vehicles.pdf
+  - reason: deferred (max_new_reached (5))
+- **pending** — https://cms2.revize.com/revize/casperwy/HOJNCDC%20Minutes%20Agendas%20and%20Packets/10-7-2025%20HOJJPB%20and%20NCDCJPB%20Meeting%20Packet.pdf
+  - reason: deferred (max_new_reached (5))
+- **pending** — https://cms2.revize.com/revize/casperwy/HOJNCDC%20Minutes%20Agendas%20and%20Packets/HOJDCJPB%207.1.25%20Agenda.pdf
+  - reason: deferred (max_new_reached (5))
+- **pending** — https://cms2.revize.com/revize/casperwy/Images/Explore/Fort%20Caspar%20Museum/Volunteer/2018%20Volunteer%20Sign%20Up%20Brochure.pdf
+  - reason: deferred (max_new_reached (5))
 - **pending** — https://www.casperwy.gov/Information Packets/7.11.25/7.11.25 IP.pdf?t=202508181807480
   - reason: requeued under approved https://cms2.revize.com/revize/casperwy/ redirect rule
 - **pending** — https://www.casperwy.gov/Information Packets/7.18.25/7.18.25 IP.pdf?t=202508181810380
@@ -3043,16 +3492,61 @@ Generated from [casperwy.gov](https://www.casperwy.gov) via the site sitemaps an
   - reason: requeued under approved https://cms2.revize.com/revize/casperwy/ redirect rule
 - **pending** — https://www.casperwy.gov/Information Packets/8.8.25 IP.pdf?t=202508201321290
   - reason: requeued under approved https://cms2.revize.com/revize/casperwy/ redirect rule
+- **pending** — https://cms2.revize.com/revize/casperwy/Information%20Packets/9.12.25%20IP.pdf
+  - reason: deferred (max_new_reached (5))
 - **pending** — https://www.casperwy.gov/Juror Questionnaire 8.20.25.pdf?t=202508201339170
   - reason: requeued under approved https://cms2.revize.com/revize/casperwy/ redirect rule
 - **pending** — https://www.casperwy.gov/LGBTQ Advisory Committee Application (fillable).pdf
   - reason: requeued under approved https://cms2.revize.com/revize/casperwy/ redirect rule
 - **pending** — https://www.casperwy.gov/Non-Discrimination Policies.pdf
   - reason: requeued under approved https://cms2.revize.com/revize/casperwy/ redirect rule
+- **pending** — https://cms2.revize.com/revize/casperwy/One%20(1)%20New%20All-Terrain%20Vehicle.pdf
+  - reason: deferred (max_new_reached (5))
+- **pending** — https://cms2.revize.com/revize/casperwy/One%20(1)%20New%20Articulating%20Tandem%20Roller.pdf
+  - reason: deferred (max_new_reached (5))
+- **pending** — https://cms2.revize.com/revize/casperwy/One%20(1)%20New%20Compact%20Track%20Loader.pdf
+  - reason: deferred (max_new_reached (5))
+- **pending** — https://cms2.revize.com/revize/casperwy/One%20(1)%20New%20Full%20Size%20Cargo%20Van.pdf
+  - reason: deferred (max_new_reached (5))
+- **pending** — https://cms2.revize.com/revize/casperwy/One%20(1)%20New%20Half%20Ton%204%20Door%20SuperCrew%204x4%20Pickup.pdf
+  - reason: deferred (max_new_reached (5))
+- **pending** — https://cms2.revize.com/revize/casperwy/One%20(1)%20New%20Heavy%20Duty%20Cab%20Chassis%204x4%20Truck%20with%20Forestry%20Body%20and%20Accessories.pdf
+  - reason: deferred (max_new_reached (5))
+- **pending** — https://cms2.revize.com/revize/casperwy/One%20(1)%20New%20Mid-Size%20Utility%20Vehicle.pdf?t=202601131842120&t=202601131842120
+  - reason: deferred (max_new_reached (5))
+- **pending** — https://cms2.revize.com/revize/casperwy/One%20(1)%20New%20One-Ton%20Pickup,%20Extended%20Cab%20with%20Utility%20Body.pdf
+  - reason: deferred (max_new_reached (5))
+- **pending** — https://cms2.revize.com/revize/casperwy/One%20(1)%20New%20Rotary%20Blade%20Wide%20Area%20Mower.pdf
+  - reason: deferred (max_new_reached (5))
+- **pending** — https://cms2.revize.com/revize/casperwy/One%20(1)%20New%20Scrap%20Handling%20Wheel%20Loader%20Grapple%20Bucket.pdf
+  - reason: deferred (max_new_reached (5))
+- **pending** — https://cms2.revize.com/revize/casperwy/One%20(1)%20New%20Utility%20All-Terrain%20Vehicle%20(UTV).pdf
+  - reason: deferred (max_new_reached (5))
+- **pending** — https://cms2.revize.com/revize/casperwy/One%20(1)%20New%20Utility%20Tractor%20and%20One%20(1)%2054in%20Verti-Cutter.pdf?t=202609241344540
+  - reason: deferred (max_new_reached (5))
 - **pending** — https://www.casperwy.gov/Opioid Final Cover Letter and RFP.pdf?t=202508201337440
   - reason: requeued under approved https://cms2.revize.com/revize/casperwy/ redirect rule
+- **pending** — https://cms2.revize.com/revize/casperwy/Parks%20and%20Rec%20Advisory%20Board%20Minutes/Meeting%20Minutes%2010.9.25%20Combined.pdf
+  - reason: deferred (max_new_reached (5))
+- **pending** — https://cms2.revize.com/revize/casperwy/RFP%20Washington%20Park%20%20Fort%20Caspar%20Recreation%20Area%20Master%20Plan%20Final.pdf?t=202608241520560
+  - reason: deferred (max_new_reached (5))
+- **pending** — https://www.casperwy.gov/robots.txt
+  - reason: deferred (max_new_reached (5))
+- **pending** — https://www.casperwy.gov/robots.txt/Default.aspx
+  - reason: deferred (max_new_reached (5))
 
 ## Documents
 
 Full provenance (original city URL, final download URL, discovery source,
 local path, SHA-256, size, fetch time, content type) is in [`manifest.json`](manifest.json).
+
+### ARAJPB agendas and minutes — 2 documents (1.31 MiB)
+
+- `documents/ARAJPB agendas and minutes/February 2026 Minutes.pdf` — 806.3 KiB
+- `documents/ARAJPB agendas and minutes/January 14, 2026 Board Minutes  signed.pdf` — 539.2 KiB
+
+### misc — 3 documents (2.88 MiB)
+
+- `documents/07.08.25 Work Session Minutes.pdf` — 185.5 KiB
+- `documents/25-054 Addendum No 1  and  RFP 25-054 Water Distribution Garage Conceptual Phase Improvements.pdf` — 1303.0 KiB
+- `documents/26-012 HOGADON SKI LODGE STRUCTUAL AND PLUMBING REPAIRS RFP.pdf` — 1463.6 KiB

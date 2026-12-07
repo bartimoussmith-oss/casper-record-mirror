@@ -1,12 +1,10 @@
 name: Archive Casper WY documents
 
-# Manual, resumable only. Each run enforces a 45-minute graceful collection
-# budget (--max-seconds 2700) inside the 60-minute job timeout so progress
-# (documents/, manifest.json, MANIFEST.md) is written and committed cleanly
-# before the runner timeout. Note: a hard runner timeout or manual cancel
-# before the commit step will NOT preserve uncommitted progress.
+# Scheduled daily plus manual dispatch. Source defaults to Wayback (no live robots gate); pass source=live to use the live site. Each run enforces a 45-minute graceful collection budget (--max-seconds 2700) inside the 60-minute job timeout so progress (documents/, manifest.json, MANIFEST.md) is written and committed cleanly before the runner timeout.
 
 on:
+  schedule:
+    - cron: "0 12 * * *"
   workflow_dispatch:
     inputs:
       max_new:
@@ -17,6 +15,10 @@ on:
         description: "Graceful runtime budget in seconds (default 2700 = 45 minutes)"
         required: false
         default: "2700"
+      source:
+        description: "Collection source: wayback (Internet Archive / Wayback Machine) or live"
+        required: false
+        default: "wayback"
 
 permissions:
   contents: write
@@ -41,7 +43,7 @@ jobs:
         run: |
           case "$INPUT_MAX_NEW" in ''|*[!0-9]*) echo "Invalid max_new: $INPUT_MAX_NEW"; exit 1 ;; esac
           case "$INPUT_MAX_SECONDS" in ''|*[!0-9]*) echo "Invalid max_seconds: $INPUT_MAX_SECONDS"; exit 1 ;; esac
-          python3 collect.py --delay 3.0 --max-new "$INPUT_MAX_NEW" --max-seconds "$INPUT_MAX_SECONDS"
+          python3 collect.py --source "${{ inputs.source || 'wayback' }}" --delay 3.0 --max-new "$INPUT_MAX_NEW" --max-seconds "$INPUT_MAX_SECONDS"
 
       - name: Commit the archive
         run: |

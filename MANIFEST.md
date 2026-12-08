@@ -8,19 +8,19 @@ Generated from [casperwy.gov](https://www.casperwy.gov) via the site sitemaps an
 - **Sitemap HTML pages queued:** 0
 - **HTML pages scanned (sweep total / this run / remaining):** 5 / 0 / 0
 - **Unique Casper documents discovered:** 1760
-- **Archived documents:** 5 (4,400,755 bytes / 4.20 MiB)
-- **Needs follow-up run to finish sweep:** yes (max_new_reached (5))
-- **Archive run:** 2026-12-07T02:15:38+00:00
+- **Archived documents:** 6 (5,449,331 bytes / 5.20 MiB)
+- **Needs follow-up run to finish sweep:** yes (max_seconds_reached (2700s))
+- **Archive run:** 2026-12-08T02:10:03+00:00
 
 ## Summary
 
 | Status | Count |
 | --- | --- |
-| archived | 5 |
-| failed | 4 |
+| archived | 6 |
+| failed | 11 |
 | oversized | 1 |
-| pending | 923 |
-| robots_refused | 827 |
+| pending | 166 |
+| robots_refused | 1576 |
 
 ## Not archived
 
@@ -48,158 +48,156 @@ Generated from [casperwy.gov](https://www.casperwy.gov) via the site sitemaps an
   - reason: HTTP Error 404: NOT FOUND
 - **failed** — https://cms2.revize.com/revize/casperwy/9.5.25%20IP.pdf
   - reason: HTTP Error 404: NOT FOUND
-- **pending** — https://cms2.revize.com/revize/casperwy/ARAJPB%20agendas%20and%20minutes/March%202026%20Minutes%20-%20signed.pdf
-  - reason: deferred (max_new_reached (5))
-- **pending** — https://cms2.revize.com/revize/casperwy/ARAJPB%20agendas%20and%20minutes/September%202025%20signed%20Minutes.pdf
-  - reason: deferred (max_new_reached (5))
-- **pending** — https://cms2.revize.com/revize/casperwy/behavioral-interviewing.pdf
-  - reason: deferred (max_new_reached (5))
-- **pending** — https://cms2.revize.com/revize/casperwy/Casper%20Fire-EMS%20Unifrom%20RFP%202026.pdf?t=202603191627480&t=202603191627480
-  - reason: deferred (max_new_reached (5))
-- **pending** — https://cms2.revize.com/revize/casperwy/CCPD%20Bylaws%2010.28.24.pdf
-  - reason: deferred (max_new_reached (5))
-- **pending** — https://cms2.revize.com/revize/casperwy/Civil%20Service%20Commission%20Minutes/Civil%20Service%20Commission%20Minutes%20August%206,%202025.pdf
-  - reason: deferred (max_new_reached (5))
-- **pending** — https://www.casperwy.gov/common/pages/DisplayFile.aspx?itemId=12940803
-  - reason: deferred (max_new_reached (5))
-- **pending** — https://www.casperwy.gov/common/pages/DownloadFileByUrl.aspx?key=q8wvIL13MxpByBgLCWf%2fq6gHfBDwagLt9ZLL%2fxE2cMPW3cf6j2vVz5uMjibUfqzOv%2bAf8Kqt1LSGUG1Gu8jJWPmfKrPgra3TI9av4lvKiShEd1PMPncbV77B2S6NBT9m3EtZdRbiBtIvJcvWjX6y4BtMOFftXALRFJ0I8j0CyYW9v1Qf0xSvkm%2f0xC3PXVGI4r9WfLYSJZ7%2bMXgsjK1Bgz9moQJ2QKZ%2fsxCk4Jb3GzD7vYt4
-  - reason: deferred (max_new_reached (5))
-- **pending** — https://cms2.revize.com/revize/casperwy/Community%20Development/Building%20Division/Annual%20Building%20Reports/2020%20Annual%20Building%20Report.pdf
-  - reason: deferred (max_new_reached (5))
-- **pending** — https://cms2.revize.com/revize/casperwy/Community%20Development/Building%20Division/Annual%20Building%20Reports/Annual%20Building%20Report%202023.pdf?t=202602021229580
-  - reason: deferred (max_new_reached (5))
-- **pending** — https://cms2.revize.com/revize/casperwy/Community%20Development/Building%20Division/Annual%20Building%20Reports/Annual%20Building%20Report%202025.pdf
-  - reason: deferred (max_new_reached (5))
-- **pending** — https://cms2.revize.com/revize/casperwy/Community%20Development/Building%20Division/Annual%20Building%20Reports/BUILDING%20DIVISION%202021%20End%20of%20Year.pdf
-  - reason: deferred (max_new_reached (5))
-- **pending** — https://cms2.revize.com/revize/casperwy/Community%20Development/Building%20Division/December%202025%20Monthly%20Building%20Report.pdf
-  - reason: deferred (max_new_reached (5))
-- **pending** — https://cms2.revize.com/revize/casperwy/Community%20Development/Building%20Division/July%202025%20Monthly%20Building%20Report.pdf
-  - reason: deferred (max_new_reached (5))
-- **pending** — https://cms2.revize.com/revize/casperwy/Community%20Development/Building%20Division/Monthly%20Building%20Reports/Building%20Report%20April%202026.pdf?t=202605051535020
-  - reason: deferred (max_new_reached (5))
-- **pending** — https://cms2.revize.com/revize/casperwy/Community%20Development/Building%20Division/Monthly%20Building%20Reports/Building%20Report%20February%202026.pdf
-  - reason: deferred (max_new_reached (5))
-- **pending** — https://cms2.revize.com/revize/casperwy/Community%20Development/Building%20Division/Monthly%20Building%20Reports/Building%20Report%20January%202026.pdf
-  - reason: deferred (max_new_reached (5))
-- **pending** — https://cms2.revize.com/revize/casperwy/Community%20Development/Building%20Division/Monthly%20Building%20Reports/Building%20Report%20June%202026.pdf
-  - reason: deferred (max_new_reached (5))
-- **pending** — https://cms2.revize.com/revize/casperwy/Community%20Development/Building%20Division/Monthly%20Building%20Reports/Building%20Report%20March%202026.pdf
-  - reason: deferred (max_new_reached (5))
-- **pending** — https://cms2.revize.com/revize/casperwy/Community%20Development/Building%20Division/Monthly%20Building%20Reports/Building%20Report%20May%202026.pdf
-  - reason: deferred (max_new_reached (5))
-- **pending** — https://cms2.revize.com/revize/casperwy/Community%20Development/License%20Applications/Contractor%20License%20Change%20Application%20Revised.pdf?t=202602061700030&t=202602061700030
-  - reason: deferred (max_new_reached (5))
-- **pending** — https://cms2.revize.com/revize/casperwy/Community%20Development/License%20Applications/Electrical%20Contractor%20License%20Information%20PDF.pdf?t=202602061654040&t=202602061654040
-  - reason: deferred (max_new_reached (5))
-- **pending** — https://cms2.revize.com/revize/casperwy/Community%20Development/License%20Applications/Electrical%20Contractor%20Revised%20Application%20Form.pdf?t=202602061655160&t=202602061655160
-  - reason: deferred (max_new_reached (5))
-- **pending** — https://cms2.revize.com/revize/casperwy/Community%20Development/License%20Applications/General%20Contractor%20Application%20Revised%20Cover%20Sheet%20(Current%20Fees).pdf
-  - reason: deferred (max_new_reached (5))
-- **pending** — https://cms2.revize.com/revize/casperwy/Community%20Development/License%20Applications/General%20Contractor%20Revised%20Application%20Form.pdf
-  - reason: deferred (max_new_reached (5))
-- **pending** — https://cms2.revize.com/revize/casperwy/Community%20Development/License%20Applications/Plumbing%20and%20Mechanical%20Revised%20Application%20Form.pdf
-  - reason: deferred (max_new_reached (5))
-- **pending** — https://cms2.revize.com/revize/casperwy/Community%20Development/License%20Applications/Plumbing%20and%20Mechanical%20Revised%20Cover%20Sheet%20(Current%20Fees).pdf
-  - reason: deferred (max_new_reached (5))
-- **pending** — https://cms2.revize.com/revize/casperwy/Community%20Development/License%20Applications/Reciprocal%20License%20Revised%20Application%20Form.pdf?t=202602061659040&t=202602061659040
-  - reason: deferred (max_new_reached (5))
-- **pending** — https://cms2.revize.com/revize/casperwy/Community%20Development/Licensed%20Contractos/Currently%20Licensed%20Contractors%20April%201,%202026.pdf
-  - reason: deferred (max_new_reached (5))
-- **pending** — https://cms2.revize.com/revize/casperwy/Community%20Development/Licensed%20Contractos/May%201,%202026%20Licensed%20Contractors.pdf
-  - reason: deferred (max_new_reached (5))
-- **pending** — https://cms2.revize.com/revize/casperwy/Community%20Development/Transit/Documents/Reduced%20Fare/LINK%20Registration%20Form%20-%20Fillable.pdf?t=202511181716220&t=202511181716220
-  - reason: deferred (max_new_reached (5))
-- **pending** — https://cms2.revize.com/revize/casperwy/Community%20Development/Transit/Documents/Reduced%20Fare/LINK%20Registration%20Form%20-%20PDF.pdf
-  - reason: deferred (max_new_reached (5))
-- **pending** — https://cms2.revize.com/revize/casperwy/Community%20Development/Transit/Press%20Release/General%20Press%20Release/Press%20Release-Fare%20Increase%20Effective%20October%201%202025.docx
-  - reason: deferred (max_new_reached (5))
-- **pending** — https://cms2.revize.com/revize/casperwy/Community%20Development/Transit/Press%20Release/Holiday%20Press%20Release/FINAL-%20Thanksgiving%20Holiday%20Casper%20Area%20Transit%202025%20Schedule.docx.pdf
-  - reason: deferred (max_new_reached (5))
-- **pending** — https://cms2.revize.com/revize/casperwy/CWRWS/Agendas/2025.07.15%20CWRWS%20JPB%20Agenda.pdf
-  - reason: deferred (max_new_reached (5))
-- **pending** — https://cms2.revize.com/revize/casperwy/CWRWS/Agendas/2025.08.19%20CWRWS%20JPB%20Agenda.pdf
-  - reason: deferred (max_new_reached (5))
-- **pending** — https://cms2.revize.com/revize/casperwy/CWRWS/Agendas/2025.10.21%20CWRWS%20JPB%20Agenda.pdf
-  - reason: deferred (max_new_reached (5))
-- **pending** — https://cms2.revize.com/revize/casperwy/CWRWS/Agendas/2025.12.16%20CWRWS%20JPB%20Agenda.pdf?t=202603311658430&t=202603311658430
-  - reason: deferred (max_new_reached (5))
-- **pending** — https://cms2.revize.com/revize/casperwy/CWRWS/Agendas/2026.02.17%20CWRWS%20JPB%20Agenda.pdf
-  - reason: deferred (max_new_reached (5))
-- **pending** — https://cms2.revize.com/revize/casperwy/CWRWS/Agendas/2026/2026.01.20%20CWRWS%20JPB%20Agenda.pdf?t=202603311701290&t=202603311701290
-  - reason: deferred (max_new_reached (5))
-- **pending** — https://cms2.revize.com/revize/casperwy/CWRWS/Agendas/2026/2026.03.17%20CWRWS%20JPB%20Agenda.pdf?t=202603311702100&t=202603311702100
-  - reason: deferred (max_new_reached (5))
-- **pending** — https://cms2.revize.com/revize/casperwy/CWRWS/Minutes/2023/20230117%20CWRWS%20JPB%20Minutes%20PDF.pdf
-  - reason: deferred (max_new_reached (5))
-- **pending** — https://cms2.revize.com/revize/casperwy/CWRWS/Minutes/2023/20230221%20CWRWS%20JPB%20Minutes%20PDF.pdf
-  - reason: deferred (max_new_reached (5))
-- **pending** — https://cms2.revize.com/revize/casperwy/CWRWS/Minutes/2023/20230321%20CWRWS%20JPB%20Minutes%20PDF.pdf
-  - reason: deferred (max_new_reached (5))
-- **pending** — https://cms2.revize.com/revize/casperwy/CWRWS/Minutes/2023/20230418%20CWRWS%20JPB%20Minutes%20PDF.pdf
-  - reason: deferred (max_new_reached (5))
-- **pending** — https://cms2.revize.com/revize/casperwy/CWRWS/Minutes/2023/20230516%20CWRWS%20JPB%20Minutes%20PDF.pdf?t=202604101836010&t=202604101836010
-  - reason: deferred (max_new_reached (5))
-- **pending** — https://cms2.revize.com/revize/casperwy/CWRWS/Minutes/2023/20230620%20CWRWS%20JPB%20Minutes%20PDF.pdf?t=202604101836460&t=202604101836460
-  - reason: deferred (max_new_reached (5))
-- **pending** — https://cms2.revize.com/revize/casperwy/CWRWS/Minutes/2023/20230718%20CWRWS%20JPB%20Minutes%20PDF.pdf
-  - reason: deferred (max_new_reached (5))
-- **pending** — https://cms2.revize.com/revize/casperwy/CWRWS/Minutes/2023/20230815%20CWRWS%20JPB%20Minutes%20PDF.pdf?t=202604101838000&t=202604101838000
-  - reason: deferred (max_new_reached (5))
-- **pending** — https://cms2.revize.com/revize/casperwy/CWRWS/Minutes/2023/20230919%20CWRWS%20JPB%20Minutes%20PDF.pdf?t=202604101838300&t=202604101838300
-  - reason: deferred (max_new_reached (5))
-- **pending** — https://cms2.revize.com/revize/casperwy/CWRWS/Minutes/2023/20231017%20CWRWS%20JPB%20Minutes%20PDF.pdf
-  - reason: deferred (max_new_reached (5))
-- **pending** — https://cms2.revize.com/revize/casperwy/CWRWS/Minutes/2023/20231114%20CWRWS%20JPB%20Minutes%20PDF.pdf
-  - reason: deferred (max_new_reached (5))
-- **pending** — https://cms2.revize.com/revize/casperwy/CWRWS/Minutes/2023/20231212%20CWRWS%20JPB%20Minutes%20PDF.pdf
-  - reason: deferred (max_new_reached (5))
-- **pending** — https://cms2.revize.com/revize/casperwy/CWRWS/Minutes/2024/20240116%20CWRWS%20JPB%20Minutes%20PDF.pdf
-  - reason: deferred (max_new_reached (5))
-- **pending** — https://cms2.revize.com/revize/casperwy/CWRWS/Minutes/2024/20240227%20CWRWS%20JPB%20Minutes%20PDF.pdf
-  - reason: deferred (max_new_reached (5))
-- **pending** — https://cms2.revize.com/revize/casperwy/CWRWS/Minutes/2024/20240319%20CWRWS%20JPB%20Minutes%20PDF.pdf
-  - reason: deferred (max_new_reached (5))
-- **pending** — https://cms2.revize.com/revize/casperwy/CWRWS/Minutes/2024/20240416%20CWRWS%20JPB%20Minutes%20PDF.pdf
-  - reason: deferred (max_new_reached (5))
-- **pending** — https://cms2.revize.com/revize/casperwy/CWRWS/Minutes/2024/20240521%20CWRWS%20JPB%20Minutes%20PDF.pdf?t=202604101824380&t=202604101824380
-  - reason: deferred (max_new_reached (5))
-- **pending** — https://cms2.revize.com/revize/casperwy/CWRWS/Minutes/2024/20240618%20CWRWS%20JPB%20Minutes%20PDF.pdf
-  - reason: deferred (max_new_reached (5))
-- **pending** — https://cms2.revize.com/revize/casperwy/CWRWS/Minutes/2024/20240820%20CWRWS%20JPB%20Minutes%20PDF.pdf
-  - reason: deferred (max_new_reached (5))
-- **pending** — https://cms2.revize.com/revize/casperwy/CWRWS/Minutes/2024/20240917%20CWRWS%20JPB%20Minutes%20PDF.pdf?t=202604101821300&t=202604101821300
-  - reason: deferred (max_new_reached (5))
-- **pending** — https://cms2.revize.com/revize/casperwy/CWRWS/Minutes/2024/20241015%20CWRWS%20JPB%20Minutes%20PDF.pdf
-  - reason: deferred (max_new_reached (5))
-- **pending** — https://cms2.revize.com/revize/casperwy/CWRWS/Minutes/2024/20241217%20CWRWS%20JPB%20Minutes%20PDF.pdf
-  - reason: deferred (max_new_reached (5))
-- **pending** — https://cms2.revize.com/revize/casperwy/CWRWS/Minutes/2025/2025.05.20%20CWRWS%20JPB%20Minutes%20PDF.pdf
-  - reason: deferred (max_new_reached (5))
-- **pending** — https://cms2.revize.com/revize/casperwy/CWRWS/Minutes/2025/2025.07.15%20CWRWS%20JPB%20Minutes.pdf
-  - reason: deferred (max_new_reached (5))
-- **pending** — https://cms2.revize.com/revize/casperwy/CWRWS/Minutes/2025/2025.09.16%20CWRWS%20JBP%20Minutes.pdf
-  - reason: deferred (max_new_reached (5))
-- **pending** — https://cms2.revize.com/revize/casperwy/CWRWS/Minutes/2025/2025.10.21%20CWRWS%20JPB%20Minutes.pdf
-  - reason: deferred (max_new_reached (5))
-- **pending** — https://cms2.revize.com/revize/casperwy/CWRWS/Minutes/2025/2025.11.18%20CWRWS%20JPB%20Minutes.pdf
-  - reason: deferred (max_new_reached (5))
-- **pending** — https://cms2.revize.com/revize/casperwy/CWRWS/Minutes/2025/20250121%20CWRWS%20JPB%20Minutes%20PDF.pdf
-  - reason: deferred (max_new_reached (5))
-- **pending** — https://cms2.revize.com/revize/casperwy/CWRWS/Minutes/2025/20250218%20CWRWS%20JPB%20Minutes%20PDF.pdf?t=202604101818110&t=202604101818110
-  - reason: deferred (max_new_reached (5))
-- **pending** — https://cms2.revize.com/revize/casperwy/CWRWS/Minutes/2025/20250318%20CWRWS%20JPB%20Minutes%20PDF.pdf?t=202604101817010&t=202604101817010
-  - reason: deferred (max_new_reached (5))
-- **pending** — https://cms2.revize.com/revize/casperwy/CWRWS/Minutes/2025/20250415%20CWRWS%20JPB%20Minutes%20PDF.pdf
-  - reason: deferred (max_new_reached (5))
-- **pending** — https://cms2.revize.com/revize/casperwy/CWRWS/Minutes/2026/2025.06.17%20CWRWS%20JPB%20Minutes.pdf
-  - reason: deferred (max_new_reached (5))
-- **pending** — https://cms2.revize.com/revize/casperwy/CWRWS/Minutes/2026/2026.02.17%20CWRWS%20JPB%20Minutes.pdf?t=202603311722460&t=202603311722460
-  - reason: deferred (max_new_reached (5))
-- **pending** — https://cms2.revize.com/revize/casperwy/Documents/Business/Bids/2026%20Holiday%20Square%20RFP%20Combined.pdf
-  - reason: deferred (max_new_reached (5))
-- **pending** — https://cms2.revize.com/revize/casperwy/Documents/Business/Bids/Confined%20Space%20Prop%20RFP.pdf
-  - reason: deferred (max_new_reached (5))
+- **robots_refused** — https://cms2.revize.com/revize/casperwy/ARAJPB%20agendas%20and%20minutes/March%202026%20Minutes%20-%20signed.pdf
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/ARAJPB%20agendas%20and%20minutes/March%202026%20Minutes%20-%20signed.pdf
+- **robots_refused** — https://cms2.revize.com/revize/casperwy/ARAJPB%20agendas%20and%20minutes/September%202025%20signed%20Minutes.pdf
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/ARAJPB%20agendas%20and%20minutes/September%202025%20signed%20Minutes.pdf
+- **robots_refused** — https://cms2.revize.com/revize/casperwy/behavioral-interviewing.pdf
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/behavioral-interviewing.pdf
+- **robots_refused** — https://cms2.revize.com/revize/casperwy/Casper%20Fire-EMS%20Unifrom%20RFP%202026.pdf?t=202603191627480&t=202603191627480
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Casper%20Fire-EMS%20Unifrom%20RFP%202026.pdf?t=202603191627480&t=202603191627480
+- **robots_refused** — https://cms2.revize.com/revize/casperwy/CCPD%20Bylaws%2010.28.24.pdf
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/CCPD%20Bylaws%2010.28.24.pdf
+- **robots_refused** — https://cms2.revize.com/revize/casperwy/Civil%20Service%20Commission%20Minutes/Civil%20Service%20Commission%20Minutes%20August%206,%202025.pdf
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Civil%20Service%20Commission%20Minutes/Civil%20Service%20Commission%20Minutes%20August%206,%202025.pdf
+- **failed** — https://www.casperwy.gov/common/pages/DownloadFileByUrl.aspx?key=q8wvIL13MxpByBgLCWf%2fq6gHfBDwagLt9ZLL%2fxE2cMPW3cf6j2vVz5uMjibUfqzOv%2bAf8Kqt1LSGUG1Gu8jJWPmfKrPgra3TI9av4lvKiShEd1PMPncbV77B2S6NBT9m3EtZdRbiBtIvJcvWjX6y4BtMOFftXALRFJ0I8j0CyYW9v1Qf0xSvkm%2f0xC3PXVGI4r9WfLYSJZ7%2bMXgsjK1Bgz9moQJ2QKZ%2fsxCk4Jb3GzD7vYt4
+  - reason: <urlopen error timed out>
+- **robots_refused** — https://cms2.revize.com/revize/casperwy/Community%20Development/Building%20Division/Annual%20Building%20Reports/2020%20Annual%20Building%20Report.pdf
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Community%20Development/Building%20Division/Annual%20Building%20Reports/2020%20Annual%20Building%20Report.pdf
+- **robots_refused** — https://cms2.revize.com/revize/casperwy/Community%20Development/Building%20Division/Annual%20Building%20Reports/Annual%20Building%20Report%202023.pdf?t=202602021229580
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Community%20Development/Building%20Division/Annual%20Building%20Reports/Annual%20Building%20Report%202023.pdf?t=202602021229580
+- **robots_refused** — https://cms2.revize.com/revize/casperwy/Community%20Development/Building%20Division/Annual%20Building%20Reports/Annual%20Building%20Report%202025.pdf
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Community%20Development/Building%20Division/Annual%20Building%20Reports/Annual%20Building%20Report%202025.pdf
+- **robots_refused** — https://cms2.revize.com/revize/casperwy/Community%20Development/Building%20Division/Annual%20Building%20Reports/BUILDING%20DIVISION%202021%20End%20of%20Year.pdf
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Community%20Development/Building%20Division/Annual%20Building%20Reports/BUILDING%20DIVISION%202021%20End%20of%20Year.pdf
+- **robots_refused** — https://cms2.revize.com/revize/casperwy/Community%20Development/Building%20Division/December%202025%20Monthly%20Building%20Report.pdf
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Community%20Development/Building%20Division/December%202025%20Monthly%20Building%20Report.pdf
+- **robots_refused** — https://cms2.revize.com/revize/casperwy/Community%20Development/Building%20Division/July%202025%20Monthly%20Building%20Report.pdf
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Community%20Development/Building%20Division/July%202025%20Monthly%20Building%20Report.pdf
+- **robots_refused** — https://cms2.revize.com/revize/casperwy/Community%20Development/Building%20Division/Monthly%20Building%20Reports/Building%20Report%20April%202026.pdf?t=202605051535020
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Community%20Development/Building%20Division/Monthly%20Building%20Reports/Building%20Report%20April%202026.pdf?t=202605051535020
+- **robots_refused** — https://cms2.revize.com/revize/casperwy/Community%20Development/Building%20Division/Monthly%20Building%20Reports/Building%20Report%20February%202026.pdf
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Community%20Development/Building%20Division/Monthly%20Building%20Reports/Building%20Report%20February%202026.pdf
+- **robots_refused** — https://cms2.revize.com/revize/casperwy/Community%20Development/Building%20Division/Monthly%20Building%20Reports/Building%20Report%20January%202026.pdf
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Community%20Development/Building%20Division/Monthly%20Building%20Reports/Building%20Report%20January%202026.pdf
+- **robots_refused** — https://cms2.revize.com/revize/casperwy/Community%20Development/Building%20Division/Monthly%20Building%20Reports/Building%20Report%20June%202026.pdf
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Community%20Development/Building%20Division/Monthly%20Building%20Reports/Building%20Report%20June%202026.pdf
+- **robots_refused** — https://cms2.revize.com/revize/casperwy/Community%20Development/Building%20Division/Monthly%20Building%20Reports/Building%20Report%20March%202026.pdf
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Community%20Development/Building%20Division/Monthly%20Building%20Reports/Building%20Report%20March%202026.pdf
+- **robots_refused** — https://cms2.revize.com/revize/casperwy/Community%20Development/Building%20Division/Monthly%20Building%20Reports/Building%20Report%20May%202026.pdf
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Community%20Development/Building%20Division/Monthly%20Building%20Reports/Building%20Report%20May%202026.pdf
+- **robots_refused** — https://cms2.revize.com/revize/casperwy/Community%20Development/License%20Applications/Contractor%20License%20Change%20Application%20Revised.pdf?t=202602061700030&t=202602061700030
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Community%20Development/License%20Applications/Contractor%20License%20Change%20Application%20Revised.pdf?t=202602061700030&t=202602061700030
+- **robots_refused** — https://cms2.revize.com/revize/casperwy/Community%20Development/License%20Applications/Electrical%20Contractor%20License%20Information%20PDF.pdf?t=202602061654040&t=202602061654040
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Community%20Development/License%20Applications/Electrical%20Contractor%20License%20Information%20PDF.pdf?t=202602061654040&t=202602061654040
+- **robots_refused** — https://cms2.revize.com/revize/casperwy/Community%20Development/License%20Applications/Electrical%20Contractor%20Revised%20Application%20Form.pdf?t=202602061655160&t=202602061655160
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Community%20Development/License%20Applications/Electrical%20Contractor%20Revised%20Application%20Form.pdf?t=202602061655160&t=202602061655160
+- **robots_refused** — https://cms2.revize.com/revize/casperwy/Community%20Development/License%20Applications/General%20Contractor%20Application%20Revised%20Cover%20Sheet%20(Current%20Fees).pdf
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Community%20Development/License%20Applications/General%20Contractor%20Application%20Revised%20Cover%20Sheet%20(Current%20Fees).pdf
+- **robots_refused** — https://cms2.revize.com/revize/casperwy/Community%20Development/License%20Applications/General%20Contractor%20Revised%20Application%20Form.pdf
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Community%20Development/License%20Applications/General%20Contractor%20Revised%20Application%20Form.pdf
+- **robots_refused** — https://cms2.revize.com/revize/casperwy/Community%20Development/License%20Applications/Plumbing%20and%20Mechanical%20Revised%20Application%20Form.pdf
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Community%20Development/License%20Applications/Plumbing%20and%20Mechanical%20Revised%20Application%20Form.pdf
+- **robots_refused** — https://cms2.revize.com/revize/casperwy/Community%20Development/License%20Applications/Plumbing%20and%20Mechanical%20Revised%20Cover%20Sheet%20(Current%20Fees).pdf
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Community%20Development/License%20Applications/Plumbing%20and%20Mechanical%20Revised%20Cover%20Sheet%20(Current%20Fees).pdf
+- **robots_refused** — https://cms2.revize.com/revize/casperwy/Community%20Development/License%20Applications/Reciprocal%20License%20Revised%20Application%20Form.pdf?t=202602061659040&t=202602061659040
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Community%20Development/License%20Applications/Reciprocal%20License%20Revised%20Application%20Form.pdf?t=202602061659040&t=202602061659040
+- **robots_refused** — https://cms2.revize.com/revize/casperwy/Community%20Development/Licensed%20Contractos/Currently%20Licensed%20Contractors%20April%201,%202026.pdf
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Community%20Development/Licensed%20Contractos/Currently%20Licensed%20Contractors%20April%201,%202026.pdf
+- **robots_refused** — https://cms2.revize.com/revize/casperwy/Community%20Development/Licensed%20Contractos/May%201,%202026%20Licensed%20Contractors.pdf
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Community%20Development/Licensed%20Contractos/May%201,%202026%20Licensed%20Contractors.pdf
+- **robots_refused** — https://cms2.revize.com/revize/casperwy/Community%20Development/Transit/Documents/Reduced%20Fare/LINK%20Registration%20Form%20-%20Fillable.pdf?t=202511181716220&t=202511181716220
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Community%20Development/Transit/Documents/Reduced%20Fare/LINK%20Registration%20Form%20-%20Fillable.pdf?t=202511181716220&t=202511181716220
+- **robots_refused** — https://cms2.revize.com/revize/casperwy/Community%20Development/Transit/Documents/Reduced%20Fare/LINK%20Registration%20Form%20-%20PDF.pdf
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Community%20Development/Transit/Documents/Reduced%20Fare/LINK%20Registration%20Form%20-%20PDF.pdf
+- **robots_refused** — https://cms2.revize.com/revize/casperwy/Community%20Development/Transit/Press%20Release/General%20Press%20Release/Press%20Release-Fare%20Increase%20Effective%20October%201%202025.docx
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Community%20Development/Transit/Press%20Release/General%20Press%20Release/Press%20Release-Fare%20Increase%20Effective%20October%201%202025.docx
+- **robots_refused** — https://cms2.revize.com/revize/casperwy/Community%20Development/Transit/Press%20Release/Holiday%20Press%20Release/FINAL-%20Thanksgiving%20Holiday%20Casper%20Area%20Transit%202025%20Schedule.docx.pdf
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Community%20Development/Transit/Press%20Release/Holiday%20Press%20Release/FINAL-%20Thanksgiving%20Holiday%20Casper%20Area%20Transit%202025%20Schedule.docx.pdf
+- **robots_refused** — https://cms2.revize.com/revize/casperwy/CWRWS/Agendas/2025.07.15%20CWRWS%20JPB%20Agenda.pdf
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/CWRWS/Agendas/2025.07.15%20CWRWS%20JPB%20Agenda.pdf
+- **robots_refused** — https://cms2.revize.com/revize/casperwy/CWRWS/Agendas/2025.08.19%20CWRWS%20JPB%20Agenda.pdf
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/CWRWS/Agendas/2025.08.19%20CWRWS%20JPB%20Agenda.pdf
+- **robots_refused** — https://cms2.revize.com/revize/casperwy/CWRWS/Agendas/2025.10.21%20CWRWS%20JPB%20Agenda.pdf
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/CWRWS/Agendas/2025.10.21%20CWRWS%20JPB%20Agenda.pdf
+- **robots_refused** — https://cms2.revize.com/revize/casperwy/CWRWS/Agendas/2025.12.16%20CWRWS%20JPB%20Agenda.pdf?t=202603311658430&t=202603311658430
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/CWRWS/Agendas/2025.12.16%20CWRWS%20JPB%20Agenda.pdf?t=202603311658430&t=202603311658430
+- **robots_refused** — https://cms2.revize.com/revize/casperwy/CWRWS/Agendas/2026.02.17%20CWRWS%20JPB%20Agenda.pdf
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/CWRWS/Agendas/2026.02.17%20CWRWS%20JPB%20Agenda.pdf
+- **robots_refused** — https://cms2.revize.com/revize/casperwy/CWRWS/Agendas/2026/2026.01.20%20CWRWS%20JPB%20Agenda.pdf?t=202603311701290&t=202603311701290
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/CWRWS/Agendas/2026/2026.01.20%20CWRWS%20JPB%20Agenda.pdf?t=202603311701290&t=202603311701290
+- **robots_refused** — https://cms2.revize.com/revize/casperwy/CWRWS/Agendas/2026/2026.03.17%20CWRWS%20JPB%20Agenda.pdf?t=202603311702100&t=202603311702100
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/CWRWS/Agendas/2026/2026.03.17%20CWRWS%20JPB%20Agenda.pdf?t=202603311702100&t=202603311702100
+- **robots_refused** — https://cms2.revize.com/revize/casperwy/CWRWS/Minutes/2023/20230117%20CWRWS%20JPB%20Minutes%20PDF.pdf
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/CWRWS/Minutes/2023/20230117%20CWRWS%20JPB%20Minutes%20PDF.pdf
+- **robots_refused** — https://cms2.revize.com/revize/casperwy/CWRWS/Minutes/2023/20230221%20CWRWS%20JPB%20Minutes%20PDF.pdf
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/CWRWS/Minutes/2023/20230221%20CWRWS%20JPB%20Minutes%20PDF.pdf
+- **robots_refused** — https://cms2.revize.com/revize/casperwy/CWRWS/Minutes/2023/20230321%20CWRWS%20JPB%20Minutes%20PDF.pdf
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/CWRWS/Minutes/2023/20230321%20CWRWS%20JPB%20Minutes%20PDF.pdf
+- **robots_refused** — https://cms2.revize.com/revize/casperwy/CWRWS/Minutes/2023/20230418%20CWRWS%20JPB%20Minutes%20PDF.pdf
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/CWRWS/Minutes/2023/20230418%20CWRWS%20JPB%20Minutes%20PDF.pdf
+- **robots_refused** — https://cms2.revize.com/revize/casperwy/CWRWS/Minutes/2023/20230516%20CWRWS%20JPB%20Minutes%20PDF.pdf?t=202604101836010&t=202604101836010
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/CWRWS/Minutes/2023/20230516%20CWRWS%20JPB%20Minutes%20PDF.pdf?t=202604101836010&t=202604101836010
+- **robots_refused** — https://cms2.revize.com/revize/casperwy/CWRWS/Minutes/2023/20230620%20CWRWS%20JPB%20Minutes%20PDF.pdf?t=202604101836460&t=202604101836460
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/CWRWS/Minutes/2023/20230620%20CWRWS%20JPB%20Minutes%20PDF.pdf?t=202604101836460&t=202604101836460
+- **robots_refused** — https://cms2.revize.com/revize/casperwy/CWRWS/Minutes/2023/20230718%20CWRWS%20JPB%20Minutes%20PDF.pdf
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/CWRWS/Minutes/2023/20230718%20CWRWS%20JPB%20Minutes%20PDF.pdf
+- **robots_refused** — https://cms2.revize.com/revize/casperwy/CWRWS/Minutes/2023/20230815%20CWRWS%20JPB%20Minutes%20PDF.pdf?t=202604101838000&t=202604101838000
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/CWRWS/Minutes/2023/20230815%20CWRWS%20JPB%20Minutes%20PDF.pdf?t=202604101838000&t=202604101838000
+- **robots_refused** — https://cms2.revize.com/revize/casperwy/CWRWS/Minutes/2023/20230919%20CWRWS%20JPB%20Minutes%20PDF.pdf?t=202604101838300&t=202604101838300
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/CWRWS/Minutes/2023/20230919%20CWRWS%20JPB%20Minutes%20PDF.pdf?t=202604101838300&t=202604101838300
+- **robots_refused** — https://cms2.revize.com/revize/casperwy/CWRWS/Minutes/2023/20231017%20CWRWS%20JPB%20Minutes%20PDF.pdf
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/CWRWS/Minutes/2023/20231017%20CWRWS%20JPB%20Minutes%20PDF.pdf
+- **robots_refused** — https://cms2.revize.com/revize/casperwy/CWRWS/Minutes/2023/20231114%20CWRWS%20JPB%20Minutes%20PDF.pdf
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/CWRWS/Minutes/2023/20231114%20CWRWS%20JPB%20Minutes%20PDF.pdf
+- **robots_refused** — https://cms2.revize.com/revize/casperwy/CWRWS/Minutes/2023/20231212%20CWRWS%20JPB%20Minutes%20PDF.pdf
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/CWRWS/Minutes/2023/20231212%20CWRWS%20JPB%20Minutes%20PDF.pdf
+- **robots_refused** — https://cms2.revize.com/revize/casperwy/CWRWS/Minutes/2024/20240116%20CWRWS%20JPB%20Minutes%20PDF.pdf
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/CWRWS/Minutes/2024/20240116%20CWRWS%20JPB%20Minutes%20PDF.pdf
+- **robots_refused** — https://cms2.revize.com/revize/casperwy/CWRWS/Minutes/2024/20240227%20CWRWS%20JPB%20Minutes%20PDF.pdf
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/CWRWS/Minutes/2024/20240227%20CWRWS%20JPB%20Minutes%20PDF.pdf
+- **robots_refused** — https://cms2.revize.com/revize/casperwy/CWRWS/Minutes/2024/20240319%20CWRWS%20JPB%20Minutes%20PDF.pdf
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/CWRWS/Minutes/2024/20240319%20CWRWS%20JPB%20Minutes%20PDF.pdf
+- **robots_refused** — https://cms2.revize.com/revize/casperwy/CWRWS/Minutes/2024/20240416%20CWRWS%20JPB%20Minutes%20PDF.pdf
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/CWRWS/Minutes/2024/20240416%20CWRWS%20JPB%20Minutes%20PDF.pdf
+- **robots_refused** — https://cms2.revize.com/revize/casperwy/CWRWS/Minutes/2024/20240521%20CWRWS%20JPB%20Minutes%20PDF.pdf?t=202604101824380&t=202604101824380
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/CWRWS/Minutes/2024/20240521%20CWRWS%20JPB%20Minutes%20PDF.pdf?t=202604101824380&t=202604101824380
+- **robots_refused** — https://cms2.revize.com/revize/casperwy/CWRWS/Minutes/2024/20240618%20CWRWS%20JPB%20Minutes%20PDF.pdf
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/CWRWS/Minutes/2024/20240618%20CWRWS%20JPB%20Minutes%20PDF.pdf
+- **robots_refused** — https://cms2.revize.com/revize/casperwy/CWRWS/Minutes/2024/20240820%20CWRWS%20JPB%20Minutes%20PDF.pdf
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/CWRWS/Minutes/2024/20240820%20CWRWS%20JPB%20Minutes%20PDF.pdf
+- **robots_refused** — https://cms2.revize.com/revize/casperwy/CWRWS/Minutes/2024/20240917%20CWRWS%20JPB%20Minutes%20PDF.pdf?t=202604101821300&t=202604101821300
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/CWRWS/Minutes/2024/20240917%20CWRWS%20JPB%20Minutes%20PDF.pdf?t=202604101821300&t=202604101821300
+- **robots_refused** — https://cms2.revize.com/revize/casperwy/CWRWS/Minutes/2024/20241015%20CWRWS%20JPB%20Minutes%20PDF.pdf
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/CWRWS/Minutes/2024/20241015%20CWRWS%20JPB%20Minutes%20PDF.pdf
+- **robots_refused** — https://cms2.revize.com/revize/casperwy/CWRWS/Minutes/2024/20241217%20CWRWS%20JPB%20Minutes%20PDF.pdf
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/CWRWS/Minutes/2024/20241217%20CWRWS%20JPB%20Minutes%20PDF.pdf
+- **robots_refused** — https://cms2.revize.com/revize/casperwy/CWRWS/Minutes/2025/2025.05.20%20CWRWS%20JPB%20Minutes%20PDF.pdf
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/CWRWS/Minutes/2025/2025.05.20%20CWRWS%20JPB%20Minutes%20PDF.pdf
+- **robots_refused** — https://cms2.revize.com/revize/casperwy/CWRWS/Minutes/2025/2025.07.15%20CWRWS%20JPB%20Minutes.pdf
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/CWRWS/Minutes/2025/2025.07.15%20CWRWS%20JPB%20Minutes.pdf
+- **robots_refused** — https://cms2.revize.com/revize/casperwy/CWRWS/Minutes/2025/2025.09.16%20CWRWS%20JBP%20Minutes.pdf
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/CWRWS/Minutes/2025/2025.09.16%20CWRWS%20JBP%20Minutes.pdf
+- **robots_refused** — https://cms2.revize.com/revize/casperwy/CWRWS/Minutes/2025/2025.10.21%20CWRWS%20JPB%20Minutes.pdf
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/CWRWS/Minutes/2025/2025.10.21%20CWRWS%20JPB%20Minutes.pdf
+- **robots_refused** — https://cms2.revize.com/revize/casperwy/CWRWS/Minutes/2025/2025.11.18%20CWRWS%20JPB%20Minutes.pdf
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/CWRWS/Minutes/2025/2025.11.18%20CWRWS%20JPB%20Minutes.pdf
+- **robots_refused** — https://cms2.revize.com/revize/casperwy/CWRWS/Minutes/2025/20250121%20CWRWS%20JPB%20Minutes%20PDF.pdf
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/CWRWS/Minutes/2025/20250121%20CWRWS%20JPB%20Minutes%20PDF.pdf
+- **robots_refused** — https://cms2.revize.com/revize/casperwy/CWRWS/Minutes/2025/20250218%20CWRWS%20JPB%20Minutes%20PDF.pdf?t=202604101818110&t=202604101818110
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/CWRWS/Minutes/2025/20250218%20CWRWS%20JPB%20Minutes%20PDF.pdf?t=202604101818110&t=202604101818110
+- **robots_refused** — https://cms2.revize.com/revize/casperwy/CWRWS/Minutes/2025/20250318%20CWRWS%20JPB%20Minutes%20PDF.pdf?t=202604101817010&t=202604101817010
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/CWRWS/Minutes/2025/20250318%20CWRWS%20JPB%20Minutes%20PDF.pdf?t=202604101817010&t=202604101817010
+- **robots_refused** — https://cms2.revize.com/revize/casperwy/CWRWS/Minutes/2025/20250415%20CWRWS%20JPB%20Minutes%20PDF.pdf
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/CWRWS/Minutes/2025/20250415%20CWRWS%20JPB%20Minutes%20PDF.pdf
+- **robots_refused** — https://cms2.revize.com/revize/casperwy/CWRWS/Minutes/2026/2025.06.17%20CWRWS%20JPB%20Minutes.pdf
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/CWRWS/Minutes/2026/2025.06.17%20CWRWS%20JPB%20Minutes.pdf
+- **robots_refused** — https://cms2.revize.com/revize/casperwy/CWRWS/Minutes/2026/2026.02.17%20CWRWS%20JPB%20Minutes.pdf?t=202603311722460&t=202603311722460
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/CWRWS/Minutes/2026/2026.02.17%20CWRWS%20JPB%20Minutes.pdf?t=202603311722460&t=202603311722460
+- **robots_refused** — https://cms2.revize.com/revize/casperwy/Documents/Business/Bids/2026%20Holiday%20Square%20RFP%20Combined.pdf
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Business/Bids/2026%20Holiday%20Square%20RFP%20Combined.pdf
+- **robots_refused** — https://cms2.revize.com/revize/casperwy/Documents/Business/Bids/Confined%20Space%20Prop%20RFP.pdf
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Business/Bids/Confined%20Space%20Prop%20RFP.pdf
 - **robots_refused** — https://www.casperwy.gov/Documents/Business/Bids/One (1) New 53' Box Van Trailer.docx?t=202508180936090
   - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Business/Bids/One%20(1)%20New%2053'%20Box%20Van%20Trailer.docx?t=202508180936090
 - **robots_refused** — https://www.casperwy.gov/Documents/Business/Bids/One (1) New Compact Pickup Truck.doc?t=202508180936090
@@ -208,8 +206,8 @@ Generated from [casperwy.gov](https://www.casperwy.gov) via the site sitemaps an
   - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Business/Bids/One%20(1)%20New%20One-Ton%20Crew%20Cab%20Pickup%20Truck.docx?t=202508261044040
 - **robots_refused** — https://www.casperwy.gov/Documents/Business/Bids/One (1) New Rear-Loading, 20 yard, Sanitation Truck.docx?t=202508180936090
   - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Business/Bids/One%20(1)%20New%20Rear-Loading,%2020%20yard,%20Sanitation%20Truck.docx?t=202508180936090
-- **pending** — https://cms2.revize.com/revize/casperwy/Documents/Business/Bids/Public%20Hearing%20Notice%20-%20CDBG%20-%20August%202025.pdf
-  - reason: deferred (max_new_reached (5))
+- **robots_refused** — https://cms2.revize.com/revize/casperwy/Documents/Business/Bids/Public%20Hearing%20Notice%20-%20CDBG%20-%20August%202025.pdf
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Business/Bids/Public%20Hearing%20Notice%20-%20CDBG%20-%20August%202025.pdf
 - **robots_refused** — https://www.casperwy.gov/Documents/Business/Bids/RFP Tree Lighting Services 2025.pdf?t=202508221259500
   - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Business/Bids/RFP%20Tree%20Lighting%20Services%202025.pdf?t=202508221259500
 - **robots_refused** — https://www.casperwy.gov/Documents/Business/Bids/Six (6) New 19,000 lb. Portable Lifts.doc?t=202508180936120
@@ -218,8 +216,8 @@ Generated from [casperwy.gov](https://www.casperwy.gov) via the site sitemaps an
   - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Business/Bids/TRIB%20AD%20FOR%20Homax%20Oil%20Sales.rtf?t=202508180936140
 - **robots_refused** — https://www.casperwy.gov/Documents/Business/Bids/TRIB AD FOR JJM HYT CPR Hospitality.rtf?t=202508180936140
   - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Business/Bids/TRIB%20AD%20FOR%20JJM%20HYT%20CPR%20Hospitality.rtf?t=202508180936140
-- **pending** — https://cms2.revize.com/revize/casperwy/Documents/Business/Bids/Two%20(2)%20New%20Front%20Loading,%2040%20yard,%20Sanitation%20Truck.doc
-  - reason: deferred (max_new_reached (5))
+- **robots_refused** — https://cms2.revize.com/revize/casperwy/Documents/Business/Bids/Two%20(2)%20New%20Front%20Loading,%2040%20yard,%20Sanitation%20Truck.doc
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Business/Bids/Two%20(2)%20New%20Front%20Loading,%2040%20yard,%20Sanitation%20Truck.doc
 - **robots_refused** — https://www.casperwy.gov/Documents/Business/Bids/Two (2) New Front-Loading Sanitation Trucks.docx?t=202508180936140
   - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Business/Bids/Two%20(2)%20New%20Front-Loading%20Sanitation%20Trucks.docx?t=202508180936140
 - **robots_refused** — https://www.casperwy.gov/Documents/Business/Bids/Two (2) New Side-Loading, 27 yard, Sanitation Trucks.docx?t=202508180936140
@@ -228,70 +226,70 @@ Generated from [casperwy.gov](https://www.casperwy.gov) via the site sitemaps an
   - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Business/Fee%20Schedules/Resolution%20No.%2017-220%20Community%20Development%20Fee%20Schedule.pdf?t=202508180936110
 - **robots_refused** — https://www.casperwy.gov/Documents/Business/Fee Schedules/Resolution No. 18-96 Wireless Communications Facilities Application Fees.pdf?t=202508180936110
   - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Business/Fee%20Schedules/Resolution%20No.%2018-96%20Wireless%20Communications%20Facilities%20Application%20Fees.pdf?t=202508180936110
-- **pending** — https://cms2.revize.com/revize/casperwy/Documents/Community/%20Fire-EMS/Training/DrillTowerSpotlight.pdf
-  - reason: deferred (max_new_reached (5))
-- **pending** — https://cms2.revize.com/revize/casperwy/Documents/Community/%20Fire-EMS/Training/HazmatEquipmentSpotlightPID2011.pdf
-  - reason: deferred (max_new_reached (5))
-- **pending** — https://cms2.revize.com/revize/casperwy/Documents/Community/Environment%20and%20Waste/Platte%20River%20Revival/Study%20and%20Design%20North%20Platte%20River%20Restoration/2016-Robertson-Annual%20Monitoring%20Report%20for%20the%20North%20Platte%20River%20Restoration%20Project.pdf
-  - reason: deferred (max_new_reached (5))
-- **pending** — https://cms2.revize.com/revize/casperwy/Documents/Community/Environment%20and%20Waste/Platte%20River%20Revival/Study%20and%20Design%20North%20Platte%20River%20Restoration/As-Built%20Drawings%20-%20NPRR%201st%20Street%20Reach%20-%202019-2020.pdf
-  - reason: deferred (max_new_reached (5))
-- **pending** — https://cms2.revize.com/revize/casperwy/Documents/Community/Environment%20and%20Waste/Platte%20River%20Revival/Study%20and%20Design%20North%20Platte%20River%20Restoration/Citizen%20Science%20RussianOlive-QAQC_RPT%202018.pdf
-  - reason: deferred (max_new_reached (5))
-- **pending** — https://cms2.revize.com/revize/casperwy/Documents/Community/Environment%20and%20Waste/Platte%20River%20Revival/Study%20and%20Design%20North%20Platte%20River%20Restoration/Field_Observations_N_Platte-Knife%20River%20Reach.pdf
-  - reason: deferred (max_new_reached (5))
-- **pending** — https://cms2.revize.com/revize/casperwy/Documents/Community/Environment%20and%20Waste/Platte%20River%20Revival/Study%20and%20Design%20North%20Platte%20River%20Restoration/Monitoring%20report%20-%20Morad%20-%20year3_2018.pdf?t=202508180936080
-  - reason: deferred (max_new_reached (5))
-- **pending** — https://cms2.revize.com/revize/casperwy/Documents/Community/Environment%20and%20Waste/Platte%20River%20Revival/Study%20and%20Design%20North%20Platte%20River%20Restoration/Morad_Park_As_Built_signed.pdf
-  - reason: deferred (max_new_reached (5))
-- **pending** — https://cms2.revize.com/revize/casperwy/Documents/Community/Environment%20and%20Waste/Platte%20River%20Revival/Study%20and%20Design%20North%20Platte%20River%20Restoration/North%20Casper%20and%20Knife%20River%20Gantt%20Table.xlsx
-  - reason: deferred (max_new_reached (5))
-- **pending** — https://cms2.revize.com/revize/casperwy/Documents/Community/Environment%20and%20Waste/Platte%20River%20Revival/Study%20and%20Design%20North%20Platte%20River%20Restoration/North%20Platte%20Master%20Plan_FINAL%2005-27-2012_llb_ra%20FULL%20(1).pdf
-  - reason: deferred (max_new_reached (5))
-- **pending** — https://cms2.revize.com/revize/casperwy/Documents/Community/Environment%20and%20Waste/Platte%20River%20Revival/Study%20and%20Design%20North%20Platte%20River%20Restoration/North%20Platte%20River%20Restoration%20Cultural%20Evaluation_SWCA%20(1)%20(1).docx
-  - reason: deferred (max_new_reached (5))
-- **pending** — https://cms2.revize.com/revize/casperwy/Documents/Community/Environment%20and%20Waste/Platte%20River%20Revival/Study%20and%20Design%20North%20Platte%20River%20Restoration/North%20Platte%20River%20Restoration%20WY%20Blvd-WTP%20Reach%20As-Builts%20(2).pdf
-  - reason: deferred (max_new_reached (5))
-- **pending** — https://cms2.revize.com/revize/casperwy/Documents/Community/Environment%20and%20Waste/Platte%20River%20Revival/Study%20and%20Design%20North%20Platte%20River%20Restoration/NPlatte_River_Existing_Erosion_Rates.pdf
-  - reason: deferred (max_new_reached (5))
-- **pending** — https://cms2.revize.com/revize/casperwy/Documents/Community/Environment%20and%20Waste/Platte%20River%20Revival/Study%20and%20Design%20North%20Platte%20River%20Restoration/Proposed%20Habitat%20Connectivity%20map.pdf
-  - reason: deferred (max_new_reached (5))
-- **pending** — https://cms2.revize.com/revize/casperwy/Documents/Community/Environment%20and%20Waste/Platte%20River%20Revival/Study%20and%20Design%20North%20Platte%20River%20Restoration/TM1_VegSoils_PrelimResults_20221219.pdf
-  - reason: deferred (max_new_reached (5))
-- **pending** — https://cms2.revize.com/revize/casperwy/Documents/Community/Environment%20and%20Waste/Platte%20River%20Revival/WWNRT%20Closeout%20Report/2016-Robertson-Annual%20Monitoring%20Report%20for%20the%20North%20Platte%20River%20Restoration%20Project.pdf
-  - reason: deferred (max_new_reached (5))
-- **pending** — https://cms2.revize.com/revize/casperwy/Documents/Community/Environment%20and%20Waste/Platte%20River%20Revival/WWNRT%20Closeout%20Report/2022_yr-1_NPFST_SQT_Report%20SMALLER.pdf
-  - reason: deferred (max_new_reached (5))
-- **pending** — https://cms2.revize.com/revize/casperwy/Documents/Community/Environment%20and%20Waste/Platte%20River%20Revival/WWNRT%20Closeout%20Report/Monitoring%20report%20-%20Morad%20-%20year3_2018.pdf
-  - reason: deferred (max_new_reached (5))
-- **pending** — https://cms2.revize.com/revize/casperwy/Documents/Community/Environment%20and%20Waste/Platte%20River%20Revival/WWNRT%20Closeout%20Report/Monitoring%20report%20-%20Wy%20Blvd%20Water%20Trt%20-%20year3%20-%202019.pdf
-  - reason: deferred (max_new_reached (5))
-- **pending** — https://cms2.revize.com/revize/casperwy/Documents/Community/Highland%20Cemetery/Decorations%20Policy/Highland%20Cemetery%20Rules%20and%20Regulations.pdf
-  - reason: deferred (max_new_reached (5))
-- **pending** — https://cms2.revize.com/revize/casperwy/Documents/Community/Metro%20Animal%20Services/File%20A%20Complaint/cpd_complaint.pdf
-  - reason: deferred (max_new_reached (5))
-- **pending** — https://cms2.revize.com/revize/casperwy/Documents/Community/Police/Employment/Police%20Officer%20Jobs/Current%20Hiring%20Process/behavioral-interviewing.pdf
-  - reason: deferred (max_new_reached (5))
-- **pending** — https://cms2.revize.com/revize/casperwy/Documents/Community/Police/Employment/Police%20Officer%20Jobs/Female-PT-Numbers-1.pdf
-  - reason: deferred (max_new_reached (5))
-- **pending** — https://cms2.revize.com/revize/casperwy/Documents/Community/Police/Employment/Police%20Officer%20Jobs/Male-PT-Numbers.pdf
-  - reason: deferred (max_new_reached (5))
-- **pending** — https://cms2.revize.com/revize/casperwy/Documents/Community/Urban%20Renewal/2002%20Casper%20Urban%20Renewal%20Plan%20-%20No%20Appendix.pdf
-  - reason: deferred (max_new_reached (5))
-- **pending** — https://cms2.revize.com/revize/casperwy/Documents/Community/Urban%20Renewal/AdoptedMasterPlan_Sept07.pdf
-  - reason: deferred (max_new_reached (5))
-- **pending** — https://cms2.revize.com/revize/casperwy/Documents/Community/Urban%20Renewal/Final%20Land%20Use%20Plan_2016.pdf
-  - reason: deferred (max_new_reached (5))
-- **pending** — https://cms2.revize.com/revize/casperwy/Documents/Community/Urban%20Renewal/OYD%20Marketing%20Book.pdf
-  - reason: deferred (max_new_reached (5))
-- **pending** — https://cms2.revize.com/revize/casperwy/Documents/Explore/Fort%20Caspar%20Museum/Membership/2017%20New%20Logo%20Membership%20Brochure.pdf
-  - reason: deferred (max_new_reached (5))
-- **pending** — https://cms2.revize.com/revize/casperwy/Documents/Explore/Parks%20and%20Trails/Fees%20and%20Policies/HANDOUT%20Band%20Shell%20Rules%2004-2025.pdf
-  - reason: deferred (max_new_reached (5))
-- **pending** — https://cms2.revize.com/revize/casperwy/Documents/Explore/Parks%20and%20Trails/Marion%20Kreiner/ARC%20concepts.pdf?t=202509101531220&t=202509101531220
-  - reason: deferred (max_new_reached (5))
-- **pending** — https://cms2.revize.com/revize/casperwy/Documents/Explore/Parks%20and%20Trails/Support/Resolution%20No.%2019-195%20Donations,%20Memorials,%20and%20Sponsorship%20Contributions.pdf
-  - reason: deferred (max_new_reached (5))
+- **robots_refused** — https://cms2.revize.com/revize/casperwy/Documents/Community/%20Fire-EMS/Training/DrillTowerSpotlight.pdf
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Community/%20Fire-EMS/Training/DrillTowerSpotlight.pdf
+- **robots_refused** — https://cms2.revize.com/revize/casperwy/Documents/Community/%20Fire-EMS/Training/HazmatEquipmentSpotlightPID2011.pdf
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Community/%20Fire-EMS/Training/HazmatEquipmentSpotlightPID2011.pdf
+- **robots_refused** — https://cms2.revize.com/revize/casperwy/Documents/Community/Environment%20and%20Waste/Platte%20River%20Revival/Study%20and%20Design%20North%20Platte%20River%20Restoration/2016-Robertson-Annual%20Monitoring%20Report%20for%20the%20North%20Platte%20River%20Restoration%20Project.pdf
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Community/Environment%20and%20Waste/Platte%20River%20Revival/Study%20and%20Design%20North%20Platte%20River%20Restoration/2016-Robertson-Annual%20Monitoring%20Report%20for%20the%20North%20Platte%20River%20Restoration%20Project.pdf
+- **robots_refused** — https://cms2.revize.com/revize/casperwy/Documents/Community/Environment%20and%20Waste/Platte%20River%20Revival/Study%20and%20Design%20North%20Platte%20River%20Restoration/As-Built%20Drawings%20-%20NPRR%201st%20Street%20Reach%20-%202019-2020.pdf
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Community/Environment%20and%20Waste/Platte%20River%20Revival/Study%20and%20Design%20North%20Platte%20River%20Restoration/As-Built%20Drawings%20-%20NPRR%201st%20Street%20Reach%20-%202019-2020.pdf
+- **robots_refused** — https://cms2.revize.com/revize/casperwy/Documents/Community/Environment%20and%20Waste/Platte%20River%20Revival/Study%20and%20Design%20North%20Platte%20River%20Restoration/Citizen%20Science%20RussianOlive-QAQC_RPT%202018.pdf
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Community/Environment%20and%20Waste/Platte%20River%20Revival/Study%20and%20Design%20North%20Platte%20River%20Restoration/Citizen%20Science%20RussianOlive-QAQC_RPT%202018.pdf
+- **robots_refused** — https://cms2.revize.com/revize/casperwy/Documents/Community/Environment%20and%20Waste/Platte%20River%20Revival/Study%20and%20Design%20North%20Platte%20River%20Restoration/Field_Observations_N_Platte-Knife%20River%20Reach.pdf
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Community/Environment%20and%20Waste/Platte%20River%20Revival/Study%20and%20Design%20North%20Platte%20River%20Restoration/Field_Observations_N_Platte-Knife%20River%20Reach.pdf
+- **robots_refused** — https://cms2.revize.com/revize/casperwy/Documents/Community/Environment%20and%20Waste/Platte%20River%20Revival/Study%20and%20Design%20North%20Platte%20River%20Restoration/Monitoring%20report%20-%20Morad%20-%20year3_2018.pdf?t=202508180936080
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Community/Environment%20and%20Waste/Platte%20River%20Revival/Study%20and%20Design%20North%20Platte%20River%20Restoration/Monitoring%20report%20-%20Morad%20-%20year3_2018.pdf?t=202508180936080
+- **robots_refused** — https://cms2.revize.com/revize/casperwy/Documents/Community/Environment%20and%20Waste/Platte%20River%20Revival/Study%20and%20Design%20North%20Platte%20River%20Restoration/Morad_Park_As_Built_signed.pdf
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Community/Environment%20and%20Waste/Platte%20River%20Revival/Study%20and%20Design%20North%20Platte%20River%20Restoration/Morad_Park_As_Built_signed.pdf
+- **robots_refused** — https://cms2.revize.com/revize/casperwy/Documents/Community/Environment%20and%20Waste/Platte%20River%20Revival/Study%20and%20Design%20North%20Platte%20River%20Restoration/North%20Casper%20and%20Knife%20River%20Gantt%20Table.xlsx
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Community/Environment%20and%20Waste/Platte%20River%20Revival/Study%20and%20Design%20North%20Platte%20River%20Restoration/North%20Casper%20and%20Knife%20River%20Gantt%20Table.xlsx
+- **robots_refused** — https://cms2.revize.com/revize/casperwy/Documents/Community/Environment%20and%20Waste/Platte%20River%20Revival/Study%20and%20Design%20North%20Platte%20River%20Restoration/North%20Platte%20Master%20Plan_FINAL%2005-27-2012_llb_ra%20FULL%20(1).pdf
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Community/Environment%20and%20Waste/Platte%20River%20Revival/Study%20and%20Design%20North%20Platte%20River%20Restoration/North%20Platte%20Master%20Plan_FINAL%2005-27-2012_llb_ra%20FULL%20(1).pdf
+- **robots_refused** — https://cms2.revize.com/revize/casperwy/Documents/Community/Environment%20and%20Waste/Platte%20River%20Revival/Study%20and%20Design%20North%20Platte%20River%20Restoration/North%20Platte%20River%20Restoration%20Cultural%20Evaluation_SWCA%20(1)%20(1).docx
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Community/Environment%20and%20Waste/Platte%20River%20Revival/Study%20and%20Design%20North%20Platte%20River%20Restoration/North%20Platte%20River%20Restoration%20Cultural%20Evaluation_SWCA%20(1)%20(1).docx
+- **robots_refused** — https://cms2.revize.com/revize/casperwy/Documents/Community/Environment%20and%20Waste/Platte%20River%20Revival/Study%20and%20Design%20North%20Platte%20River%20Restoration/North%20Platte%20River%20Restoration%20WY%20Blvd-WTP%20Reach%20As-Builts%20(2).pdf
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Community/Environment%20and%20Waste/Platte%20River%20Revival/Study%20and%20Design%20North%20Platte%20River%20Restoration/North%20Platte%20River%20Restoration%20WY%20Blvd-WTP%20Reach%20As-Builts%20(2).pdf
+- **robots_refused** — https://cms2.revize.com/revize/casperwy/Documents/Community/Environment%20and%20Waste/Platte%20River%20Revival/Study%20and%20Design%20North%20Platte%20River%20Restoration/NPlatte_River_Existing_Erosion_Rates.pdf
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Community/Environment%20and%20Waste/Platte%20River%20Revival/Study%20and%20Design%20North%20Platte%20River%20Restoration/NPlatte_River_Existing_Erosion_Rates.pdf
+- **robots_refused** — https://cms2.revize.com/revize/casperwy/Documents/Community/Environment%20and%20Waste/Platte%20River%20Revival/Study%20and%20Design%20North%20Platte%20River%20Restoration/Proposed%20Habitat%20Connectivity%20map.pdf
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Community/Environment%20and%20Waste/Platte%20River%20Revival/Study%20and%20Design%20North%20Platte%20River%20Restoration/Proposed%20Habitat%20Connectivity%20map.pdf
+- **robots_refused** — https://cms2.revize.com/revize/casperwy/Documents/Community/Environment%20and%20Waste/Platte%20River%20Revival/Study%20and%20Design%20North%20Platte%20River%20Restoration/TM1_VegSoils_PrelimResults_20221219.pdf
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Community/Environment%20and%20Waste/Platte%20River%20Revival/Study%20and%20Design%20North%20Platte%20River%20Restoration/TM1_VegSoils_PrelimResults_20221219.pdf
+- **robots_refused** — https://cms2.revize.com/revize/casperwy/Documents/Community/Environment%20and%20Waste/Platte%20River%20Revival/WWNRT%20Closeout%20Report/2016-Robertson-Annual%20Monitoring%20Report%20for%20the%20North%20Platte%20River%20Restoration%20Project.pdf
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Community/Environment%20and%20Waste/Platte%20River%20Revival/WWNRT%20Closeout%20Report/2016-Robertson-Annual%20Monitoring%20Report%20for%20the%20North%20Platte%20River%20Restoration%20Project.pdf
+- **robots_refused** — https://cms2.revize.com/revize/casperwy/Documents/Community/Environment%20and%20Waste/Platte%20River%20Revival/WWNRT%20Closeout%20Report/2022_yr-1_NPFST_SQT_Report%20SMALLER.pdf
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Community/Environment%20and%20Waste/Platte%20River%20Revival/WWNRT%20Closeout%20Report/2022_yr-1_NPFST_SQT_Report%20SMALLER.pdf
+- **robots_refused** — https://cms2.revize.com/revize/casperwy/Documents/Community/Environment%20and%20Waste/Platte%20River%20Revival/WWNRT%20Closeout%20Report/Monitoring%20report%20-%20Morad%20-%20year3_2018.pdf
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Community/Environment%20and%20Waste/Platte%20River%20Revival/WWNRT%20Closeout%20Report/Monitoring%20report%20-%20Morad%20-%20year3_2018.pdf
+- **robots_refused** — https://cms2.revize.com/revize/casperwy/Documents/Community/Environment%20and%20Waste/Platte%20River%20Revival/WWNRT%20Closeout%20Report/Monitoring%20report%20-%20Wy%20Blvd%20Water%20Trt%20-%20year3%20-%202019.pdf
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Community/Environment%20and%20Waste/Platte%20River%20Revival/WWNRT%20Closeout%20Report/Monitoring%20report%20-%20Wy%20Blvd%20Water%20Trt%20-%20year3%20-%202019.pdf
+- **robots_refused** — https://cms2.revize.com/revize/casperwy/Documents/Community/Highland%20Cemetery/Decorations%20Policy/Highland%20Cemetery%20Rules%20and%20Regulations.pdf
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Community/Highland%20Cemetery/Decorations%20Policy/Highland%20Cemetery%20Rules%20and%20Regulations.pdf
+- **robots_refused** — https://cms2.revize.com/revize/casperwy/Documents/Community/Metro%20Animal%20Services/File%20A%20Complaint/cpd_complaint.pdf
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Community/Metro%20Animal%20Services/File%20A%20Complaint/cpd_complaint.pdf
+- **robots_refused** — https://cms2.revize.com/revize/casperwy/Documents/Community/Police/Employment/Police%20Officer%20Jobs/Current%20Hiring%20Process/behavioral-interviewing.pdf
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Community/Police/Employment/Police%20Officer%20Jobs/Current%20Hiring%20Process/behavioral-interviewing.pdf
+- **robots_refused** — https://cms2.revize.com/revize/casperwy/Documents/Community/Police/Employment/Police%20Officer%20Jobs/Female-PT-Numbers-1.pdf
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Community/Police/Employment/Police%20Officer%20Jobs/Female-PT-Numbers-1.pdf
+- **robots_refused** — https://cms2.revize.com/revize/casperwy/Documents/Community/Police/Employment/Police%20Officer%20Jobs/Male-PT-Numbers.pdf
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Community/Police/Employment/Police%20Officer%20Jobs/Male-PT-Numbers.pdf
+- **robots_refused** — https://cms2.revize.com/revize/casperwy/Documents/Community/Urban%20Renewal/2002%20Casper%20Urban%20Renewal%20Plan%20-%20No%20Appendix.pdf
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Community/Urban%20Renewal/2002%20Casper%20Urban%20Renewal%20Plan%20-%20No%20Appendix.pdf
+- **robots_refused** — https://cms2.revize.com/revize/casperwy/Documents/Community/Urban%20Renewal/AdoptedMasterPlan_Sept07.pdf
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Community/Urban%20Renewal/AdoptedMasterPlan_Sept07.pdf
+- **robots_refused** — https://cms2.revize.com/revize/casperwy/Documents/Community/Urban%20Renewal/Final%20Land%20Use%20Plan_2016.pdf
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Community/Urban%20Renewal/Final%20Land%20Use%20Plan_2016.pdf
+- **robots_refused** — https://cms2.revize.com/revize/casperwy/Documents/Community/Urban%20Renewal/OYD%20Marketing%20Book.pdf
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Community/Urban%20Renewal/OYD%20Marketing%20Book.pdf
+- **robots_refused** — https://cms2.revize.com/revize/casperwy/Documents/Explore/Fort%20Caspar%20Museum/Membership/2017%20New%20Logo%20Membership%20Brochure.pdf
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Explore/Fort%20Caspar%20Museum/Membership/2017%20New%20Logo%20Membership%20Brochure.pdf
+- **robots_refused** — https://cms2.revize.com/revize/casperwy/Documents/Explore/Parks%20and%20Trails/Fees%20and%20Policies/HANDOUT%20Band%20Shell%20Rules%2004-2025.pdf
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Explore/Parks%20and%20Trails/Fees%20and%20Policies/HANDOUT%20Band%20Shell%20Rules%2004-2025.pdf
+- **robots_refused** — https://cms2.revize.com/revize/casperwy/Documents/Explore/Parks%20and%20Trails/Marion%20Kreiner/ARC%20concepts.pdf?t=202509101531220&t=202509101531220
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Explore/Parks%20and%20Trails/Marion%20Kreiner/ARC%20concepts.pdf?t=202509101531220&t=202509101531220
+- **robots_refused** — https://cms2.revize.com/revize/casperwy/Documents/Explore/Parks%20and%20Trails/Support/Resolution%20No.%2019-195%20Donations,%20Memorials,%20and%20Sponsorship%20Contributions.pdf
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Explore/Parks%20and%20Trails/Support/Resolution%20No.%2019-195%20Donations,%20Memorials,%20and%20Sponsorship%20Contributions.pdf
 - **robots_refused** — https://www.casperwy.gov/Documents/Government/Boards and Commissions/Casper Historic Preservation Commission/HistoricalWalkingTour_03-19-2024.pdf
   - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/Boards%20and%20Commissions/Casper%20Historic%20Preservation%20Commission/HistoricalWalkingTour_03-19-2024.pdf
 - **robots_refused** — https://www.casperwy.gov/Documents/Government/Boards and Commissions/Casper Historic Preservation Commission/Monuments & Markers Tour.pdf
@@ -312,12 +310,12 @@ Generated from [casperwy.gov](https://www.casperwy.gov) via the site sitemaps an
   - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/Boards%20and%20Commissions/LGBTQ%20Advisory%20Committee/Copy%20of%20NDO%20Flyers%20Print.pdf%20(%20Flyer%20(5.5%20x%208.5))-5.pdf?t=202508180936030
 - **robots_refused** — https://www.casperwy.gov/Documents/Government/Boards and Commissions/LGBTQ Advisory Committee/Non-Discrimination Policies.pdf?t=202508180936090
   - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/Boards%20and%20Commissions/LGBTQ%20Advisory%20Committee/Non-Discrimination%20Policies.pdf?t=202508180936090
-- **pending** — https://cms2.revize.com/revize/casperwy/Documents/Government/Boards%20and%20Commissions/LGBTQ%20Advisory%20Committee/Police%20Anti-Bias%20Training%20and%20Mental%20Health%20Resources.pdf
-  - reason: deferred (max_new_reached (5))
+- **robots_refused** — https://cms2.revize.com/revize/casperwy/Documents/Government/Boards%20and%20Commissions/LGBTQ%20Advisory%20Committee/Police%20Anti-Bias%20Training%20and%20Mental%20Health%20Resources.pdf
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/Boards%20and%20Commissions/LGBTQ%20Advisory%20Committee/Police%20Anti-Bias%20Training%20and%20Mental%20Health%20Resources.pdf
 - **robots_refused** — https://www.casperwy.gov/Documents/Government/Boards and Commissions/Planning and Zoning Commission/2025/2025 P and Z Meetings.pdf?t=202508180935570
   - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/Boards%20and%20Commissions/Planning%20and%20Zoning%20Commission/2025/2025%20P%20and%20Z%20Meetings.pdf?t=202508180935570
-- **pending** — https://cms2.revize.com/revize/casperwy/Documents/Government/Boards%20and%20Commissions/Planning%20and%20Zoning%20Commission/2026/2026%20P%20and%20Z%20Meetings.docx
-  - reason: deferred (max_new_reached (5))
+- **robots_refused** — https://cms2.revize.com/revize/casperwy/Documents/Government/Boards%20and%20Commissions/Planning%20and%20Zoning%20Commission/2026/2026%20P%20and%20Z%20Meetings.docx
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/Boards%20and%20Commissions/Planning%20and%20Zoning%20Commission/2026/2026%20P%20and%20Z%20Meetings.docx
 - **robots_refused** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/2021/Agendas/01-05-21 Agenda.pdf?t=202508180935490
   - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/City%20Council/Agendas%20and%20Minutes/2021/Agendas/01-05-21%20Agenda.pdf?t=202508180935490
 - **robots_refused** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/2021/Agendas/01-19-21 Agenda.pdf?t=202508180935500
@@ -1912,1296 +1910,1296 @@ Generated from [casperwy.gov](https://www.casperwy.gov) via the site sitemaps an
   - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/City%20Council/Agendas%20and%20Minutes/Pre%20Meetings/2025/Packet/09-02-25%20Pre-Meeting%20Packet.pdf?t=202508291930340
 - **robots_refused** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Pre Meetings/2025/Packet/09-16-25 Pre-Meeting Packet.pdf?t=202509121855360
   - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/City%20Council/Agendas%20and%20Minutes/Pre%20Meetings/2025/Packet/09-16-25%20Pre-Meeting%20Packet.pdf?t=202509121855360
-- **pending** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Pre Meetings/2025/Packet/10-21-25 Pre-Meeting Packet.pdf?t=202510172058570
-  - reason: deferred (max_seconds_reached (2700s))
-- **pending** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Pre Meetings/2025/Packet/10-7-25 Pre-Meeting Packet.pdf?t=202510031704430
-  - reason: deferred (max_seconds_reached (2700s))
-- **pending** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Pre Meetings/2025/Packet/11-04-25 Pre-Meeting Packet.pdf?t=202511031030220
-  - reason: deferred (max_seconds_reached (2700s))
-- **pending** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Pre Meetings/2025/Packet/11-18-25 Pre-Meeting Packet.pdf?t=202511141956100
-  - reason: deferred (max_seconds_reached (2700s))
-- **pending** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Pre Meetings/2025/Packet/12-16-2025 Pre-Meeting Packet.pdf?t=202512121849420
-  - reason: deferred (max_seconds_reached (2700s))
-- **pending** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Pre Meetings/2026/Agendas/01-06-2026 Pre-Meeting Agenda.pdf?t=202601021415330
-  - reason: deferred (max_seconds_reached (2700s))
-- **pending** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Pre Meetings/2026/Agendas/01-20-2026 Pre-Meeting Agenda.pdf?t=202601161433340
-  - reason: deferred (max_seconds_reached (2700s))
-- **pending** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Pre Meetings/2026/Agendas/02-03-2026 Pre-Meeting Agenda.pdf?t=202601291757520
-  - reason: deferred (max_seconds_reached (2700s))
-- **pending** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Pre Meetings/2026/Agendas/02-17-2026 Pre-Meeting Agenda.pdf?t=202602131814010
-  - reason: deferred (max_seconds_reached (2700s))
-- **pending** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Pre Meetings/2026/Agendas/04-07-26 Pre-Meeting Agenda.pdf?t=202604071312030
-  - reason: deferred (max_seconds_reached (2700s))
-- **pending** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Pre Meetings/2026/Agendas/04-21-2026 Pre-Meeting Agenda.pdf?t=202604171401180
-  - reason: deferred (max_seconds_reached (2700s))
-- **pending** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Pre Meetings/2026/Agendas/05-05-2026 Pre-Meeting Agenda.pdf?t=202605011545110
-  - reason: deferred (max_seconds_reached (2700s))
-- **pending** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Pre Meetings/2026/Agendas/05-19-2026 Pre-Meeting Agenda.pdf?t=202605191057280
-  - reason: deferred (max_seconds_reached (2700s))
-- **pending** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Pre Meetings/2026/Agendas/06-02-2026 Pre-Meeting Agenda.pdf?t=202606021801330
-  - reason: deferred (max_seconds_reached (2700s))
-- **pending** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Pre Meetings/2026/Agendas/06-16-2026 Pre-Meeting Agenda.pdf?t=202606121421230
-  - reason: deferred (max_seconds_reached (2700s))
-- **pending** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Pre Meetings/2026/Agendas/07-07-2026 Pre-Meeting Agenda.pdf?t=202607021136440
-  - reason: deferred (max_seconds_reached (2700s))
-- **pending** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Pre Meetings/2026/Agendas/07-21-2026 Pre-Meeting Agenda.pdf?t=202607171335300
-  - reason: deferred (max_seconds_reached (2700s))
-- **pending** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Pre Meetings/2026/Agendas/08-04-2026 Pre-Meeting Agenda.pdf?t=202607311351410
-  - reason: deferred (max_seconds_reached (2700s))
-- **pending** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Pre Meetings/2026/Agendas/08-18-2026 Pre-Meeting Agenda.pdf?t=202608141443160
-  - reason: deferred (max_seconds_reached (2700s))
-- **pending** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Pre Meetings/2026/Agendas/09-01-2026 Pre-Meeting Agenda.pdf?t=202608281754260
-  - reason: deferred (max_seconds_reached (2700s))
-- **pending** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Pre Meetings/2026/Agendas/09-15-2026 Pre-Meeting Agenda.pdf?t=202609111817270
-  - reason: deferred (max_seconds_reached (2700s))
-- **pending** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Pre Meetings/2026/Agendas/10-06-2026 Pre-Meeting Agenda.pdf?t=202610051524000
-  - reason: deferred (max_seconds_reached (2700s))
-- **pending** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Pre Meetings/2026/Agendas/10-20-2026 Pre-Meeting Agenda.pdf?t=202610161212370
-  - reason: deferred (max_seconds_reached (2700s))
-- **pending** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Pre Meetings/2026/Agendas/11-03-2026 Pre-Meeting Agenda.pdf?t=202610301818510
-  - reason: deferred (max_seconds_reached (2700s))
-- **pending** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Pre Meetings/2026/Agendas/11-17-2026 Pre-Meeting Agenda.pdf?t=202611131323120
-  - reason: deferred (max_seconds_reached (2700s))
-- **pending** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Pre Meetings/2026/Agendas/3-17-2026 Pre-Meeting Agenda.pdf?t=202603131522510
-  - reason: deferred (max_seconds_reached (2700s))
-- **pending** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Pre Meetings/2026/Agendas/3-3-2026 Pre-Meeting Agenda.pdf?t=202602271651520
-  - reason: deferred (max_seconds_reached (2700s))
-- **pending** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Pre Meetings/2026/Agendas/4-07-26 Pre-Meeting Packet.pdf?t=202604071312260
-  - reason: deferred (max_seconds_reached (2700s))
-- **pending** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Pre Meetings/2026/Packet/02-03-2026 Pre-Meeting Packet.pdf?t=202601291758010
-  - reason: deferred (max_seconds_reached (2700s))
-- **pending** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Pre Meetings/2026/Packet/04-21-2026 Pre-Meeting Packet.pdf?t=202604171402180
-  - reason: deferred (max_seconds_reached (2700s))
-- **pending** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Pre Meetings/2026/Packet/05-05-2026 Pre-Meeting Packet.pdf?t=202605011545030
-  - reason: deferred (max_seconds_reached (2700s))
-- **pending** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Pre Meetings/2026/Packet/06-02-2026 Pre-Meeting Packet.pdf?t=202605291702590
-  - reason: deferred (max_seconds_reached (2700s))
-- **pending** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Pre Meetings/2026/Packet/06-16-2026 Pre-Meeting Packet.pdf?t=202606151449420
-  - reason: deferred (max_seconds_reached (2700s))
-- **pending** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Pre Meetings/2026/Packet/07-07-2026 Pre-Meeting Packet.pdf?t=202607061140150
-  - reason: deferred (max_seconds_reached (2700s))
-- **pending** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Pre Meetings/2026/Packet/07-21-2026 Pre-Meeting Packet.pdf?t=202607171335450
-  - reason: deferred (max_seconds_reached (2700s))
-- **pending** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Pre Meetings/2026/Packet/09-01-2026 Pre-Meeting Packet.pdf?t=202608281754430
-  - reason: deferred (max_seconds_reached (2700s))
-- **pending** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Pre Meetings/2026/Packet/09-15-2026 Pre-Meeting Packet.pdf?t=202609151048220
-  - reason: deferred (max_seconds_reached (2700s))
-- **pending** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Pre Meetings/2026/Packet/10-06-2026 Pre-Meeting Packet.pdf?t=202610051525470
-  - reason: deferred (max_seconds_reached (2700s))
-- **pending** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Pre Meetings/2026/Packet/10-20-2026 Pre-Meeting Packet.pdf?t=202610161543330
-  - reason: deferred (max_seconds_reached (2700s))
-- **pending** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Pre Meetings/2026/Packet/11-03-2026 Pre-Meeting Packet.pdf?t=202610301908480
-  - reason: deferred (max_seconds_reached (2700s))
-- **pending** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Pre Meetings/2026/Packet/11-17-2026 Pre-Meeting Packet.pdf?t=202611131324350
-  - reason: deferred (max_seconds_reached (2700s))
-- **pending** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Pre Meetings/2026/Packet/3-17-2026 Pre-Meeting Packet.pdf?t=202603131523070
-  - reason: deferred (max_seconds_reached (2700s))
-- **pending** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Pre Meetings/2026/Packet/3-3-2026 Pre-Meeting Packet.pdf?t=202602271652090
-  - reason: deferred (max_seconds_reached (2700s))
-- **pending** — https://cms2.revize.com/revize/casperwy/Documents/Government/City%20Council/Agendas%20and%20Minutes/Pre%20Meetings/Pre-meeting-%20East%207th%20Street%20-%20resized.pdf
-  - reason: deferred (max_new_reached (5))
-- **pending** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2021/Agendas/01-12-20 Work Session Agenda.pdf?t=202508180935500
-  - reason: deferred (max_seconds_reached (2700s))
-- **pending** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2021/Agendas/01-26-20 Work Session Agenda.pdf?t=202508180935500
-  - reason: deferred (max_seconds_reached (2700s))
-- **pending** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2021/Agendas/02-23-21 Work Session Agenda.pdf?t=202508180935500
-  - reason: deferred (max_seconds_reached (2700s))
-- **pending** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2021/Agendas/03-23-21 Work Session Agenda.pdf?t=202508180935510
-  - reason: deferred (max_seconds_reached (2700s))
-- **pending** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2021/Agendas/04-13-21 Work Session Agenda.pdf?t=202508180935510
-  - reason: deferred (max_seconds_reached (2700s))
-- **pending** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2021/Agendas/04-27-21 Work Session Agenda (updated).pdf?t=202508180935520
-  - reason: deferred (max_seconds_reached (2700s))
-- **pending** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2021/Agendas/05-11-21 Work Session Agenda.pdf?t=202508180935520
-  - reason: deferred (max_seconds_reached (2700s))
-- **pending** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2021/Agendas/05-25-21 Work Session Agenda.pdf?t=202508180935520
-  - reason: deferred (max_seconds_reached (2700s))
-- **pending** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2021/Agendas/06-08-21 Work Session Agenda.pdf?t=202508180935520
-  - reason: deferred (max_seconds_reached (2700s))
-- **pending** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2021/Agendas/06-22-21 Work Session Agenda.pdf?t=202508180935530
-  - reason: deferred (max_seconds_reached (2700s))
-- **pending** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2021/Agendas/07-13-21 Work Session Agenda.pdf?t=202508180935530
-  - reason: deferred (max_seconds_reached (2700s))
-- **pending** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2021/Agendas/07-27-21 Work Session Agenda - updated.pdf?t=202508180935530
-  - reason: deferred (max_seconds_reached (2700s))
-- **pending** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2021/Agendas/08-10-21 Work Session Agenda (updated).pdf?t=202508180935540
-  - reason: deferred (max_seconds_reached (2700s))
-- **pending** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2021/Agendas/08-24-21 Work Session Agenda (Updated).pdf?t=202508180935540
-  - reason: deferred (max_seconds_reached (2700s))
-- **pending** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2021/Agendas/09-14-21 Work Session Agenda.pdf?t=202508180935540
-  - reason: deferred (max_seconds_reached (2700s))
-- **pending** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2021/Agendas/09-28-21 Work Session Agenda.pdf?t=202508180935540
-  - reason: deferred (max_seconds_reached (2700s))
-- **pending** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2021/Agendas/10-12-21 Work Session Agenda (updated).pdf?t=202508180935550
-  - reason: deferred (max_seconds_reached (2700s))
-- **pending** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2021/Agendas/10-26-21 Work Session Agenda.pdf?t=202508180935550
-  - reason: deferred (max_seconds_reached (2700s))
-- **pending** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2021/Agendas/11-09-21 Work Session Agenda.pdf?t=202508180935550
-  - reason: deferred (max_seconds_reached (2700s))
-- **pending** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2021/Agendas/11-30-21 Work Session Agenda.pdf?t=202508180935550
-  - reason: deferred (max_seconds_reached (2700s))
-- **pending** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2021/Agendas/12-14-21 Work Session Agenda.pdf?t=202508180935560
-  - reason: deferred (max_seconds_reached (2700s))
-- **pending** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2021/Minutes/01-12-21 Work Session Minutes.pdf?t=202508180935500
-  - reason: deferred (max_seconds_reached (2700s))
-- **pending** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2021/Minutes/01-26-21 Work Session Minutes.pdf?t=202508180935500
-  - reason: deferred (max_seconds_reached (2700s))
-- **pending** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2021/Minutes/03-09-21 Work Session Minutes.pdf?t=202508180935510
-  - reason: deferred (max_seconds_reached (2700s))
-- **pending** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2021/Minutes/03-23-21 Work Session Minutes.pdf?t=202508180935510
-  - reason: deferred (max_seconds_reached (2700s))
-- **pending** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2021/Minutes/04-13-21 Work Session Minutes.pdf?t=202508180935510
-  - reason: deferred (max_seconds_reached (2700s))
-- **pending** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2021/Minutes/05-11-21 Work Session Minutes.pdf?t=202508180935520
-  - reason: deferred (max_seconds_reached (2700s))
-- **pending** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2021/Minutes/05-19-21 Special Work Session Minutes (Budget).pdf?t=202508180935520
-  - reason: deferred (max_seconds_reached (2700s))
-- **pending** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2021/Minutes/05-25-21 Work Session Minutes.pdf?t=202508180935520
-  - reason: deferred (max_seconds_reached (2700s))
-- **pending** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2021/Minutes/06-08-21 Work Session Minutes.pdf?t=202508180935520
-  - reason: deferred (max_seconds_reached (2700s))
-- **pending** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2021/Minutes/06-22-21 Work Session Minutes.pdf?t=202508180935530
-  - reason: deferred (max_seconds_reached (2700s))
-- **pending** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2021/Minutes/07-13-21 Work Session Minutes.pdf?t=202508180935530
-  - reason: deferred (max_seconds_reached (2700s))
-- **pending** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2021/Minutes/07-27-21 Work Session Minutes.pdf?t=202508180935530
-  - reason: deferred (max_seconds_reached (2700s))
-- **pending** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2021/Minutes/08-10-21 Work Session Minutes.pdf?t=202508180935540
-  - reason: deferred (max_seconds_reached (2700s))
-- **pending** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2021/Minutes/08-24-21 Work Session Minutes.pdf?t=202508180935540
-  - reason: deferred (max_seconds_reached (2700s))
-- **pending** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2021/Minutes/09-14-21 Work Session Minutes.pdf?t=202508180935540
-  - reason: deferred (max_seconds_reached (2700s))
-- **pending** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2021/Minutes/09-28-21 Work Session Minutes.pdf?t=202508180935540
-  - reason: deferred (max_seconds_reached (2700s))
-- **pending** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2021/Minutes/10-12-21 Work Session Minutes.pdf?t=202508180935550
-  - reason: deferred (max_seconds_reached (2700s))
-- **pending** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2021/Minutes/10-26-21 Work Session Minutes.pdf?t=202508180935550
-  - reason: deferred (max_seconds_reached (2700s))
-- **pending** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2021/Minutes/11-09-21 Work Session Minutes.pdf?t=202508180935550
-  - reason: deferred (max_seconds_reached (2700s))
-- **pending** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2021/Minutes/11-30-21 Work Session Minutes.pdf?t=202508180935550
-  - reason: deferred (max_seconds_reached (2700s))
-- **pending** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2021/Minutes/12-14-21 Work Session Minutes.pdf?t=202508180935560
-  - reason: deferred (max_seconds_reached (2700s))
-- **pending** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2021/Packet/01-12-21 Work Session Packet.pdf?t=202508180935500
-  - reason: deferred (max_seconds_reached (2700s))
-- **pending** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2021/Packet/01-26-20 Work Session Packet (Updated).pdf?t=202508180935500
-  - reason: deferred (max_seconds_reached (2700s))
-- **pending** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2021/Packet/02-09-21 Work Session Packet.pdf?t=202508180935500
-  - reason: deferred (max_seconds_reached (2700s))
-- **pending** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2021/Packet/02-23-21 Work Session Packet (updated).pdf?t=202508180935500
-  - reason: deferred (max_seconds_reached (2700s))
-- **pending** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2021/Packet/03-23-21 Work Session Packet (updated).pdf?t=202508180935510
-  - reason: deferred (max_seconds_reached (2700s))
-- **pending** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2021/Packet/04-13-21 Work Session Packet.pdf?t=202508180935510
-  - reason: deferred (max_seconds_reached (2700s))
-- **pending** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2021/Packet/04-27-21 Work Session Packet (updated).pdf?t=202508180935520
-  - reason: deferred (max_seconds_reached (2700s))
-- **pending** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2021/Packet/05-11-21 Work Session Packet (updated 2).pdf?t=202508180935520
-  - reason: deferred (max_seconds_reached (2700s))
-- **pending** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2021/Packet/05-19-21 Special Work Session Packet (updated 2).pdf?t=202508180935520
-  - reason: deferred (max_seconds_reached (2700s))
-- **pending** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2021/Packet/05-25-21 Work Session Packet.pdf?t=202508180935520
-  - reason: deferred (max_seconds_reached (2700s))
-- **pending** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2021/Packet/06-08-21 Work Session Packet (updated).pdf?t=202508180935520
-  - reason: deferred (max_seconds_reached (2700s))
-- **pending** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2021/Packet/06-22-21 Work Session Packet.pdf?t=202508180935530
-  - reason: deferred (max_seconds_reached (2700s))
-- **pending** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2021/Packet/07-13-21 Work Session Packet - updated 2.pdf?t=202508180935530
-  - reason: deferred (max_seconds_reached (2700s))
-- **pending** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2021/Packet/07-27-21 Work Session Packet (updated).pdf?t=202508180935530
-  - reason: deferred (max_seconds_reached (2700s))
-- **pending** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2021/Packet/08-10-21 Work Session Packet (updated).pdf?t=202508180935540
-  - reason: deferred (max_seconds_reached (2700s))
-- **pending** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2021/Packet/08-24-21 Work Session Packet (Updated).pdf?t=202508180935540
-  - reason: deferred (max_seconds_reached (2700s))
-- **pending** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2021/Packet/09-14-21 Work Session Packet.pdf?t=202508180935540
-  - reason: deferred (max_seconds_reached (2700s))
-- **pending** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2021/Packet/09-28-21 Work Session Packet (updated).pdf?t=202508180935540
-  - reason: deferred (max_seconds_reached (2700s))
-- **pending** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2021/Packet/10-12-21 Work Session Packet (updated).pdf?t=202508180935550
-  - reason: deferred (max_seconds_reached (2700s))
-- **pending** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2021/Packet/10-26-21 Work Session Packet.pdf?t=202508180935550
-  - reason: deferred (max_seconds_reached (2700s))
-- **pending** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2021/Packet/11-09-21 Work Session Packet.pdf?t=202508180935550
-  - reason: deferred (max_seconds_reached (2700s))
-- **pending** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2021/Packet/11-30-21 Work Session Packet.pdf?t=202508180935550
-  - reason: deferred (max_seconds_reached (2700s))
-- **pending** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2021/Packet/12-14-21 Work Session Packet.pdf?t=202508180935560
-  - reason: deferred (max_seconds_reached (2700s))
-- **pending** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2022/Agendas/02-08-22 Work Session  Agenda.pdf?t=202508180935500
-  - reason: deferred (max_seconds_reached (2700s))
-- **pending** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2022/Agendas/03-22-22 Work Session Agenda (updated).pdf?t=202508180935510
-  - reason: deferred (max_seconds_reached (2700s))
-- **pending** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2022/Agendas/04-12-22 Work Session Agenda.pdf?t=202508180935510
-  - reason: deferred (max_seconds_reached (2700s))
-- **pending** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2022/Agendas/04-26-22 Work Session Agenda.pdf?t=202508180935520
-  - reason: deferred (max_seconds_reached (2700s))
-- **pending** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2022/Agendas/05-10-22 Work Session Agenda.pdf?t=202508180935520
-  - reason: deferred (max_seconds_reached (2700s))
-- **pending** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2022/Agendas/05-24-22 Work Session Agenda.pdf?t=202508180935520
-  - reason: deferred (max_seconds_reached (2700s))
-- **pending** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2022/Agendas/06-14-22 Work Session Agenda.pdf?t=202508180935520
-  - reason: deferred (max_seconds_reached (2700s))
-- **pending** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2022/Agendas/06-28-22 Work Session Agenda (updated).pdf?t=202508180935530
-  - reason: deferred (max_seconds_reached (2700s))
-- **pending** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2022/Agendas/07-12-22 Work Session Agenda.pdf?t=202508180935530
-  - reason: deferred (max_seconds_reached (2700s))
-- **pending** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2022/Agendas/07-26-22 Work Session Agenda.pdf?t=202508180935530
-  - reason: deferred (max_seconds_reached (2700s))
-- **pending** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2022/Agendas/08-09-22 Work Session Agenda.pdf?t=202508180935540
-  - reason: deferred (max_seconds_reached (2700s))
-- **pending** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2022/Agendas/08-23-22 Work Session Agenda.pdf?t=202508180935540
-  - reason: deferred (max_seconds_reached (2700s))
-- **pending** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2022/Agendas/09-13-22 Work Session Agenda (updated).pdf?t=202508180935540
-  - reason: deferred (max_seconds_reached (2700s))
-- **pending** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2022/Agendas/09-27-22 Work Session Agenda.pdf?t=202508180935540
-  - reason: deferred (max_seconds_reached (2700s))
-- **pending** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2022/Agendas/10-11-22 Work Session Agenda.pdf?t=202508180935550
-  - reason: deferred (max_seconds_reached (2700s))
-- **pending** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2022/Agendas/10-25-22 Work Session Agenda.pdf?t=202508180935550
-  - reason: deferred (max_seconds_reached (2700s))
-- **pending** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2022/Agendas/11-08-22 Work Session Agenda (updated).pdf?t=202508180935550
-  - reason: deferred (max_seconds_reached (2700s))
-- **pending** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2022/Agendas/11-22-22 Work Session Agenda.pdf?t=202508180935550
-  - reason: deferred (max_seconds_reached (2700s))
-- **pending** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2022/Agendas/12-13-22 Work Session Agenda - updated 2.pdf?t=202508180935560
-  - reason: deferred (max_seconds_reached (2700s))
-- **pending** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2022/Minutes/01-25-22 Work Session Minutes.pdf?t=202508180935500
-  - reason: deferred (max_seconds_reached (2700s))
-- **pending** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2022/Minutes/02-22-22 Work Session Minutes.pdf?t=202508180935500
-  - reason: deferred (max_seconds_reached (2700s))
-- **pending** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2022/Minutes/04-12-22 Work Session Minutes.pdf?t=202508180935510
-  - reason: deferred (max_seconds_reached (2700s))
-- **pending** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2022/Minutes/04-26-22 Work Session Minutes.pdf?t=202508180935520
-  - reason: deferred (max_seconds_reached (2700s))
-- **pending** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2022/Minutes/06-14-22 Work Session Minutes.pdf?t=202508180935520
-  - reason: deferred (max_seconds_reached (2700s))
-- **pending** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2022/Minutes/06-28-22 Work Session Minutes.pdf?t=202508180935530
-  - reason: deferred (max_seconds_reached (2700s))
-- **pending** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2022/Minutes/07-12-22 Work Session Minutes.pdf?t=202508180935530
-  - reason: deferred (max_seconds_reached (2700s))
-- **pending** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2022/Minutes/09-13-22 Work Session Minutes.pdf?t=202508180935540
-  - reason: deferred (max_seconds_reached (2700s))
-- **pending** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2022/Minutes/10-11-22 Work Session Minutes.pdf?t=202508180935550
-  - reason: deferred (max_seconds_reached (2700s))
-- **pending** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2022/Minutes/10-25-22 Work Session Minutes.pdf?t=202508180935550
-  - reason: deferred (max_seconds_reached (2700s))
-- **pending** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2022/Minutes/11-22-22 Work Session Minutes.pdf?t=202508180935550
-  - reason: deferred (max_seconds_reached (2700s))
-- **pending** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2022/Minutes/11-8-22 Work Session Minutes.pdf?t=202508180935560
-  - reason: deferred (max_seconds_reached (2700s))
-- **pending** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2022/Minutes/12-13-22 Work Session Minutes.pdf?t=202508180935560
-  - reason: deferred (max_seconds_reached (2700s))
-- **pending** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2022/Minutes/3-22-22 Work Session Minutes.pdf?t=202508180935580
-  - reason: deferred (max_seconds_reached (2700s))
-- **pending** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2022/Minutes/5-10-22 Work Session Minutes.pdf?t=202508180935580
-  - reason: deferred (max_seconds_reached (2700s))
-- **pending** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2022/Minutes/5-24-22 Work Session Minutes.pdf?t=202508180935580
-  - reason: deferred (max_seconds_reached (2700s))
-- **pending** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2022/Minutes/5-31-22 Special Work Session Minutes.pdf?t=202508180935580
-  - reason: deferred (max_seconds_reached (2700s))
-- **pending** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2022/Minutes/7-26-22 Work Session Minutes.pdf?t=202508180935580
-  - reason: deferred (max_seconds_reached (2700s))
-- **pending** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2022/Minutes/8-23-22 Work Session Minutes.pdf?t=202508180935580
-  - reason: deferred (max_seconds_reached (2700s))
-- **pending** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2022/Minutes/8-9-22 Work Session Minutes.pdf?t=202508180935580
-  - reason: deferred (max_seconds_reached (2700s))
-- **pending** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2022/Minutes/9-27-22 Work Session Minutes.pdf?t=202508180935580
-  - reason: deferred (max_seconds_reached (2700s))
-- **pending** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2022/Packet/02-22-22 Work Session Packet.pdf?t=202508180935500
-  - reason: deferred (max_seconds_reached (2700s))
-- **pending** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2022/Packet/03-22-22 Work Session Packet (updated 3).pdf?t=202508180935510
-  - reason: deferred (max_seconds_reached (2700s))
-- **pending** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2022/Packet/04-12-22 Work Session Packet (updated).pdf?t=202508180935510
-  - reason: deferred (max_seconds_reached (2700s))
-- **pending** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2022/Packet/04-26-22 Work Session Packet.pdf?t=202508180935520
-  - reason: deferred (max_seconds_reached (2700s))
-- **pending** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2022/Packet/05-10-22 Work Session Packet (updated 2).pdf?t=202508180935520
-  - reason: deferred (max_seconds_reached (2700s))
-- **pending** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2022/Packet/05-24-22 Work Session Packet.pdf?t=202508180935520
-  - reason: deferred (max_seconds_reached (2700s))
-- **pending** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2022/Packet/05-31-22 Work Session Packet - updated.pdf?t=202508180935520
-  - reason: deferred (max_seconds_reached (2700s))
-- **pending** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2022/Packet/06-14-22 Work Session Packet (updated).pdf?t=202508180935520
-  - reason: deferred (max_seconds_reached (2700s))
-- **pending** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2022/Packet/06-28-22 Work Session Packet (updated).pdf?t=202508180935530
-  - reason: deferred (max_seconds_reached (2700s))
-- **pending** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2022/Packet/07-12-22 Work Session Packet.pdf?t=202508180935530
-  - reason: deferred (max_seconds_reached (2700s))
-- **pending** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2022/Packet/07-26-22 Work Session Packet.pdf?t=202508180935530
-  - reason: deferred (max_seconds_reached (2700s))
-- **pending** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2022/Packet/08-09-22 Work Session Packet (updated).pdf?t=202508180935540
-  - reason: deferred (max_seconds_reached (2700s))
-- **pending** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2022/Packet/09-13-22 Work Session Packet (updated).pdf?t=202508180935540
-  - reason: deferred (max_seconds_reached (2700s))
-- **pending** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2022/Packet/10-11-22 Work Session Packet (updated).pdf?t=202508180935550
-  - reason: deferred (max_seconds_reached (2700s))
-- **pending** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2022/Packet/10-25-22 Work Session Packet.pdf?t=202508180935550
-  - reason: deferred (max_seconds_reached (2700s))
-- **pending** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2022/Packet/11-08-22 Work Session Packet (updated 3).pdf?t=202508180935550
-  - reason: deferred (max_seconds_reached (2700s))
-- **pending** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2022/Packet/11-22-22 Work Session Packet.pdf?t=202508180935550
-  - reason: deferred (max_seconds_reached (2700s))
-- **pending** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2022/Packet/12-13-22 Work Session Packet updated 2.pdf?t=202508180935560
-  - reason: deferred (max_seconds_reached (2700s))
-- **pending** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2022/Packet/12-20-22 Council Meeting Packet.pdf?t=202508180935560
-  - reason: deferred (max_seconds_reached (2700s))
-- **pending** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2023/Agendas/01-10-23 Work Session Agenda.pdf?t=202508180935500
-  - reason: deferred (max_seconds_reached (2700s))
-- **pending** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2023/Agendas/01-24-23 Work Session Agenda.pdf?t=202508180935500
-  - reason: deferred (max_seconds_reached (2700s))
-- **pending** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2023/Agendas/03-14-23 Work Session Agenda - updated 2.pdf?t=202508180935510
-  - reason: deferred (max_seconds_reached (2700s))
-- **pending** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2023/Agendas/04-11-23 Work Session Agenda (Updated).pdf?t=202508180935510
-  - reason: deferred (max_seconds_reached (2700s))
-- **pending** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2023/Agendas/04-25-23 Work Session Agenda.pdf?t=202508180935510
-  - reason: deferred (max_seconds_reached (2700s))
-- **pending** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2023/Agendas/05-09-23 Work Session Agenda.pdf?t=202508180935520
-  - reason: deferred (max_seconds_reached (2700s))
-- **pending** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2023/Agendas/06-13-23 Work Session Agenda.pdf?t=202508180935520
-  - reason: deferred (max_seconds_reached (2700s))
-- **pending** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2023/Agendas/06-27-23 Work Session Agenda.pdf?t=202508180935530
-  - reason: deferred (max_seconds_reached (2700s))
-- **pending** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2023/Agendas/07-11-23 Work Session Agenda (updated).pdf?t=202508180935530
-  - reason: deferred (max_seconds_reached (2700s))
-- **pending** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2023/Agendas/07-25-23 Work Session Agenda (updated).pdf?t=202508180935530
-  - reason: deferred (max_seconds_reached (2700s))
-- **pending** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2023/Agendas/08-08-23 Work Session Agenda (Updated).pdf?t=202508180935540
-  - reason: deferred (max_seconds_reached (2700s))
-- **pending** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2023/Agendas/08-22-23 Work Session Agenda.pdf?t=202508180935540
-  - reason: deferred (max_seconds_reached (2700s))
-- **pending** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2023/Agendas/09-12-23 Work Session Agenda (UPDATED).pdf?t=202508180935540
-  - reason: deferred (max_seconds_reached (2700s))
-- **pending** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2023/Agendas/09-26-23 Work Session Agenda.pdf?t=202508180935540
-  - reason: deferred (max_seconds_reached (2700s))
-- **pending** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2023/Agendas/10-10-23 Work Session Agenda.pdf?t=202508180935550
-  - reason: deferred (max_seconds_reached (2700s))
-- **pending** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2023/Agendas/10-24-23 Work Session Agenda.pdf?t=202508180935550
-  - reason: deferred (max_seconds_reached (2700s))
-- **pending** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2023/Agendas/11-14-23 Work Session Agenda (updated).pdf?t=202508180935550
-  - reason: deferred (max_seconds_reached (2700s))
-- **pending** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2023/Agendas/11-28-23 Work Session Agenda (updated 2).pdf?t=202508180935550
-  - reason: deferred (max_seconds_reached (2700s))
-- **pending** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2023/Agendas/12-12-23 Work Session Agenda (updated 2).pdf?t=202508180935560
-  - reason: deferred (max_seconds_reached (2700s))
-- **pending** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2023/Minutes/01-10-2023 Work Session Minutes.pdf?t=202508180935500
-  - reason: deferred (max_seconds_reached (2700s))
-- **pending** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2023/Minutes/01-24-23 Work Session Minutes.pdf?t=202508180935500
-  - reason: deferred (max_seconds_reached (2700s))
-- **pending** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2023/Minutes/05-23-23 Work Session Minutes.pdf?t=202508180935520
-  - reason: deferred (max_seconds_reached (2700s))
-- **pending** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2023/Minutes/06-13-23 Work Session Minutes.pdf?t=202508180935520
-  - reason: deferred (max_seconds_reached (2700s))
-- **pending** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2023/Minutes/07-11-23 Work Session Minutes.pdf?t=202508180935530
-  - reason: deferred (max_seconds_reached (2700s))
-- **pending** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2023/Minutes/08-08-2023 Work Session Minutes.pdf?t=202508180935540
-  - reason: deferred (max_seconds_reached (2700s))
-- **pending** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2023/Minutes/08-22-23 Work Session Minutes.pdf?t=202509191232520
-  - reason: deferred (max_seconds_reached (2700s))
-- **pending** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2023/Minutes/09.26.23 Work Session Minutes.pdf?t=202508180935540
-  - reason: deferred (max_seconds_reached (2700s))
-- **pending** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2023/Minutes/10.10.23 Work Session Minutes.pdf?t=202508180935550
-  - reason: deferred (max_seconds_reached (2700s))
-- **pending** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2023/Minutes/10.24.23 Work Session Minutes.pdf?t=202508180935550
-  - reason: deferred (max_seconds_reached (2700s))
-- **pending** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2023/Minutes/11-14-23 Work Session Minutes.pdf?t=202508180935550
-  - reason: deferred (max_seconds_reached (2700s))
-- **pending** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2023/Minutes/11-28-23 Work Session Minutes.pdf?t=202508180935550
-  - reason: deferred (max_seconds_reached (2700s))
-- **pending** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2023/Minutes/12.12.23 Work Session Minutes.pdf?t=202508180935560
-  - reason: deferred (max_seconds_reached (2700s))
-- **pending** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2023/Minutes/2-28-23 Work Session Minutes.pdf?t=202508180935560
-  - reason: deferred (max_seconds_reached (2700s))
-- **pending** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2023/Minutes/3-14-23 Work Session Minutes.pdf?t=202508180935580
-  - reason: deferred (max_seconds_reached (2700s))
-- **pending** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2023/Minutes/4-11-23 Work Session Minutes (updated).pdf?t=202508180935580
-  - reason: deferred (max_seconds_reached (2700s))
-- **pending** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2023/Minutes/5-9-23 Work Session Minutes.pdf?t=202508180935580
-  - reason: deferred (max_seconds_reached (2700s))
-- **pending** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2023/Minutes/6-27-23 Work Session Minutes.pdf?t=202508180935580
-  - reason: deferred (max_seconds_reached (2700s))
-- **pending** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2023/Minutes/7-25-23 Work Session Minutes.pdf?t=202508180935580
-  - reason: deferred (max_seconds_reached (2700s))
-- **pending** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2023/Minutes/April 25 Work Session Minutes.pdf?t=202508180936000
-  - reason: deferred (max_seconds_reached (2700s))
-- **pending** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2023/Packet/01-10-23 Work Session Packet (updated).pdf?t=202508180935500
-  - reason: deferred (max_seconds_reached (2700s))
-- **pending** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2023/Packet/01-24-23 Work Session Packet.pdf?t=202508180935500
-  - reason: deferred (max_seconds_reached (2700s))
-- **pending** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2023/Packet/02-14-23 Work Session Packet.pdf?t=202508180935500
-  - reason: deferred (max_seconds_reached (2700s))
-- **pending** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2023/Packet/02-28-23 Work Session Packet - updated.pdf?t=202508180935500
-  - reason: deferred (max_seconds_reached (2700s))
-- **pending** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2023/Packet/03-14-23 Work Session Packet - updated.pdf?t=202508180935510
-  - reason: deferred (max_seconds_reached (2700s))
-- **pending** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2023/Packet/04-11-23 Work Session Packet.pdf?t=202508180935510
-  - reason: deferred (max_seconds_reached (2700s))
-- **pending** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2023/Packet/04-25-23 Work Session Packet.pdf?t=202508180935510
-  - reason: deferred (max_seconds_reached (2700s))
-- **pending** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2023/Packet/05-09-23 Work Session Packet.pdf?t=202508180935520
-  - reason: deferred (max_seconds_reached (2700s))
-- **pending** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2023/Packet/06-13-23 Work Session Packet.pdf?t=202508180935520
-  - reason: deferred (max_seconds_reached (2700s))
-- **pending** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2023/Packet/06-27-23 Work Session Packet.pdf?t=202508180935530
-  - reason: deferred (max_seconds_reached (2700s))
-- **pending** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2023/Packet/07-11-23 Work Session Packet (updated).pdf?t=202508180935530
-  - reason: deferred (max_seconds_reached (2700s))
-- **pending** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2023/Packet/07-25-23 Work Session Packet (updated).pdf?t=202508180935530
-  - reason: deferred (max_seconds_reached (2700s))
-- **pending** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2023/Packet/08-08-23 Work Session Packet.pdf?t=202508180935540
-  - reason: deferred (max_seconds_reached (2700s))
-- **pending** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2023/Packet/08-22-23 Work Session Packet.pdf?t=202508180935540
-  - reason: deferred (max_seconds_reached (2700s))
-- **pending** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2023/Packet/09-12-23 Work Session Packet (Updated).pdf?t=202508180935540
-  - reason: deferred (max_seconds_reached (2700s))
-- **pending** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2023/Packet/09-26-2023 Work Session Packet (updated 2).pdf?t=202508180935540
-  - reason: deferred (max_seconds_reached (2700s))
-- **pending** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2023/Packet/10-10-23 Work Session Packet (Updated).pdf?t=202508180935550
-  - reason: deferred (max_seconds_reached (2700s))
-- **pending** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2023/Packet/10-24-23 Work Session Packet.pdf?t=202508180935550
-  - reason: deferred (max_seconds_reached (2700s))
-- **pending** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2023/Packet/11-14-23 Work Session Packet (updated 2).pdf?t=202508180935550
-  - reason: deferred (max_seconds_reached (2700s))
-- **pending** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2023/Packet/11-28-23 Work Session Packet (updated 2).pdf?t=202508180935550
-  - reason: deferred (max_seconds_reached (2700s))
-- **pending** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2023/Packet/12-12-23 Work Session Packet (updated 3).pdf?t=202508180935560
-  - reason: deferred (max_seconds_reached (2700s))
-- **pending** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2024/Agendas/01-09-24 Work Session Agenda (updated).pdf?t=202508180935490
-  - reason: deferred (max_seconds_reached (2700s))
-- **pending** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2024/Agendas/01-23-24 Work Session Agenda (updated 2).pdf?t=202508180935500
-  - reason: deferred (max_seconds_reached (2700s))
-- **pending** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2024/Agendas/02-13-24 Work Session Agenda.pdf?t=202508180935500
-  - reason: deferred (max_seconds_reached (2700s))
-- **pending** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2024/Agendas/02-27-24 Work Session Agenda (updated 4).pdf?t=202508180935500
-  - reason: deferred (max_seconds_reached (2700s))
-- **pending** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2024/Agendas/03-12-24 Work Session Agenda.pdf?t=202508180935510
-  - reason: deferred (max_seconds_reached (2700s))
-- **pending** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2024/Agendas/03-26-24 Work Session Agenda.pdf?t=202508180935510
-  - reason: deferred (max_seconds_reached (2700s))
-- **pending** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2024/Agendas/04-09-24 Work Session Agenda.pdf?t=202508180935510
-  - reason: deferred (max_seconds_reached (2700s))
-- **pending** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2024/Agendas/04-23-24 Work Session Agenda (updated).pdf?t=202508180935510
-  - reason: deferred (max_seconds_reached (2700s))
-- **pending** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2024/Agendas/05-14-24 Work Session Agenda.pdf?t=202508180935520
-  - reason: deferred (max_seconds_reached (2700s))
-- **pending** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2024/Agendas/06-11-24 Work Session Agenda.pdf?t=202508180935520
-  - reason: deferred (max_seconds_reached (2700s))
-- **pending** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2024/Agendas/06-25-24 Work Session Agenda.pdf?t=202508180935530
-  - reason: deferred (max_seconds_reached (2700s))
-- **pending** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2024/Agendas/07-09-24 Work Session Agenda.pdf?t=202508180935530
-  - reason: deferred (max_seconds_reached (2700s))
-- **pending** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2024/Agendas/07-23-24 Work Session Agenda (Updated 3).pdf?t=202508180935530
-  - reason: deferred (max_seconds_reached (2700s))
-- **pending** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2024/Agendas/08-13-24 Work Session Agenda.pdf?t=202508180935540
-  - reason: deferred (max_seconds_reached (2700s))
-- **pending** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2024/Agendas/08-27-24 Work Session Agenda (updated).pdf?t=202508180935540
-  - reason: deferred (max_seconds_reached (2700s))
-- **pending** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2024/Agendas/09-10-24 Work Session Agenda.pdf?t=202508180935540
-  - reason: deferred (max_seconds_reached (2700s))
-- **pending** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2024/Agendas/09-24-24 Work Session Agenda.pdf?t=202508180935540
-  - reason: deferred (max_seconds_reached (2700s))
-- **pending** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2024/Agendas/10-08-24 Work Session Agenda.pdf?t=202508180935550
-  - reason: deferred (max_seconds_reached (2700s))
-- **pending** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2024/Agendas/10-22-24 Work Session Agenda (updated).pdf?t=202508180935550
-  - reason: deferred (max_seconds_reached (2700s))
-- **pending** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2024/Agendas/11-12-24 Work Session Agenda.pdf?t=202508180935550
-  - reason: deferred (max_seconds_reached (2700s))
-- **pending** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2024/Agendas/12-10-24 Work Session Agenda.pdf?t=202508180935560
-  - reason: deferred (max_seconds_reached (2700s))
-- **pending** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2024/Minutes/02-13-24 Work Session Minutes.pdf?t=202508180935500
-  - reason: deferred (max_seconds_reached (2700s))
-- **pending** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2024/Minutes/03-12-24 Work Session Minutes.pdf?t=202508180935510
-  - reason: deferred (max_seconds_reached (2700s))
-- **pending** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2024/Minutes/04-09-24 Work Session Minutes.pdf?t=202508180935510
-  - reason: deferred (max_seconds_reached (2700s))
-- **pending** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2024/Minutes/04-23-24 Work Session Minutes.pdf?t=202508180935510
-  - reason: deferred (max_seconds_reached (2700s))
-- **pending** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2024/Minutes/05-14-24 Work Session Minutes.pdf?t=202508180935520
-  - reason: deferred (max_seconds_reached (2700s))
-- **pending** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2024/Minutes/07-23-24 Work Session Minutes.pdf?t=202508180935530
-  - reason: deferred (max_seconds_reached (2700s))
-- **pending** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2024/Minutes/08-13-24 Work Session Minutes.pdf?t=202508180935540
-  - reason: deferred (max_seconds_reached (2700s))
-- **pending** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2024/Minutes/08-27-24 Work Session Minutes.pdf?t=202508180935540
-  - reason: deferred (max_seconds_reached (2700s))
-- **pending** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2024/Minutes/09-10-24 Work Session Minutes.pdf?t=202508180935540
-  - reason: deferred (max_seconds_reached (2700s))
-- **pending** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2024/Minutes/1.23.24 Work Session Minutes.pdf?t=202508180935550
-  - reason: deferred (max_seconds_reached (2700s))
-- **pending** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2024/Minutes/1.9.24 Work Session Minutes.pdf?t=202508180935550
-  - reason: deferred (max_seconds_reached (2700s))
-- **pending** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2024/Minutes/10-08-24 Work Session Minutes.pdf?t=202508180935550
-  - reason: deferred (max_seconds_reached (2700s))
-- **pending** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2024/Minutes/10-22-24 Work Session Minutes.pdf?t=202508180935550
-  - reason: deferred (max_seconds_reached (2700s))
-- **pending** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2024/Minutes/11-12-24 Work Session Minutes.pdf?t=202508180935550
-  - reason: deferred (max_seconds_reached (2700s))
-- **pending** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2024/Minutes/12-10-24 Work Session Minutes.pdf?t=202508180935560
-  - reason: deferred (max_seconds_reached (2700s))
-- **pending** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2024/Minutes/2.27.24 Work Session Minutes.pdf?t=202508180935560
-  - reason: deferred (max_seconds_reached (2700s))
-- **pending** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2024/Minutes/3.26.2024 Work Session Mintues.pdf?t=202508180935580
-  - reason: deferred (max_seconds_reached (2700s))
-- **pending** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2024/Minutes/5.28.24 Work Session Minutes.pdf?t=202508180935580
-  - reason: deferred (max_seconds_reached (2700s))
-- **pending** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2024/Minutes/6-11-24 Work Session Minutes.pdf?t=202508180935580
-  - reason: deferred (max_seconds_reached (2700s))
-- **pending** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2024/Minutes/6-25-24 Work Session Minutes.pdf?t=202508180935580
-  - reason: deferred (max_seconds_reached (2700s))
-- **pending** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2024/Minutes/7-9-24 Work Session Minutes.pdf?t=202508180935580
-  - reason: deferred (max_seconds_reached (2700s))
-- **pending** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2024/Minutes/9-24-24 Work Session Minutes.pdf?t=202508180935580
-  - reason: deferred (max_seconds_reached (2700s))
-- **pending** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2024/Packet/01-09-24 Work Session Packet (updated 2).pdf?t=202508180935500
-  - reason: deferred (max_seconds_reached (2700s))
-- **pending** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2024/Packet/01-23-24 Work Session Packet (updated 2).pdf?t=202508180935500
-  - reason: deferred (max_seconds_reached (2700s))
-- **pending** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2024/Packet/02-13-24 Work Session Packet.pdf?t=202508180935500
-  - reason: deferred (max_seconds_reached (2700s))
-- **pending** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2024/Packet/02-27-24 Work Session Packet (updated 6).pdf?t=202508180935500
-  - reason: deferred (max_seconds_reached (2700s))
-- **pending** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2024/Packet/03-12-24 Work Session Packet.pdf?t=202508180935510
-  - reason: deferred (max_seconds_reached (2700s))
-- **pending** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2024/Packet/03-26-24 Work Session Packet (updated).pdf?t=202508180935510
-  - reason: deferred (max_seconds_reached (2700s))
-- **pending** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2024/Packet/04-09-24 Work Session Packet (updated).pdf?t=202508180935510
-  - reason: deferred (max_seconds_reached (2700s))
-- **pending** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2024/Packet/04-23-24 Work Session Packet (updated).pdf?t=202508180935510
-  - reason: deferred (max_seconds_reached (2700s))
-- **pending** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2024/Packet/05-14-24 Work Session Packet.pdf?t=202508180935520
-  - reason: deferred (max_seconds_reached (2700s))
-- **pending** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2024/Packet/06-11-24 Work Session Packet.pdf?t=202508180935520
-  - reason: deferred (max_seconds_reached (2700s))
-- **pending** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2024/Packet/06-25-24 Work Session Packet.pdf?t=202508180935530
-  - reason: deferred (max_seconds_reached (2700s))
-- **pending** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2024/Packet/07-09-24 Work Session Packet.pdf?t=202508180935530
-  - reason: deferred (max_seconds_reached (2700s))
-- **pending** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2024/Packet/07-23-24 Work Session Packet (Final).pdf?t=202508180935530
-  - reason: deferred (max_seconds_reached (2700s))
-- **pending** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2024/Packet/08-13-24 Work Session Packet (updated).pdf?t=202508180935540
-  - reason: deferred (max_seconds_reached (2700s))
-- **pending** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2024/Packet/08-27-24 Work Session Packet (Updated 3).pdf?t=202508180935540
-  - reason: deferred (max_seconds_reached (2700s))
-- **pending** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2024/Packet/09-24-24 Work Session Packet.pdf?t=202508180935540
-  - reason: deferred (max_seconds_reached (2700s))
-- **pending** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2024/Packet/10-08-24 Work Session Packet.pdf?t=202508180935550
-  - reason: deferred (max_seconds_reached (2700s))
-- **pending** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2024/Packet/10-22-24 Work Session Packet (updated).pdf?t=202508180935550
-  - reason: deferred (max_seconds_reached (2700s))
-- **pending** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2024/Packet/11-12-24 Work Session Packet (updated).pdf?t=202508180935550
-  - reason: deferred (max_seconds_reached (2700s))
-- **pending** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2024/Packet/12-10-24 Work Session Packet (updated 2).pdf?t=202508180935560
-  - reason: deferred (max_seconds_reached (2700s))
-- **pending** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2025/Agendas/01-08-25 Special Work Session Agenda.pdf?t=202508180935490
-  - reason: deferred (max_seconds_reached (2700s))
-- **pending** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2025/Agendas/01-14-25 Work Session Agenda.pdf?t=202508180935500
-  - reason: deferred (max_seconds_reached (2700s))
-- **pending** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2025/Agendas/01-28-25 Work Session Agenda.pdf?t=202508180935500
-  - reason: deferred (max_seconds_reached (2700s))
-- **pending** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2025/Agendas/02-12-25 Special Work Session Agenda.pdf?t=202508180935500
-  - reason: deferred (max_seconds_reached (2700s))
-- **pending** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2025/Agendas/02-24-25 Special Work Session Agenda.pdf?t=202508180935500
-  - reason: deferred (max_seconds_reached (2700s))
-- **pending** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2025/Agendas/02-25-25 Work Session Agenda.pdf?t=202508180935500
-  - reason: deferred (max_seconds_reached (2700s))
-- **pending** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2025/Agendas/03-11-25 Work Session Agenda.pdf?t=202508180935510
-  - reason: deferred (max_seconds_reached (2700s))
-- **pending** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2025/Agendas/03-25-25 Work Session Agenda.pdf?t=202508180935510
-  - reason: deferred (max_seconds_reached (2700s))
-- **pending** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2025/Agendas/04-08-25 Work Session Agenda.pdf?t=202508180935510
-  - reason: deferred (max_seconds_reached (2700s))
-- **pending** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2025/Agendas/04-22-25 Work Session Agenda.pdf?t=202508180935510
-  - reason: deferred (max_seconds_reached (2700s))
-- **pending** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2025/Agendas/05-13-25 Work Session Agenda.pdf?t=202508180935520
-  - reason: deferred (max_seconds_reached (2700s))
-- **pending** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2025/Agendas/05-27-25 Work Session Agenda.pdf?t=202508180935520
-  - reason: deferred (max_seconds_reached (2700s))
-- **pending** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2025/Agendas/06-10-25 Work Session Agenda.pdf?t=202508180935520
-  - reason: deferred (max_seconds_reached (2700s))
-- **pending** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2025/Agendas/06-24-25 Work Session Agenda.pdf?t=202508180935530
-  - reason: deferred (max_seconds_reached (2700s))
-- **pending** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2025/Agendas/07-08-25 Work Session Agenda.pdf?t=202508180935530
-  - reason: deferred (max_seconds_reached (2700s))
-- **pending** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2025/Agendas/07-22-25 Work Session Agenda.pdf?t=202508180935530
-  - reason: deferred (max_seconds_reached (2700s))
-- **pending** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2025/Agendas/07-29-25 Special Work Session Agenda.pdf?t=202508180935530
-  - reason: deferred (max_seconds_reached (2700s))
-- **pending** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2025/Agendas/08-12-25 Work Session Agenda.pdf?t=202508180935540
-  - reason: deferred (max_seconds_reached (2700s))
-- **pending** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2025/Agendas/08-26-25 Work Session Agenda.pdf?t=202508221525140
-  - reason: deferred (max_seconds_reached (2700s))
-- **pending** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2025/Agendas/08-26-25 Work Session Packet.pdf?t=202508221525330
-  - reason: deferred (max_seconds_reached (2700s))
-- **pending** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2025/Agendas/09-09-25 Work Session Agenda.pdf?t=202509051759140
-  - reason: deferred (max_seconds_reached (2700s))
-- **pending** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2025/Agendas/09-23-25 Work Session Agenda.pdf?t=202509191846560
-  - reason: deferred (max_seconds_reached (2700s))
-- **pending** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2025/Agendas/10-14-25 Work Session Agenda.pdf?t=202510141235210
-  - reason: deferred (max_seconds_reached (2700s))
-- **pending** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2025/Agendas/10-28-25 Work Session Agenda.pdf?t=202510241903530
-  - reason: deferred (max_seconds_reached (2700s))
-- **pending** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2025/Agendas/11-12-25 Work Session Agenda.pdf?t=202511101202490
-  - reason: deferred (max_seconds_reached (2700s))
-- **pending** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2025/Agendas/12-09-25 Work Session Agenda.pdf?t=202512051833370
-  - reason: deferred (max_seconds_reached (2700s))
-- **pending** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2025/Minutes/04-08-25 Work Session Minutes.pdf?t=202601091152260
-  - reason: deferred (max_seconds_reached (2700s))
-- **pending** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2025/Minutes/04-22-25 Work Session Minutes.pdf?t=202601091150500
-  - reason: deferred (max_seconds_reached (2700s))
-- **pending** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2025/Minutes/05.27.25 Work Session Minutes.pdf?t=202601091147530
-  - reason: deferred (max_seconds_reached (2700s))
-- **pending** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2025/Minutes/06-24-25 Work Session Minutes.pdf?t=202601091146230
-  - reason: deferred (max_seconds_reached (2700s))
-- **pending** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2025/Minutes/07-22-25 Work Session Minutes.pdf?t=202601081857260
-  - reason: deferred (max_seconds_reached (2700s))
-- **pending** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2025/Minutes/07-29-25 Work Session Minutes.pdf?t=202601081856250
-  - reason: deferred (max_seconds_reached (2700s))
-- **pending** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2025/Minutes/07.08.25 Work Session Minutes.pdf?t=202601091145110
-  - reason: deferred (max_seconds_reached (2700s))
-- **pending** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2025/Minutes/09-09-25 Work Session Minutes.pdf?t=202601081854230
-  - reason: deferred (max_seconds_reached (2700s))
-- **pending** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2025/Minutes/09-23-25 Work Session Minutes.pdf?t=202601081850580
-  - reason: deferred (max_seconds_reached (2700s))
-- **pending** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2025/Minutes/1-14-25 Work Session Minutes.pdf?t=202508180935540
-  - reason: deferred (max_seconds_reached (2700s))
-- **pending** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2025/Minutes/1-28-25 Work Session Minutes.pdf?t=202508180935540
-  - reason: deferred (max_seconds_reached (2700s))
-- **pending** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2025/Minutes/10-14-25 Work Session Minutes.pdf?t=202601081852080
-  - reason: deferred (max_seconds_reached (2700s))
-- **pending** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2025/Minutes/10-28-25 Work Session Minutes.pdf?t=202601081853200
-  - reason: deferred (max_seconds_reached (2700s))
-- **pending** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2025/Minutes/11-12-25 Work Session Minutes.pdf?t=202601081849530
-  - reason: deferred (max_seconds_reached (2700s))
-- **pending** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2025/Minutes/12-09-25 Work Session Minutes.pdf?t=202602231608040
-  - reason: deferred (max_seconds_reached (2700s))
-- **pending** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2025/Minutes/12-30-25 Special Work Session Minutes.pdf?t=202602231550180
-  - reason: deferred (max_seconds_reached (2700s))
-- **pending** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2025/Minutes/2-12-25 Special work session.pdf?t=202602041509250
-  - reason: deferred (max_seconds_reached (2700s))
-- **pending** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2025/Minutes/2-25-25 Work Session Minutes.pdf?t=202508180935560
-  - reason: deferred (max_seconds_reached (2700s))
-- **pending** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2025/Minutes/3-11-25 Work Session Minutes.pdf?t=202509181723030
-  - reason: deferred (max_seconds_reached (2700s))
-- **pending** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2025/Minutes/3-25-25 Work Session Minutes.pdf?t=202508180935580
-  - reason: deferred (max_seconds_reached (2700s))
-- **pending** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2025/Minutes/5-13-25 Work Session Minutes.pdf?t=202509181727560
-  - reason: deferred (max_seconds_reached (2700s))
-- **pending** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2025/Minutes/8-12-2025-Work Session Minutes.pdf?t=202601081746370
-  - reason: deferred (max_seconds_reached (2700s))
-- **pending** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2025/Minutes/8.26.25 Work Session Minutes.pdf?t=202601081855230
-  - reason: deferred (max_seconds_reached (2700s))
-- **pending** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2025/Packet/01-14-25 Work Session Packet.pdf?t=202508180935500
-  - reason: deferred (max_seconds_reached (2700s))
-- **pending** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2025/Packet/01-28-25 Work Session Packet (FINAL).pdf?t=202508180935500
-  - reason: deferred (max_seconds_reached (2700s))
-- **pending** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2025/Packet/02-25-25 Work Sesion Packet.pdf?t=202508180935500
-  - reason: deferred (max_seconds_reached (2700s))
-- **pending** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2025/Packet/03-11-25 Work Session Packet.pdf?t=202508180935510
-  - reason: deferred (max_seconds_reached (2700s))
-- **pending** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2025/Packet/03-25-25 Work Session Packet (updated).pdf?t=202508180935510
-  - reason: deferred (max_seconds_reached (2700s))
-- **pending** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2025/Packet/04-08-25 Work Session Packet (FINAL).pdf?t=202508180935510
-  - reason: deferred (max_seconds_reached (2700s))
-- **pending** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2025/Packet/04-22-25 Work Session Packet.pdf?t=202508180935510
-  - reason: deferred (max_seconds_reached (2700s))
-- **pending** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2025/Packet/05-13-25 Work Session Packet.pdf?t=202508180935520
-  - reason: deferred (max_seconds_reached (2700s))
-- **pending** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2025/Packet/05-27-25 Work Session Packet (updated).pdf?t=202508180935520
-  - reason: deferred (max_seconds_reached (2700s))
-- **pending** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2025/Packet/06-10-25 Work Session Packet.pdf?t=202508180935520
-  - reason: deferred (max_seconds_reached (2700s))
-- **pending** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2025/Packet/06-24-25 Work Session Packet.pdf?t=202508180935530
-  - reason: deferred (max_seconds_reached (2700s))
-- **pending** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2025/Packet/07-08-25 Work Session Packet.pdf?t=202508180935530
-  - reason: deferred (max_seconds_reached (2700s))
-- **pending** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2025/Packet/07-22-25 Work Session Packet.pdf?t=202508180935530
-  - reason: deferred (max_seconds_reached (2700s))
-- **pending** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2025/Packet/07-29-25 Special Work Session Packet.pdf?t=202508180935530
-  - reason: deferred (max_seconds_reached (2700s))
-- **pending** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2025/Packet/08-12-25 Work Session Packet.pdf?t=202508180935540
-  - reason: deferred (max_seconds_reached (2700s))
-- **pending** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2025/Packet/09-09-25 Work Session Packet.pdf?t=202509051759410
-  - reason: deferred (max_seconds_reached (2700s))
-- **pending** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2025/Packet/09-23-25 Work Session Packet.pdf?t=202509231100110
-  - reason: deferred (max_seconds_reached (2700s))
-- **pending** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2025/Packet/10-14-25 Work Session Packet.pdf?t=202510141458180
-  - reason: deferred (max_seconds_reached (2700s))
-- **pending** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2025/Packet/10-28-25 Work Session Packet.pdf?t=202510241904170
-  - reason: deferred (max_seconds_reached (2700s))
-- **pending** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2025/Packet/11-12-25 Work Session Packet.pdf?t=202511101203410
-  - reason: deferred (max_seconds_reached (2700s))
-- **pending** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2025/Packet/12-09-25 Work Session Packet.pdf?t=202512091340180
-  - reason: deferred (max_seconds_reached (2700s))
-- **pending** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2026/Agendas/01-13-26 Work Session Agenda.pdf?t=202601091521260
-  - reason: deferred (max_seconds_reached (2700s))
-- **pending** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2026/Agendas/01-24-26 Special Work Session Agenda.pdf?t=202601211236280
-  - reason: deferred (max_seconds_reached (2700s))
-- **pending** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2026/Agendas/02-10-26 Work Session Agenda.pdf?t=202602091434050
-  - reason: deferred (max_seconds_reached (2700s))
-- **pending** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2026/Agendas/02-24-26 Work Session Agenda.pdf?t=202602201749510
-  - reason: deferred (max_seconds_reached (2700s))
-- **pending** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2026/Agendas/03-10-26 Work Session Agenda.pdf?t=202603091516150
-  - reason: deferred (max_seconds_reached (2700s))
-- **pending** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2026/Agendas/03-24-26 Work Session Agenda.pdf?t=202603201041590
-  - reason: deferred (max_seconds_reached (2700s))
-- **pending** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2026/Agendas/04-14-26 Work Session Agenda.pdf?t=202604101400120
-  - reason: deferred (max_seconds_reached (2700s))
-- **pending** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2026/Agendas/04-28-26 Work Session Agenda.pdf?t=202604241703240
-  - reason: deferred (max_seconds_reached (2700s))
-- **pending** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2026/Agendas/04-28-26 Work Session Packet.pdf?t=202604241703390
-  - reason: deferred (max_seconds_reached (2700s))
-- **pending** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2026/Agendas/05-12-26 Work Session Agenda.pdf?t=202605081420250
-  - reason: deferred (max_seconds_reached (2700s))
-- **pending** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2026/Agendas/05-26-26 Work Session Agenda.pdf?t=202605221537320
-  - reason: deferred (max_seconds_reached (2700s))
-- **pending** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2026/Agendas/06-09-26 Work Session Agenda.pdf?t=202606051408150
-  - reason: deferred (max_seconds_reached (2700s))
-- **pending** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2026/Agendas/06-23-26 Work Session Agenda.pdf?t=202606191205500
-  - reason: deferred (max_seconds_reached (2700s))
-- **pending** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2026/Agendas/07-28-26 Work Session Agenda.pdf?t=202607241413150
-  - reason: deferred (max_seconds_reached (2700s))
-- **pending** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2026/Agendas/08-11-26 Work Session Agenda.pdf?t=202608071211170
-  - reason: deferred (max_seconds_reached (2700s))
-- **pending** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2026/Agendas/08-25-26 Work Session Agenda.pdf?t=202608251355010
-  - reason: deferred (max_seconds_reached (2700s))
-- **pending** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2026/Agendas/09-08-26 Work Session Agenda.pdf?t=202609041454480
-  - reason: deferred (max_seconds_reached (2700s))
-- **pending** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2026/Agendas/09-22-26 Work Session Agenda.pdf?t=202609181646350
-  - reason: deferred (max_seconds_reached (2700s))
-- **pending** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2026/Agendas/10-13-26 Work Session Agenda.pdf?t=202610091409340
-  - reason: deferred (max_seconds_reached (2700s))
-- **pending** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2026/Agendas/10-27-26 Work Session Agenda.pdf?t=202610271255250
-  - reason: deferred (max_seconds_reached (2700s))
-- **pending** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2026/Agendas/11-10-26 Work Session Agenda.pdf?t=202611061358420
-  - reason: deferred (max_seconds_reached (2700s))
-- **pending** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2026/Agendas/11-24-26 Work Session Agenda.pdf?t=202611201603270
-  - reason: deferred (max_seconds_reached (2700s))
-- **pending** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2026/Minutes/01-13-26 Work Session Minutes.pdf?t=202602231642420
-  - reason: deferred (max_seconds_reached (2700s))
-- **pending** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2026/Minutes/01-27-26 Work Session Minutes.pdf?t=202602231719270
-  - reason: deferred (max_seconds_reached (2700s))
-- **pending** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2026/Minutes/02-10-26 Work Session Minutes.pdf?t=202602231758390
-  - reason: deferred (max_seconds_reached (2700s))
-- **pending** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2026/Minutes/02-24-26 Work Session Minutes.pdf?t=202603311155350
-  - reason: deferred (max_seconds_reached (2700s))
-- **pending** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2026/Minutes/03-10-26 Work Session Minutes.pdf?t=202604281209320
-  - reason: deferred (max_seconds_reached (2700s))
-- **pending** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2026/Minutes/03-24-26 Work Session Minutes.pdf?t=202608181533250
-  - reason: deferred (max_seconds_reached (2700s))
-- **pending** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2026/Minutes/04-14-26 Work Session Minutes.pdf?t=202606081526180
-  - reason: deferred (max_seconds_reached (2700s))
-- **pending** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2026/Minutes/04-28-26 Work Session Minutes.pdf?t=202606081525380
-  - reason: deferred (max_seconds_reached (2700s))
-- **pending** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2026/Minutes/05-12-26 Work Session Minutes.pdf?t=202608181511260
-  - reason: deferred (max_seconds_reached (2700s))
-- **pending** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2026/Minutes/05-26-26 Work Session Minutes.pdf?t=202606221845370
-  - reason: deferred (max_seconds_reached (2700s))
-- **pending** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2026/Minutes/06-09-26 Work Session Minutes.pdf?t=202607211114500
-  - reason: deferred (max_seconds_reached (2700s))
-- **pending** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2026/Minutes/06-23-26 Work Session Minutes.pdf?t=202610011648510
-  - reason: deferred (max_seconds_reached (2700s))
-- **pending** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2026/Minutes/07-14-26 Work Session Minutes.pdf?t=202608201246040
-  - reason: deferred (max_seconds_reached (2700s))
-- **pending** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2026/Minutes/07-28-26 Work Session Minutes.pdf?t=202608201255360
-  - reason: deferred (max_seconds_reached (2700s))
-- **pending** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2026/Minutes/08-11-26 Work Session Minutes.pdf?t=202610061653550
-  - reason: deferred (max_seconds_reached (2700s))
-- **pending** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2026/Minutes/08-25-26 Work Session Minutes.pdf?t=202611091200270
-  - reason: deferred (max_seconds_reached (2700s))
-- **pending** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2026/Minutes/09-08-26 Work Session Minutes.pdf?t=202611091244240
-  - reason: deferred (max_seconds_reached (2700s))
-- **pending** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2026/Minutes/09-22-26 Work Session Minutes.pdf?t=202610272050310
-  - reason: deferred (max_seconds_reached (2700s))
-- **pending** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2026/Minutes/10-13-26 Work Session Minutes.pdf?t=202611091334500
-  - reason: deferred (max_seconds_reached (2700s))
-- **pending** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2026/Minutes/10-27-26 Work Session Minutes.pdf?t=202611091429090
-  - reason: deferred (max_seconds_reached (2700s))
-- **pending** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2026/Packets/01-13-26 Work Session Packet.pdf?t=202601091512570
-  - reason: deferred (max_seconds_reached (2700s))
-- **pending** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2026/Packets/01-27-26 Work Session Packet.pdf?t=202601231524180
-  - reason: deferred (max_seconds_reached (2700s))
-- **pending** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2026/Packets/02-10-26 Work Session Packet.pdf?t=202602091434190
-  - reason: deferred (max_seconds_reached (2700s))
-- **pending** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2026/Packets/02-24-26 Work Session Packet.pdf?t=202602241609270
-  - reason: deferred (max_seconds_reached (2700s))
-- **pending** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2026/Packets/03-10-26 Work Session Packet.pdf?t=202603091637030
-  - reason: deferred (max_seconds_reached (2700s))
-- **pending** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2026/Packets/03-24-26 Work Session Packet.pdf?t=202603201042320
-  - reason: deferred (max_seconds_reached (2700s))
-- **pending** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2026/Packets/04-14-26 Work Session Packet.pdf?t=202604101400280
-  - reason: deferred (max_seconds_reached (2700s))
-- **pending** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2026/Packets/05-12-26 Work Session Packet.pdf?t=202605081423560
-  - reason: deferred (max_seconds_reached (2700s))
-- **pending** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2026/Packets/05-26-26 Work Session Packet.pdf?t=202605261055050
-  - reason: deferred (max_seconds_reached (2700s))
-- **pending** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2026/Packets/06-09-26 Work Session Packet.pdf?t=202606051408220
-  - reason: deferred (max_seconds_reached (2700s))
-- **pending** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2026/Packets/06-23-26 Work Session Packet.pdf?t=202606191205590
-  - reason: deferred (max_seconds_reached (2700s))
-- **pending** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2026/Packets/07-14-26 Work Session Packet.pdf?t=202607141739260
-  - reason: deferred (max_seconds_reached (2700s))
-- **pending** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2026/Packets/08-11-26 Work Session Packet.pdf?t=202608071211300
-  - reason: deferred (max_seconds_reached (2700s))
-- **pending** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2026/Packets/10-13-26 Work Session Packet.pdf?t=202610091744150
-  - reason: deferred (max_seconds_reached (2700s))
-- **pending** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2026/Packets/10-27-26 Work Session Packet.pdf?t=202610271256170
-  - reason: deferred (max_seconds_reached (2700s))
-- **pending** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2026/Packets/11-24-26 Work Session Packet.pdf?t=202611201603580
-  - reason: deferred (max_seconds_reached (2700s))
-- **pending** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2026/Packets/7.28.26 Work Session Packet.pdf?t=202607241413460
-  - reason: deferred (max_seconds_reached (2700s))
-- **pending** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2026/Packets/8-25-26 Work Session Packet.pdf?t=202608251355170
-  - reason: deferred (max_seconds_reached (2700s))
-- **pending** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2026/Packets/9-22-26 Work Session Packet.pdf?t=202609221515320
-  - reason: deferred (max_seconds_reached (2700s))
-- **pending** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2026/Packets/9-8-26 Work Session Packet.pdf?t=202609041455030
-  - reason: deferred (max_seconds_reached (2700s))
-- **pending** — https://www.casperwy.gov/Documents/Government/City Council/Council Goals Summary Document - 23-25.pdf?t=202508180936030
-  - reason: requeued under approved https://cms2.revize.com/revize/casperwy/ redirect rule
-- **pending** — https://www.casperwy.gov/Documents/Government/City Council/Documents/Appendix_FINAL_v3.pdf?t=202508180936000
-  - reason: requeued under approved https://cms2.revize.com/revize/casperwy/ redirect rule
-- **pending** — https://www.casperwy.gov/Documents/Government/City Council/Documents/FY26 Council Priorities.pdf?t=202508180936050
-  - reason: requeued under approved https://cms2.revize.com/revize/casperwy/ redirect rule
-- **pending** — https://cms2.revize.com/revize/casperwy/Documents/Government/City%20Council/Elections/Municipal_Offices_Application_for_Nomination_by_Primary%20(2).pdf
-  - reason: deferred (max_new_reached (5))
-- **pending** — https://www.casperwy.gov/Documents/Government/City Council/Gaming Location Survey.pdf?t=202609141130230
-  - reason: requeued under approved https://cms2.revize.com/revize/casperwy/ redirect rule
-- **pending** — https://www.casperwy.gov/Documents/Government/City Council/Proclamations/Proclamation Example A (Arbor Day) 2023.pdf
-  - reason: requeued under approved https://cms2.revize.com/revize/casperwy/ redirect rule
-- **pending** — https://www.casperwy.gov/Documents/Government/City Council/Proclamations/Proclamation Example B 2023.pdf
-  - reason: requeued under approved https://cms2.revize.com/revize/casperwy/ redirect rule
-- **pending** — https://www.casperwy.gov/Documents/Government/City Council/Proclamations/Proclamation Example C 2023.pdf
-  - reason: requeued under approved https://cms2.revize.com/revize/casperwy/ redirect rule
-- **pending** — https://www.casperwy.gov/Documents/Government/City Council/Weekly Information Packets/2023/Packet/10.06.23 IP.pdf?t=202508180935550
-  - reason: requeued under approved https://cms2.revize.com/revize/casperwy/ redirect rule
-- **pending** — https://www.casperwy.gov/Documents/Government/City Council/Weekly Information Packets/2023/Packet/10.13.23 Information Packet.pdf?t=202508180935550
-  - reason: requeued under approved https://cms2.revize.com/revize/casperwy/ redirect rule
-- **pending** — https://www.casperwy.gov/Documents/Government/City Council/Weekly Information Packets/2023/Packet/10.20.23 IP.pdf?t=202508180935550
-  - reason: requeued under approved https://cms2.revize.com/revize/casperwy/ redirect rule
-- **pending** — https://www.casperwy.gov/Documents/Government/City Council/Weekly Information Packets/2023/Packet/11.03.23 IP.pdf?t=202508180935560
-  - reason: requeued under approved https://cms2.revize.com/revize/casperwy/ redirect rule
-- **pending** — https://www.casperwy.gov/Documents/Government/City Council/Weekly Information Packets/2023/Packet/11.17.23 IP.pdf?t=202508180935560
-  - reason: requeued under approved https://cms2.revize.com/revize/casperwy/ redirect rule
-- **pending** — https://www.casperwy.gov/Documents/Government/City Council/Weekly Information Packets/2023/Packet/11.9.23 IP.pdf?t=202508180935560
-  - reason: requeued under approved https://cms2.revize.com/revize/casperwy/ redirect rule
-- **pending** — https://www.casperwy.gov/Documents/Government/City Council/Weekly Information Packets/2023/Packet/12.1.23 IP Updated.pdf?t=202508180935560
-  - reason: requeued under approved https://cms2.revize.com/revize/casperwy/ redirect rule
-- **pending** — https://www.casperwy.gov/Documents/Government/City Council/Weekly Information Packets/2023/Packet/12.15.23 IP.pdf?t=202508180935560
-  - reason: requeued under approved https://cms2.revize.com/revize/casperwy/ redirect rule
-- **pending** — https://www.casperwy.gov/Documents/Government/City Council/Weekly Information Packets/2023/Packet/12.22.23 IP.pdf?t=202508180935560
-  - reason: requeued under approved https://cms2.revize.com/revize/casperwy/ redirect rule
-- **pending** — https://www.casperwy.gov/Documents/Government/City Council/Weekly Information Packets/2023/Packet/12.8.23 IP.pdf?t=202508180935560
-  - reason: requeued under approved https://cms2.revize.com/revize/casperwy/ redirect rule
-- **pending** — https://www.casperwy.gov/Documents/Government/City Council/Weekly Information Packets/2023/Packet/IP 10.27.23.pdf?t=202508180936060
-  - reason: requeued under approved https://cms2.revize.com/revize/casperwy/ redirect rule
-- **pending** — https://www.casperwy.gov/Documents/Government/City Council/Weekly Information Packets/2023/Packet/TOC 12-29-23 ( No Packet).pdf?t=202508180936140
-  - reason: requeued under approved https://cms2.revize.com/revize/casperwy/ redirect rule
-- **pending** — https://www.casperwy.gov/Documents/Government/City Council/Weekly Information Packets/2024/Packet/1.12.24 IP.pdf?t=202508180935540
-  - reason: requeued under approved https://cms2.revize.com/revize/casperwy/ redirect rule
-- **pending** — https://www.casperwy.gov/Documents/Government/City Council/Weekly Information Packets/2024/Packet/1.19.24 IP.pdf?t=202508180935540
-  - reason: requeued under approved https://cms2.revize.com/revize/casperwy/ redirect rule
-- **pending** — https://www.casperwy.gov/Documents/Government/City Council/Weekly Information Packets/2024/Packet/1.26.24 IP.pdf?t=202508180935550
-  - reason: requeued under approved https://cms2.revize.com/revize/casperwy/ redirect rule
-- **pending** — https://www.casperwy.gov/Documents/Government/City Council/Weekly Information Packets/2024/Packet/1.4.24 IP.pdf?t=202508180935550
-  - reason: requeued under approved https://cms2.revize.com/revize/casperwy/ redirect rule
-- **pending** — https://www.casperwy.gov/Documents/Government/City Council/Weekly Information Packets/2024/Packet/10.11.24 IP.pdf?t=202508180935550
-  - reason: requeued under approved https://cms2.revize.com/revize/casperwy/ redirect rule
-- **pending** — https://www.casperwy.gov/Documents/Government/City Council/Weekly Information Packets/2024/Packet/10.17.24 IP.pdf?t=202508180935550
-  - reason: requeued under approved https://cms2.revize.com/revize/casperwy/ redirect rule
-- **pending** — https://www.casperwy.gov/Documents/Government/City Council/Weekly Information Packets/2024/Packet/10.25.24 IP.pdf?t=202508180935550
-  - reason: requeued under approved https://cms2.revize.com/revize/casperwy/ redirect rule
-- **pending** — https://www.casperwy.gov/Documents/Government/City Council/Weekly Information Packets/2024/Packet/10.4.24 IP.pdf?t=202508180935550
-  - reason: requeued under approved https://cms2.revize.com/revize/casperwy/ redirect rule
-- **pending** — https://www.casperwy.gov/Documents/Government/City Council/Weekly Information Packets/2024/Packet/11.15.24 IP.pdf?t=202508180935560
-  - reason: requeued under approved https://cms2.revize.com/revize/casperwy/ redirect rule
-- **pending** — https://www.casperwy.gov/Documents/Government/City Council/Weekly Information Packets/2024/Packet/11.21.24 IP.pdf?t=202508180935560
-  - reason: requeued under approved https://cms2.revize.com/revize/casperwy/ redirect rule
-- **pending** — https://www.casperwy.gov/Documents/Government/City Council/Weekly Information Packets/2024/Packet/11.8.24 IP.pdf?t=202508180935560
-  - reason: requeued under approved https://cms2.revize.com/revize/casperwy/ redirect rule
-- **pending** — https://www.casperwy.gov/Documents/Government/City Council/Weekly Information Packets/2024/Packet/12.13.24 IP.pdf?t=202508180935560
-  - reason: requeued under approved https://cms2.revize.com/revize/casperwy/ redirect rule
-- **pending** — https://www.casperwy.gov/Documents/Government/City Council/Weekly Information Packets/2024/Packet/12.20.24 IP.pdf?t=202508180935560
-  - reason: requeued under approved https://cms2.revize.com/revize/casperwy/ redirect rule
-- **pending** — https://www.casperwy.gov/Documents/Government/City Council/Weekly Information Packets/2024/Packet/12.27.24 IP.pdf?t=202508180935560
-  - reason: requeued under approved https://cms2.revize.com/revize/casperwy/ redirect rule
-- **pending** — https://www.casperwy.gov/Documents/Government/City Council/Weekly Information Packets/2024/Packet/12.6.24 IP.pdf?t=202508180935560
-  - reason: requeued under approved https://cms2.revize.com/revize/casperwy/ redirect rule
-- **pending** — https://www.casperwy.gov/Documents/Government/City Council/Weekly Information Packets/2024/Packet/2.16.24 IP.pdf?t=202508180935560
-  - reason: requeued under approved https://cms2.revize.com/revize/casperwy/ redirect rule
-- **pending** — https://www.casperwy.gov/Documents/Government/City Council/Weekly Information Packets/2024/Packet/2.2.24 IP.pdf?t=202508180935560
-  - reason: requeued under approved https://cms2.revize.com/revize/casperwy/ redirect rule
-- **pending** — https://www.casperwy.gov/Documents/Government/City Council/Weekly Information Packets/2024/Packet/2.23.24 IP.pdf?t=202508180935560
-  - reason: requeued under approved https://cms2.revize.com/revize/casperwy/ redirect rule
-- **pending** — https://www.casperwy.gov/Documents/Government/City Council/Weekly Information Packets/2024/Packet/2.9.24 IP.pdf?t=202508180935560
-  - reason: requeued under approved https://cms2.revize.com/revize/casperwy/ redirect rule
-- **pending** — https://www.casperwy.gov/Documents/Government/City Council/Weekly Information Packets/2024/Packet/3.1.24 IP.pdf?t=202508180935580
-  - reason: requeued under approved https://cms2.revize.com/revize/casperwy/ redirect rule
-- **pending** — https://www.casperwy.gov/Documents/Government/City Council/Weekly Information Packets/2024/Packet/3.15.24 IP.pdf?t=202508180935580
-  - reason: requeued under approved https://cms2.revize.com/revize/casperwy/ redirect rule
-- **pending** — https://www.casperwy.gov/Documents/Government/City Council/Weekly Information Packets/2024/Packet/3.22.24 IP.pdf?t=202508180935580
-  - reason: requeued under approved https://cms2.revize.com/revize/casperwy/ redirect rule
-- **pending** — https://www.casperwy.gov/Documents/Government/City Council/Weekly Information Packets/2024/Packet/3.29.24 IP.pdf?t=202508180935580
-  - reason: requeued under approved https://cms2.revize.com/revize/casperwy/ redirect rule
-- **pending** — https://www.casperwy.gov/Documents/Government/City Council/Weekly Information Packets/2024/Packet/3.8.24 IP.pdf?t=202508180935580
-  - reason: requeued under approved https://cms2.revize.com/revize/casperwy/ redirect rule
-- **pending** — https://www.casperwy.gov/Documents/Government/City Council/Weekly Information Packets/2024/Packet/4.12.24 IP.pdf?t=202508180935580
-  - reason: requeued under approved https://cms2.revize.com/revize/casperwy/ redirect rule
-- **pending** — https://www.casperwy.gov/Documents/Government/City Council/Weekly Information Packets/2024/Packet/4.19.24 IP.pdf?t=202508180935580
-  - reason: requeued under approved https://cms2.revize.com/revize/casperwy/ redirect rule
-- **pending** — https://www.casperwy.gov/Documents/Government/City Council/Weekly Information Packets/2024/Packet/4.26.24 IP.pdf?t=202508180935580
-  - reason: requeued under approved https://cms2.revize.com/revize/casperwy/ redirect rule
-- **pending** — https://www.casperwy.gov/Documents/Government/City Council/Weekly Information Packets/2024/Packet/4.5.24 IP.pdf?t=202508180935580
-  - reason: requeued under approved https://cms2.revize.com/revize/casperwy/ redirect rule
-- **pending** — https://www.casperwy.gov/Documents/Government/City Council/Weekly Information Packets/2024/Packet/5.10.24 IP.pdf?t=202508180935580
-  - reason: requeued under approved https://cms2.revize.com/revize/casperwy/ redirect rule
-- **pending** — https://www.casperwy.gov/Documents/Government/City Council/Weekly Information Packets/2024/Packet/5.17.24 IP1.pdf?t=202508180935580
-  - reason: requeued under approved https://cms2.revize.com/revize/casperwy/ redirect rule
-- **pending** — https://www.casperwy.gov/Documents/Government/City Council/Weekly Information Packets/2024/Packet/5.24.24 IP.pdf?t=202508180935580
-  - reason: requeued under approved https://cms2.revize.com/revize/casperwy/ redirect rule
-- **pending** — https://www.casperwy.gov/Documents/Government/City Council/Weekly Information Packets/2024/Packet/5.31.24 IP.pdf?t=202508180935580
-  - reason: requeued under approved https://cms2.revize.com/revize/casperwy/ redirect rule
-- **pending** — https://www.casperwy.gov/Documents/Government/City Council/Weekly Information Packets/2024/Packet/6.14.24 IP.pdf?t=202508180935580
-  - reason: requeued under approved https://cms2.revize.com/revize/casperwy/ redirect rule
-- **pending** — https://www.casperwy.gov/Documents/Government/City Council/Weekly Information Packets/2024/Packet/6.21.24 IP1.pdf?t=202508180935580
-  - reason: requeued under approved https://cms2.revize.com/revize/casperwy/ redirect rule
-- **pending** — https://www.casperwy.gov/Documents/Government/City Council/Weekly Information Packets/2024/Packet/6.26.24 IP.pdf?t=202508180935580
-  - reason: requeued under approved https://cms2.revize.com/revize/casperwy/ redirect rule
-- **pending** — https://www.casperwy.gov/Documents/Government/City Council/Weekly Information Packets/2024/Packet/7.12.24 IP.pdf?t=202508180935580
-  - reason: requeued under approved https://cms2.revize.com/revize/casperwy/ redirect rule
-- **pending** — https://www.casperwy.gov/Documents/Government/City Council/Weekly Information Packets/2024/Packet/7.26.24 IP.pdf?t=202508180935580
-  - reason: requeued under approved https://cms2.revize.com/revize/casperwy/ redirect rule
-- **pending** — https://www.casperwy.gov/Documents/Government/City Council/Weekly Information Packets/2024/Packet/7.5.24 IP.pdf?t=202508180935580
-  - reason: requeued under approved https://cms2.revize.com/revize/casperwy/ redirect rule
-- **pending** — https://www.casperwy.gov/Documents/Government/City Council/Weekly Information Packets/2024/Packet/8.23.24 IP.pdf?t=202508180935580
-  - reason: requeued under approved https://cms2.revize.com/revize/casperwy/ redirect rule
-- **pending** — https://www.casperwy.gov/Documents/Government/City Council/Weekly Information Packets/2024/Packet/8.30.24 IP.pdf?t=202508180935580
-  - reason: requeued under approved https://cms2.revize.com/revize/casperwy/ redirect rule
-- **pending** — https://www.casperwy.gov/Documents/Government/City Council/Weekly Information Packets/2024/Packet/8.9.24 IP.pdf?t=202508180935580
-  - reason: requeued under approved https://cms2.revize.com/revize/casperwy/ redirect rule
-- **pending** — https://www.casperwy.gov/Documents/Government/City Council/Weekly Information Packets/2024/Packet/9.13.24 IP.pdf?t=202508180935580
-  - reason: requeued under approved https://cms2.revize.com/revize/casperwy/ redirect rule
-- **pending** — https://www.casperwy.gov/Documents/Government/City Council/Weekly Information Packets/2024/Packet/9.27.24 IP.pdf?t=202508180935580
-  - reason: requeued under approved https://cms2.revize.com/revize/casperwy/ redirect rule
-- **pending** — https://www.casperwy.gov/Documents/Government/City Council/Weekly Information Packets/2024/Packet/9.6.24 IP.pdf?t=202508180935580
-  - reason: requeued under approved https://cms2.revize.com/revize/casperwy/ redirect rule
-- **pending** — https://www.casperwy.gov/Documents/Government/City Council/Weekly Information Packets/2025/Packet/05-16-25 IP.pdf?t=202508180935520
-  - reason: requeued under approved https://cms2.revize.com/revize/casperwy/ redirect rule
-- **pending** — https://www.casperwy.gov/Documents/Government/City Council/Weekly Information Packets/2025/Packet/06.06.25 Info Packet.pdf?t=202508180935530
-  - reason: requeued under approved https://cms2.revize.com/revize/casperwy/ redirect rule
-- **pending** — https://www.casperwy.gov/Documents/Government/City Council/Weekly Information Packets/2025/Packet/1.10.25 IP.pdf?t=202508180935540
-  - reason: requeued under approved https://cms2.revize.com/revize/casperwy/ redirect rule
-- **pending** — https://www.casperwy.gov/Documents/Government/City Council/Weekly Information Packets/2025/Packet/1.17.25 IP.pdf?t=202508180935540
-  - reason: requeued under approved https://cms2.revize.com/revize/casperwy/ redirect rule
-- **pending** — https://www.casperwy.gov/Documents/Government/City Council/Weekly Information Packets/2025/Packet/1.24.25 IP.pdf?t=202508180935550
-  - reason: requeued under approved https://cms2.revize.com/revize/casperwy/ redirect rule
-- **pending** — https://www.casperwy.gov/Documents/Government/City Council/Weekly Information Packets/2025/Packet/1.31.25 IP.pdf?t=202508180935550
-  - reason: requeued under approved https://cms2.revize.com/revize/casperwy/ redirect rule
-- **pending** — https://www.casperwy.gov/Documents/Government/City Council/Weekly Information Packets/2025/Packet/2.14.25 IP.pdf?t=202508180935560
-  - reason: requeued under approved https://cms2.revize.com/revize/casperwy/ redirect rule
-- **pending** — https://www.casperwy.gov/Documents/Government/City Council/Weekly Information Packets/2025/Packet/2.21.25 IP.pdf?t=202508180935560
-  - reason: requeued under approved https://cms2.revize.com/revize/casperwy/ redirect rule
-- **pending** — https://www.casperwy.gov/Documents/Government/City Council/Weekly Information Packets/2025/Packet/2.28.25 IP.pdf?t=202508180935560
-  - reason: requeued under approved https://cms2.revize.com/revize/casperwy/ redirect rule
-- **pending** — https://www.casperwy.gov/Documents/Government/City Council/Weekly Information Packets/2025/Packet/2.7.25 IP.pdf?t=202508180935560
-  - reason: requeued under approved https://cms2.revize.com/revize/casperwy/ redirect rule
-- **pending** — https://www.casperwy.gov/Documents/Government/City Council/Weekly Information Packets/2025/Packet/3.14.25 IP.pdf?t=202508180935580
-  - reason: requeued under approved https://cms2.revize.com/revize/casperwy/ redirect rule
-- **pending** — https://www.casperwy.gov/Documents/Government/City Council/Weekly Information Packets/2025/Packet/3.21.25 IP.pdf?t=202508180935580
-  - reason: requeued under approved https://cms2.revize.com/revize/casperwy/ redirect rule
-- **pending** — https://www.casperwy.gov/Documents/Government/City Council/Weekly Information Packets/2025/Packet/3.28.25 IP.pdf?t=202508180935580
-  - reason: requeued under approved https://cms2.revize.com/revize/casperwy/ redirect rule
-- **pending** — https://www.casperwy.gov/Documents/Government/City Council/Weekly Information Packets/2025/Packet/3.7.25 IP.pdf?t=202508180935580
-  - reason: requeued under approved https://cms2.revize.com/revize/casperwy/ redirect rule
-- **pending** — https://www.casperwy.gov/Documents/Government/City Council/Weekly Information Packets/2025/Packet/4.11.25 IP.pdf?t=202508180935580
-  - reason: requeued under approved https://cms2.revize.com/revize/casperwy/ redirect rule
-- **pending** — https://www.casperwy.gov/Documents/Government/City Council/Weekly Information Packets/2025/Packet/4.18.25 IP.pdf?t=202508180935580
-  - reason: requeued under approved https://cms2.revize.com/revize/casperwy/ redirect rule
-- **pending** — https://www.casperwy.gov/Documents/Government/City Council/Weekly Information Packets/2025/Packet/4.25.25 IP.pdf?t=202508180935580
-  - reason: requeued under approved https://cms2.revize.com/revize/casperwy/ redirect rule
-- **pending** — https://www.casperwy.gov/Documents/Government/City Council/Weekly Information Packets/2025/Packet/4.4.25 IP.pdf?t=202508180935580
-  - reason: requeued under approved https://cms2.revize.com/revize/casperwy/ redirect rule
-- **pending** — https://www.casperwy.gov/Documents/Government/City Council/Weekly Information Packets/2025/Packet/5.2.25 IP.pdf?t=202508180935580
-  - reason: requeued under approved https://cms2.revize.com/revize/casperwy/ redirect rule
-- **pending** — https://www.casperwy.gov/Documents/Government/City Council/Weekly Information Packets/2025/Packet/5.23.25 IP.pdf?t=202508180935580
-  - reason: requeued under approved https://cms2.revize.com/revize/casperwy/ redirect rule
-- **pending** — https://www.casperwy.gov/Documents/Government/City Council/Weekly Information Packets/2025/Packet/5.30.25 IP.pdf?t=202508180935580
-  - reason: requeued under approved https://cms2.revize.com/revize/casperwy/ redirect rule
-- **pending** — https://www.casperwy.gov/Documents/Government/City Council/Weekly Information Packets/2025/Packet/5.9.25 IP.pdf?t=202508180935580
-  - reason: requeued under approved https://cms2.revize.com/revize/casperwy/ redirect rule
-- **pending** — https://www.casperwy.gov/Documents/Government/City Council/Weekly Information Packets/2025/Packet/6.13.25 IP.pdf?t=202508180935580
-  - reason: requeued under approved https://cms2.revize.com/revize/casperwy/ redirect rule
-- **pending** — https://www.casperwy.gov/Documents/Government/City Council/Weekly Information Packets/2025/Packet/6.27.25 IP.pdf?t=202508180935580
-  - reason: requeued under approved https://cms2.revize.com/revize/casperwy/ redirect rule
-- **pending** — https://www.casperwy.gov/Documents/Government/City Council/Weekly Information Packets/2025/Packet/7.3.25 IP.pdf?t=202508180935580
-  - reason: requeued under approved https://cms2.revize.com/revize/casperwy/ redirect rule
-- **pending** — https://www.casperwy.gov/Documents/Government/Finance/CAPITAL BOOK - FY 2026 - WORK SESSION - 25 03 04.pdf?t=202508180936010
-  - reason: requeued under approved https://cms2.revize.com/revize/casperwy/ redirect rule
-- **pending** — https://cms2.revize.com/revize/casperwy/Documents/Government/Finance/Current%20Budget%20Year/FY%202027%20City%20of%20Casper%20Adopted%20Budget.pdf?t=202609111747070
-  - reason: deferred (max_new_reached (5))
-- **pending** — https://cms2.revize.com/revize/casperwy/Documents/Government/Finance/Current%20Budget%20Year/FY2026%20Adopted%20Budget.pdf
-  - reason: deferred (max_new_reached (5))
-- **pending** — https://www.casperwy.gov/Documents/Government/Finance/Current Budget Year/FY25 Budget Adopted.pdf
-  - reason: requeued under approved https://cms2.revize.com/revize/casperwy/ redirect rule
-- **pending** — https://www.casperwy.gov/Documents/Government/Finance/Fiscal Year 2024 Casper ACFR.pdf?t=202508180936050
-  - reason: requeued under approved https://cms2.revize.com/revize/casperwy/ redirect rule
-- **pending** — https://cms2.revize.com/revize/casperwy/Documents/Government/Finance/Fiscal%20Year%202025%20Casper%20ACFR.pdf?t=202603131402130&t=202603131402130
-  - reason: deferred (max_new_reached (5))
-- **pending** — https://www.casperwy.gov/Documents/Government/Finance/Five Year Capital Improvement Plan/Capital Book - Adopted - FY25 - 24 07 22.pdf?t=202508180936010
-  - reason: requeued under approved https://cms2.revize.com/revize/casperwy/ redirect rule
-- **pending** — https://www.casperwy.gov/Documents/Government/Finance/Five Year Capital Improvement Plan/CAPITAL BOOK - FY 2026 - WORK SESSION - 25 03 04.pdf?t=202508180936010
-  - reason: requeued under approved https://cms2.revize.com/revize/casperwy/ redirect rule
-- **pending** — https://www.casperwy.gov/Documents/Government/Finance/FY26 Proposed Budget.pdf?t=202508180936050
-  - reason: requeued under approved https://cms2.revize.com/revize/casperwy/ redirect rule
-- **pending** — https://www.casperwy.gov/Documents/Government/Finance/Monthly Financial Reports/April 2025 Financial Report.pdf?t=202508180936000
-  - reason: requeued under approved https://cms2.revize.com/revize/casperwy/ redirect rule
-- **pending** — https://www.casperwy.gov/Documents/Government/Finance/Monthly Financial Reports/August 2024 Financial Report.pdf?t=202508180936000
-  - reason: requeued under approved https://cms2.revize.com/revize/casperwy/ redirect rule
-- **pending** — https://cms2.revize.com/revize/casperwy/Documents/Government/Finance/Monthly%20Financial%20Reports/August%202025%20Financial%20Report.pdf
-  - reason: deferred (max_new_reached (5))
-- **pending** — https://www.casperwy.gov/Documents/Government/Finance/Monthly Financial Reports/Council Financial Reports_Dec 2024.pdf?t=202508180936030
-  - reason: requeued under approved https://cms2.revize.com/revize/casperwy/ redirect rule
-- **pending** — https://www.casperwy.gov/Documents/Government/Finance/Monthly Financial Reports/Council Financial Reports_Working2-May2025.pdf?t=202508180936030
-  - reason: requeued under approved https://cms2.revize.com/revize/casperwy/ redirect rule
-- **pending** — https://www.casperwy.gov/Documents/Government/Finance/Monthly Financial Reports/February 2025 Financial Report.pdf?t=202508180936040
-  - reason: requeued under approved https://cms2.revize.com/revize/casperwy/ redirect rule
-- **pending** — https://www.casperwy.gov/Documents/Government/Finance/Monthly Financial Reports/January 2025 Financial Report.pdf?t=202508180936060
-  - reason: requeued under approved https://cms2.revize.com/revize/casperwy/ redirect rule
-- **pending** — https://www.casperwy.gov/Documents/Government/Finance/Monthly Financial Reports/July 2024 - Financial Report.pdf?t=202508180936070
-  - reason: requeued under approved https://cms2.revize.com/revize/casperwy/ redirect rule
-- **pending** — https://cms2.revize.com/revize/casperwy/Documents/Government/Finance/Monthly%20Financial%20Reports/July%202025-%20Financial%20Report.pdf
-  - reason: deferred (max_new_reached (5))
-- **pending** — https://www.casperwy.gov/Documents/Government/Finance/Monthly Financial Reports/March 2025 Financial Report.pdf?t=202508180936070
-  - reason: requeued under approved https://cms2.revize.com/revize/casperwy/ redirect rule
-- **pending** — https://www.casperwy.gov/Documents/Government/Finance/Monthly Financial Reports/November 2024 Financial Reports.pdf?t=202508180936090
-  - reason: requeued under approved https://cms2.revize.com/revize/casperwy/ redirect rule
-- **pending** — https://www.casperwy.gov/Documents/Government/Finance/Monthly Financial Reports/October 2024 Financial Reports.pdf?t=202508180936090
-  - reason: requeued under approved https://cms2.revize.com/revize/casperwy/ redirect rule
-- **pending** — https://cms2.revize.com/revize/casperwy/Documents/Government/Finance/Monthly%20Financial%20Reports/October%202025%20Financial%20Report.pdf
-  - reason: deferred (max_new_reached (5))
-- **pending** — https://www.casperwy.gov/Documents/Government/Finance/Monthly Financial Reports/September 2024 Financial Report.pdf?t=202508180936120
-  - reason: requeued under approved https://cms2.revize.com/revize/casperwy/ redirect rule
-- **pending** — https://www.casperwy.gov/Documents/Government/Finance/Previous Years Financial Documents/2020 City of Casper Audited Financial Statements.pdf?t=202508180935570
-  - reason: requeued under approved https://cms2.revize.com/revize/casperwy/ redirect rule
-- **pending** — https://www.casperwy.gov/Documents/Government/Finance/Previous Years Financial Documents/2021 FINAL Financial SECURE.pdf?t=202508180935570
-  - reason: requeued under approved https://cms2.revize.com/revize/casperwy/ redirect rule
-- **pending** — https://www.casperwy.gov/Documents/Government/Finance/Previous Years Financial Documents/2023 City of Casper Adopted Budget.pdf?t=202508180935570
-  - reason: requeued under approved https://cms2.revize.com/revize/casperwy/ redirect rule
-- **pending** — https://www.casperwy.gov/Documents/Government/Finance/Previous Years Financial Documents/Adopted Budget FY21.pdf?t=202508180935590
-  - reason: requeued under approved https://cms2.revize.com/revize/casperwy/ redirect rule
-- **pending** — https://www.casperwy.gov/Documents/Government/Finance/Previous Years Financial Documents/April 2024 Financial Report.pdf?t=202508180936000
-  - reason: requeued under approved https://cms2.revize.com/revize/casperwy/ redirect rule
-- **pending** — https://www.casperwy.gov/Documents/Government/Finance/Previous Years Financial Documents/August 2023 - Financial Report.pdf?t=202508180936000
-  - reason: requeued under approved https://cms2.revize.com/revize/casperwy/ redirect rule
-- **pending** — https://www.casperwy.gov/Documents/Government/Finance/Previous Years Financial Documents/Budget Book FY22 - Adopted.pdf?t=202508180936000
-  - reason: requeued under approved https://cms2.revize.com/revize/casperwy/ redirect rule
-- **pending** — https://www.casperwy.gov/Documents/Government/Finance/Previous Years Financial Documents/December 2023 Financial Report.pdf?t=202508180936030
-  - reason: requeued under approved https://cms2.revize.com/revize/casperwy/ redirect rule
-- **pending** — https://www.casperwy.gov/Documents/Government/Finance/Previous Years Financial Documents/February 2024 - Financial Report.pdf?t=202508180936040
-  - reason: requeued under approved https://cms2.revize.com/revize/casperwy/ redirect rule
-- **pending** — https://www.casperwy.gov/Documents/Government/Finance/Previous Years Financial Documents/Fiscal Year 2024 Casper ACFR.pdf?t=202508180936050
-  - reason: requeued under approved https://cms2.revize.com/revize/casperwy/ redirect rule
-- **pending** — https://www.casperwy.gov/Documents/Government/Finance/Previous Years Financial Documents/FY 22 Audited Financial Report.pdf?t=202508180936050
-  - reason: requeued under approved https://cms2.revize.com/revize/casperwy/ redirect rule
-- **pending** — https://www.casperwy.gov/Documents/Government/Finance/Previous Years Financial Documents/FY 23 Audited Financial Statements City of Casper - FINAL FS.pdf?t=202508180936050
-  - reason: requeued under approved https://cms2.revize.com/revize/casperwy/ redirect rule
-- **pending** — https://www.casperwy.gov/Documents/Government/Finance/Previous Years Financial Documents/FY24 Adopted Budget -final.pdf?t=202508180936050
-  - reason: requeued under approved https://cms2.revize.com/revize/casperwy/ redirect rule
-- **pending** — https://www.casperwy.gov/Documents/Government/Finance/Previous Years Financial Documents/FY25 Budget Adopted.pdf?t=202508180936050
-  - reason: requeued under approved https://cms2.revize.com/revize/casperwy/ redirect rule
-- **pending** — https://www.casperwy.gov/Documents/Government/Finance/Previous Years Financial Documents/January 2024 Financial Report.pdf?t=202508180936060
-  - reason: requeued under approved https://cms2.revize.com/revize/casperwy/ redirect rule
-- **pending** — https://www.casperwy.gov/Documents/Government/Finance/Previous Years Financial Documents/July 2023 - Financial Report.pdf?t=202508180936060
-  - reason: requeued under approved https://cms2.revize.com/revize/casperwy/ redirect rule
-- **pending** — https://www.casperwy.gov/Documents/Government/Finance/Previous Years Financial Documents/March 2024 - Financial Report.pdf?t=202508180936070
-  - reason: requeued under approved https://cms2.revize.com/revize/casperwy/ redirect rule
-- **pending** — https://www.casperwy.gov/Documents/Government/Finance/Previous Years Financial Documents/May 2024 Financial Report.pdf?t=202508180936070
-  - reason: requeued under approved https://cms2.revize.com/revize/casperwy/ redirect rule
-- **pending** — https://www.casperwy.gov/Documents/Government/Finance/Previous Years Financial Documents/November 2023 - Financial Report.pdf?t=202508180936090
-  - reason: requeued under approved https://cms2.revize.com/revize/casperwy/ redirect rule
-- **pending** — https://www.casperwy.gov/Documents/Government/Finance/Previous Years Financial Documents/October 2023 - Financial Report.pdf?t=202508180936090
-  - reason: requeued under approved https://cms2.revize.com/revize/casperwy/ redirect rule
-- **pending** — https://www.casperwy.gov/Documents/Government/Finance/Previous Years Financial Documents/September 2023 - Financial Report.pdf?t=202508180936120
-  - reason: requeued under approved https://cms2.revize.com/revize/casperwy/ redirect rule
-- **pending** — https://cms2.revize.com/revize/casperwy/Documents/Government/Finance/TRIB%20AD%20FOR%20BREEZY%20BBQ.rtf
-  - reason: deferred (max_new_reached (5))
-- **pending** — https://www.casperwy.gov/Documents/Government/Human Resources/Job Seekers/How do I apply sign up for job alerts.pdf?t=202508180936060
-  - reason: requeued under approved https://cms2.revize.com/revize/casperwy/ redirect rule
-- **pending** — https://www.casperwy.gov/Documents/Government/Human Resources/Job Seekers/How to apply for a job.pdf?t=202508180936060
-  - reason: requeued under approved https://cms2.revize.com/revize/casperwy/ redirect rule
-- **pending** — https://www.casperwy.gov/Documents/Government/Human Resources/Job Seekers/job-fair-flyer.pdf?t=202508201828280
-  - reason: requeued under approved https://cms2.revize.com/revize/casperwy/ redirect rule
-- **pending** — https://www.casperwy.gov/Documents/Government/Human Resources/Job Seekers/Minors Reference Sheet 2.6.2025.pdf?t=202508180936080
-  - reason: requeued under approved https://cms2.revize.com/revize/casperwy/ redirect rule
-- **pending** — https://www.casperwy.gov/Documents/Government/Human Resources/Job Seekers/Why the City of Casper.pdf?t=202508180936160
-  - reason: requeued under approved https://cms2.revize.com/revize/casperwy/ redirect rule
-- **pending** — https://www.casperwy.gov/Documents/Government/MPO/Approved TIP with signatures.pdf?t=202508180936000
-  - reason: requeued under approved https://cms2.revize.com/revize/casperwy/ redirect rule
-- **pending** — https://www.casperwy.gov/Documents/Government/MPO/Casper Parking Plan/DRAFT Casper Urban Center Parking Plan.pdf?t=202508180936040
-  - reason: requeued under approved https://cms2.revize.com/revize/casperwy/ redirect rule
-- **pending** — https://www.casperwy.gov/Documents/Government/MPO/Casper Parking Plan/DRAFT Executive Summary.pdf?t=202508180936040
-  - reason: requeued under approved https://cms2.revize.com/revize/casperwy/ redirect rule
-- **pending** — https://www.casperwy.gov/Documents/Government/MPO/Casper Parking Plan/Initial Parking Plan RFP.pdf?t=202508180936060
-  - reason: requeued under approved https://cms2.revize.com/revize/casperwy/ redirect rule
-- **pending** — https://www.casperwy.gov/Documents/Government/MPO/Casper Parking Plan/Open House Materials - 2_13_2018.pdf?t=202508180936100
-  - reason: requeued under approved https://cms2.revize.com/revize/casperwy/ redirect rule
-- **pending** — https://www.casperwy.gov/Documents/Government/MPO/Casper Parking Plan/Parking and Economic Development White Paper.pdf?t=202508180936100
-  - reason: requeued under approved https://cms2.revize.com/revize/casperwy/ redirect rule
-- **pending** — https://www.casperwy.gov/Documents/Government/MPO/Casper Parking Plan/Parking Plan Consultant Contract.pdf?t=202508180936100
-  - reason: requeued under approved https://cms2.revize.com/revize/casperwy/ redirect rule
-- **pending** — https://www.casperwy.gov/Documents/Government/MPO/Casper Parking Plan/Presentation to City Council - 2_13_2018.pdf?t=202508180936110
-  - reason: requeued under approved https://cms2.revize.com/revize/casperwy/ redirect rule
-- **pending** — https://www.casperwy.gov/Documents/Government/MPO/Casper Parking Plan/Project Kickoff Presentation - 12_13_2017.pdf?t=202508180936110
-  - reason: requeued under approved https://cms2.revize.com/revize/casperwy/ redirect rule
-- **pending** — https://www.casperwy.gov/Documents/Government/MPO/Casper Parking Plan/Supply-Demand Assessment Draft.pdf?t=202508180936130
-  - reason: requeued under approved https://cms2.revize.com/revize/casperwy/ redirect rule
-- **pending** — https://www.casperwy.gov/Documents/Government/MPO/Casper Parking Plan/Town Hall Meeting Notes - 12_13_2017.pdf?t=202508180936140
-  - reason: requeued under approved https://cms2.revize.com/revize/casperwy/ redirect rule
-- **pending** — https://www.casperwy.gov/Documents/Government/MPO/Connecting Crossroads Final Plan FINAL_v4_reduced.pdf?t=202508180936030
-  - reason: requeued under approved https://cms2.revize.com/revize/casperwy/ redirect rule
-- **pending** — https://www.casperwy.gov/Documents/Government/MPO/FT24047 FAIN letter.pdf?t=202508180936050
-  - reason: requeued under approved https://cms2.revize.com/revize/casperwy/ redirect rule
-- **pending** — https://www.casperwy.gov/Documents/Government/MPO/FY 24UPWP Final.pdf?t=202508180936050
-  - reason: requeued under approved https://cms2.revize.com/revize/casperwy/ redirect rule
-- **pending** — https://www.casperwy.gov/Documents/Government/MPO/FY22 - FY25 MTIP Casper Area MPO signed.pdf?t=202508180936050
-  - reason: requeued under approved https://cms2.revize.com/revize/casperwy/ redirect rule
-- **pending** — https://www.casperwy.gov/Documents/Government/MPO/FY22 UPWP FINAL.pdf?t=202508180936050
-  - reason: requeued under approved https://cms2.revize.com/revize/casperwy/ redirect rule
-- **pending** — https://www.casperwy.gov/Documents/Government/MPO/FY23 UPWP Final.pdf?t=202508180936050
-  - reason: requeued under approved https://cms2.revize.com/revize/casperwy/ redirect rule
-- **pending** — https://www.casperwy.gov/Documents/Government/MPO/FY24 - FY27 MTIP Casper Area MPO final signed2.pdf?t=202508180936050
-  - reason: requeued under approved https://cms2.revize.com/revize/casperwy/ redirect rule
-- **pending** — https://www.casperwy.gov/Documents/Government/MPO/Fy24-FY27 MTIP Amendment with signatures.pdf?t=202508180936050
-  - reason: requeued under approved https://cms2.revize.com/revize/casperwy/ redirect rule
-- **pending** — https://www.casperwy.gov/Documents/Government/MPO/FY25 UPWP FINAL FHA changes.pdf?t=202508180936050
-  - reason: requeued under approved https://cms2.revize.com/revize/casperwy/ redirect rule
-- **pending** — https://www.casperwy.gov/Documents/Government/MPO/FY26 UPWP.pdf?t=202508180936050
-  - reason: requeued under approved https://cms2.revize.com/revize/casperwy/ redirect rule
-- **pending** — https://www.casperwy.gov/Documents/Government/MPO/Governing Documents/Casper Area 2021 PPP Combined Reduced.pdf?t=202508180936010
-  - reason: requeued under approved https://cms2.revize.com/revize/casperwy/ redirect rule
-- **pending** — https://cms2.revize.com/revize/casperwy/Documents/Government/MPO/Governing%20Documents/Casper%20Navigating%202055_Final%20Plan%2020250821.pdf
-  - reason: deferred (max_new_reached (5))
-- **pending** — https://www.casperwy.gov/Documents/Government/MPO/Governing Documents/FT24047 FAIN letter.pdf?t=202508180936050
-  - reason: requeued under approved https://cms2.revize.com/revize/casperwy/ redirect rule
-- **pending** — https://www.casperwy.gov/Documents/Government/MPO/Governing Documents/FY24 - FY27 MTIP Casper Area MPO final signed2.pdf?t=202508180936050
-  - reason: requeued under approved https://cms2.revize.com/revize/casperwy/ redirect rule
-- **pending** — https://www.casperwy.gov/Documents/Government/MPO/Governing Documents/FY24 Annual Performance Report.pdf
-  - reason: requeued under approved https://cms2.revize.com/revize/casperwy/ redirect rule
-- **pending** — https://www.casperwy.gov/Documents/Government/MPO/Governing Documents/Fy24-FY27 MTIP Amendment with signatures.pdf?t=202508180936050
-  - reason: requeued under approved https://cms2.revize.com/revize/casperwy/ redirect rule
-- **pending** — https://www.casperwy.gov/Documents/Government/MPO/Governing Documents/FY25 UPWP FINAL FHA changes.pdf?t=202508180936050
-  - reason: requeued under approved https://cms2.revize.com/revize/casperwy/ redirect rule
-- **pending** — https://www.casperwy.gov/Documents/Government/MPO/Governing Documents/Non disccrimination Statement.pdf?t=202508180936090
-  - reason: requeued under approved https://cms2.revize.com/revize/casperwy/ redirect rule
-- **pending** — https://www.casperwy.gov/Documents/Government/MPO/Governing Documents/Signed Title VI Program 2019.pdf?t=202508180936120
-  - reason: requeued under approved https://cms2.revize.com/revize/casperwy/ redirect rule
-- **pending** — https://www.casperwy.gov/Documents/Government/MPO/Governing Documents/Statement of Rights.pdf?t=202508180936130
-  - reason: requeued under approved https://cms2.revize.com/revize/casperwy/ redirect rule
-- **pending** — https://www.casperwy.gov/Documents/Government/MPO/Governing Documents/Title VI Complaint Form.pdf?t=202508180936140
-  - reason: requeued under approved https://cms2.revize.com/revize/casperwy/ redirect rule
-- **pending** — https://www.casperwy.gov/Documents/Government/MPO/Governing Documents/Title VI Complaint Process.pdf?t=202508201403300
-  - reason: requeued under approved https://cms2.revize.com/revize/casperwy/ redirect rule
-- **pending** — https://www.casperwy.gov/Documents/Government/MPO/Governing Documents/UPWP Budget Revision FY25.pdf?t=202508180936150
-  - reason: requeued under approved https://cms2.revize.com/revize/casperwy/ redirect rule
-- **pending** — https://www.casperwy.gov/Documents/Government/MPO/Master Agreement with All Signatures.pdf?t=202508201342570
-  - reason: requeued under approved https://cms2.revize.com/revize/casperwy/ redirect rule
-- **pending** — https://www.casperwy.gov/Documents/Government/MPO/mem_RobertsonRd_Meeting1Summary_v3_web.pdf?t=202508201322180
-  - reason: requeued under approved https://cms2.revize.com/revize/casperwy/ redirect rule
-- **pending** — https://www.casperwy.gov/Documents/Government/MPO/MPO_Area.pdf?t=202508180936080
-  - reason: requeued under approved https://cms2.revize.com/revize/casperwy/ redirect rule
-- **pending** — https://www.casperwy.gov/Documents/Government/MPO/Past Project Index/14050_Final Report_sm_063015.pdf?t=202508180935560
-  - reason: requeued under approved https://cms2.revize.com/revize/casperwy/ redirect rule
-- **pending** — https://www.casperwy.gov/Documents/Government/MPO/Past Project Index/20120119_Bar_Nunn_Sub_Area_Planning_Study.pdf?t=202508180935560
-  - reason: requeued under approved https://cms2.revize.com/revize/casperwy/ redirect rule
-- **pending** — https://www.casperwy.gov/Documents/Government/MPO/Past Project Index/2015 TDP Update Final.pdf?t=202508180935560
-  - reason: requeued under approved https://cms2.revize.com/revize/casperwy/ redirect rule
-- **pending** — https://www.casperwy.gov/Documents/Government/MPO/Past Project Index/2015 Traffic Counts Report for website.pdf?t=202508180935560
-  - reason: requeued under approved https://cms2.revize.com/revize/casperwy/ redirect rule
-- **pending** — https://www.casperwy.gov/Documents/Government/MPO/Past Project Index/2016 Traffic COunts Report for website.pdf?t=202508180935560
-  - reason: requeued under approved https://cms2.revize.com/revize/casperwy/ redirect rule
-- **pending** — https://www.casperwy.gov/Documents/Government/MPO/Past Project Index/2017 Traffic Counts Report for website.pdf?t=202508180935560
-  - reason: requeued under approved https://cms2.revize.com/revize/casperwy/ redirect rule
-- **pending** — https://www.casperwy.gov/Documents/Government/MPO/Past Project Index/2018 Casper MPO_Recap.pdf?t=202508180935570
-  - reason: requeued under approved https://cms2.revize.com/revize/casperwy/ redirect rule
-- **pending** — https://www.casperwy.gov/Documents/Government/MPO/Past Project Index/2020_0401_CasperWyo_WayfindingBook_Reduced.pdf?t=202508180935570
-  - reason: requeued under approved https://cms2.revize.com/revize/casperwy/ redirect rule
-- **pending** — https://www.casperwy.gov/Documents/Government/MPO/Past Project Index/2022_Bar Nunn Streetsacpe Revitalization Plan FINAL Reduced.pdf?t=202508180935570
-  - reason: requeued under approved https://cms2.revize.com/revize/casperwy/ redirect rule
-- **pending** — https://www.casperwy.gov/Documents/Government/MPO/Past Project Index/2023 Traffic Counts.pdf?t=202508180935570
-  - reason: requeued under approved https://cms2.revize.com/revize/casperwy/ redirect rule
-- **pending** — https://www.casperwy.gov/Documents/Government/MPO/Past Project Index/7-20-23_CAT Electric Fleet Conversion Study_FINAL.pdf?t=202508180935580
-  - reason: requeued under approved https://cms2.revize.com/revize/casperwy/ redirect rule
-- **pending** — https://www.casperwy.gov/Documents/Government/MPO/Past Project Index/Antelope Drive and Salt Creek Highway Access Study and Plan Final.pdf?t=202508180935590
-  - reason: requeued under approved https://cms2.revize.com/revize/casperwy/ redirect rule
-- **pending** — https://cms2.revize.com/revize/casperwy/Documents/Government/MPO/Past%20Project%20Index/app_RobertsonRd_Corridor_2025-Nov.pdf
-  - reason: deferred (max_new_reached (5))
-- **pending** — https://www.casperwy.gov/Documents/Government/MPO/Past Project Index/Bar Nunn Interchange Feasibility Study.pdf?t=202508180936000
-  - reason: requeued under approved https://cms2.revize.com/revize/casperwy/ redirect rule
-- **pending** — https://www.casperwy.gov/Documents/Government/MPO/Past Project Index/Bar Nunn Traffic Study - Draft Report.pdf?t=202508180936000
-  - reason: requeued under approved https://cms2.revize.com/revize/casperwy/ redirect rule
-- **pending** — https://www.casperwy.gov/Documents/Government/MPO/Past Project Index/Beverly & 2nd Intersection Study 2013.pdf?t=202508180936000
-  - reason: requeued under approved https://cms2.revize.com/revize/casperwy/ redirect rule
-- **pending** — https://www.casperwy.gov/Documents/Government/MPO/Past Project Index/Casper 15th-21st Subarea Study 2013.pdf?t=202508180936010
-  - reason: requeued under approved https://cms2.revize.com/revize/casperwy/ redirect rule
-- **pending** — https://www.casperwy.gov/Documents/Government/MPO/Past Project Index/Casper Area Bicycle and Pedestrian Master Plan Appendices.pdf?t=202508180936010
-  - reason: requeued under approved https://cms2.revize.com/revize/casperwy/ redirect rule
-- **pending** — https://www.casperwy.gov/Documents/Government/MPO/Past Project Index/Casper Area Bicycle and Pedestrian Master Plan.pdf?t=202508180936010
-  - reason: requeued under approved https://cms2.revize.com/revize/casperwy/ redirect rule
-- **pending** — https://www.casperwy.gov/Documents/Government/MPO/Past Project Index/Casper Area Trails, Path, and Bikeway Plan 2013.pdf?t=202508180936010
-  - reason: requeued under approved https://cms2.revize.com/revize/casperwy/ redirect rule
-- **pending** — https://www.casperwy.gov/Documents/Government/MPO/Past Project Index/Casper Complete Streets Plan and Policy Appendix.pdf?t=202508180936010
-  - reason: requeued under approved https://cms2.revize.com/revize/casperwy/ redirect rule
-- **pending** — https://www.casperwy.gov/Documents/Government/MPO/Past Project Index/Casper Fare Study Final Report.pdf?t=202508180936010
-  - reason: requeued under approved https://cms2.revize.com/revize/casperwy/ redirect rule
-- **pending** — https://www.casperwy.gov/Documents/Government/MPO/Past Project Index/Casper High Hazard Intersection Study Final Report 4-9-09.pdf?t=202508180936010
-  - reason: requeued under approved https://cms2.revize.com/revize/casperwy/ redirect rule
-- **pending** — https://www.casperwy.gov/Documents/Government/MPO/Past Project Index/Casper Impact Fee Feasiblity Study July 23 Final.pdf?t=202508180936010
-  - reason: requeued under approved https://cms2.revize.com/revize/casperwy/ redirect rule
-- **pending** — https://www.casperwy.gov/Documents/Government/MPO/Past Project Index/Casper Rail-Trail_Report_FINAL v9.pdf?t=202508180936010
-  - reason: requeued under approved https://cms2.revize.com/revize/casperwy/ redirect rule
-- **pending** — https://www.casperwy.gov/Documents/Government/MPO/Past Project Index/Casper Streets Enhancement Study - Complete Document.pdf?t=202508180936010
-  - reason: requeued under approved https://cms2.revize.com/revize/casperwy/ redirect rule
-- **pending** — https://www.casperwy.gov/Documents/Government/MPO/Past Project Index/Casper TSDP report FINAL.pdf?t=202508180936010
-  - reason: requeued under approved https://cms2.revize.com/revize/casperwy/ redirect rule
-- **pending** — https://www.casperwy.gov/Documents/Government/MPO/Past Project Index/CasperWY_SafeRoutesToSchool_final.pdf?t=202508180936010
-  - reason: requeued under approved https://cms2.revize.com/revize/casperwy/ redirect rule
-- **pending** — https://www.casperwy.gov/Documents/Government/MPO/Past Project Index/Chamberlin Road Planning and Enviormental Linkage Study FINAL.pdf?t=202508180936010
-  - reason: requeued under approved https://cms2.revize.com/revize/casperwy/ redirect rule
-- **pending** — https://www.casperwy.gov/Documents/Government/MPO/Past Project Index/Downtown Casper Two-Way Traffic Study FINAL.pdf?t=202508180936040
-  - reason: requeued under approved https://cms2.revize.com/revize/casperwy/ redirect rule
-- **pending** — https://www.casperwy.gov/Documents/Government/MPO/Past Project Index/Elkhorn Report_final.pdf?t=202508180936040
-  - reason: requeued under approved https://cms2.revize.com/revize/casperwy/ redirect rule
-- **pending** — https://www.casperwy.gov/Documents/Government/MPO/Past Project Index/Evansville-Final-reduced.pdf?t=202508180936040
-  - reason: requeued under approved https://cms2.revize.com/revize/casperwy/ redirect rule
-- **pending** — https://www.casperwy.gov/Documents/Government/MPO/Past Project Index/Final Casper Routes and Schedule Analysis 1-6-17.pdf?t=202508180936040
-  - reason: requeued under approved https://cms2.revize.com/revize/casperwy/ redirect rule
-- **pending** — https://www.casperwy.gov/Documents/Government/MPO/Past Project Index/Final Draft - Urban Center Parking Plan Report.pdf?t=202508180936040
-  - reason: requeued under approved https://cms2.revize.com/revize/casperwy/ redirect rule
-- **pending** — https://www.casperwy.gov/Documents/Government/MPO/Past Project Index/FINAL East Yellowstone Intersection Study.pdf?t=202508180936040
-  - reason: requeued under approved https://cms2.revize.com/revize/casperwy/ redirect rule
-- **pending** — https://www.casperwy.gov/Documents/Government/MPO/Past Project Index/Final Report Casper Signal Timing Study 4 5 16.pdf?t=202508180936040
-  - reason: requeued under approved https://cms2.revize.com/revize/casperwy/ redirect rule
-- **pending** — https://www.casperwy.gov/Documents/Government/MPO/Past Project Index/Final Texas Street Extension Corridor Report- reduced.pdf?t=202508180936040
-  - reason: requeued under approved https://cms2.revize.com/revize/casperwy/ redirect rule
-- **pending** — https://www.casperwy.gov/Documents/Government/MPO/Past Project Index/Highway 2026 Enhancement Study Dec 2008.pdf?t=202508180936060
-  - reason: requeued under approved https://cms2.revize.com/revize/casperwy/ redirect rule
-- **pending** — https://www.casperwy.gov/Documents/Government/MPO/Past Project Index/Lathrop Road Traffic Study FINAL with Appendices.pdf?t=202508180936070
-  - reason: requeued under approved https://cms2.revize.com/revize/casperwy/ redirect rule
-- **pending** — https://www.casperwy.gov/Documents/Government/MPO/Past Project Index/Mills Main Street Corridor Study_Final Draft.pdf?t=202508180936080
-  - reason: requeued under approved https://cms2.revize.com/revize/casperwy/ redirect rule
-- **pending** — https://www.casperwy.gov/Documents/Government/MPO/Past Project Index/Mills Platte River Trail Connectivity Study-FINAL.pdf?t=202508180936080
-  - reason: requeued under approved https://cms2.revize.com/revize/casperwy/ redirect rule
-- **pending** — https://www.casperwy.gov/Documents/Government/MPO/Past Project Index/North Platte Park Master Plan - Final (2023).pdf?t=202508180936090
-  - reason: requeued under approved https://cms2.revize.com/revize/casperwy/ redirect rule
-- **pending** — https://www.casperwy.gov/Documents/Government/MPO/Past Project Index/Polaris PEL Report 2013.pdf?t=202508180936100
-  - reason: requeued under approved https://cms2.revize.com/revize/casperwy/ redirect rule
-- **pending** — https://www.casperwy.gov/Documents/Government/MPO/Past Project Index/Public Participation Plan FINAL.pdf?t=202508180936110
-  - reason: requeued under approved https://cms2.revize.com/revize/casperwy/ redirect rule
-- **pending** — https://cms2.revize.com/revize/casperwy/Documents/Government/MPO/Past%20Project%20Index/rep_RobertsonRd_Corridor_2025-Nov.pdf?t=202602041123590&t=202602041123590
-  - reason: deferred (max_new_reached (5))
-- **pending** — https://www.casperwy.gov/Documents/Government/MPO/Past Project Index/rep_w-app_Western_Gateway_Corridor_2023-0715.pdf?t=202508180936110
-  - reason: requeued under approved https://cms2.revize.com/revize/casperwy/ redirect rule
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Pre Meetings/2025/Packet/10-21-25 Pre-Meeting Packet.pdf?t=202510172058570
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/City%20Council/Agendas%20and%20Minutes/Pre%20Meetings/2025/Packet/10-21-25%20Pre-Meeting%20Packet.pdf?t=202510172058570
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Pre Meetings/2025/Packet/10-7-25 Pre-Meeting Packet.pdf?t=202510031704430
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/City%20Council/Agendas%20and%20Minutes/Pre%20Meetings/2025/Packet/10-7-25%20Pre-Meeting%20Packet.pdf?t=202510031704430
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Pre Meetings/2025/Packet/11-04-25 Pre-Meeting Packet.pdf?t=202511031030220
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/City%20Council/Agendas%20and%20Minutes/Pre%20Meetings/2025/Packet/11-04-25%20Pre-Meeting%20Packet.pdf?t=202511031030220
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Pre Meetings/2025/Packet/11-18-25 Pre-Meeting Packet.pdf?t=202511141956100
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/City%20Council/Agendas%20and%20Minutes/Pre%20Meetings/2025/Packet/11-18-25%20Pre-Meeting%20Packet.pdf?t=202511141956100
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Pre Meetings/2025/Packet/12-16-2025 Pre-Meeting Packet.pdf?t=202512121849420
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/City%20Council/Agendas%20and%20Minutes/Pre%20Meetings/2025/Packet/12-16-2025%20Pre-Meeting%20Packet.pdf?t=202512121849420
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Pre Meetings/2026/Agendas/01-06-2026 Pre-Meeting Agenda.pdf?t=202601021415330
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/City%20Council/Agendas%20and%20Minutes/Pre%20Meetings/2026/Agendas/01-06-2026%20Pre-Meeting%20Agenda.pdf?t=202601021415330
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Pre Meetings/2026/Agendas/01-20-2026 Pre-Meeting Agenda.pdf?t=202601161433340
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/City%20Council/Agendas%20and%20Minutes/Pre%20Meetings/2026/Agendas/01-20-2026%20Pre-Meeting%20Agenda.pdf?t=202601161433340
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Pre Meetings/2026/Agendas/02-03-2026 Pre-Meeting Agenda.pdf?t=202601291757520
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/City%20Council/Agendas%20and%20Minutes/Pre%20Meetings/2026/Agendas/02-03-2026%20Pre-Meeting%20Agenda.pdf?t=202601291757520
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Pre Meetings/2026/Agendas/02-17-2026 Pre-Meeting Agenda.pdf?t=202602131814010
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/City%20Council/Agendas%20and%20Minutes/Pre%20Meetings/2026/Agendas/02-17-2026%20Pre-Meeting%20Agenda.pdf?t=202602131814010
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Pre Meetings/2026/Agendas/04-07-26 Pre-Meeting Agenda.pdf?t=202604071312030
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/City%20Council/Agendas%20and%20Minutes/Pre%20Meetings/2026/Agendas/04-07-26%20Pre-Meeting%20Agenda.pdf?t=202604071312030
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Pre Meetings/2026/Agendas/04-21-2026 Pre-Meeting Agenda.pdf?t=202604171401180
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/City%20Council/Agendas%20and%20Minutes/Pre%20Meetings/2026/Agendas/04-21-2026%20Pre-Meeting%20Agenda.pdf?t=202604171401180
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Pre Meetings/2026/Agendas/05-05-2026 Pre-Meeting Agenda.pdf?t=202605011545110
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/City%20Council/Agendas%20and%20Minutes/Pre%20Meetings/2026/Agendas/05-05-2026%20Pre-Meeting%20Agenda.pdf?t=202605011545110
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Pre Meetings/2026/Agendas/05-19-2026 Pre-Meeting Agenda.pdf?t=202605191057280
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/City%20Council/Agendas%20and%20Minutes/Pre%20Meetings/2026/Agendas/05-19-2026%20Pre-Meeting%20Agenda.pdf?t=202605191057280
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Pre Meetings/2026/Agendas/06-02-2026 Pre-Meeting Agenda.pdf?t=202606021801330
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/City%20Council/Agendas%20and%20Minutes/Pre%20Meetings/2026/Agendas/06-02-2026%20Pre-Meeting%20Agenda.pdf?t=202606021801330
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Pre Meetings/2026/Agendas/06-16-2026 Pre-Meeting Agenda.pdf?t=202606121421230
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/City%20Council/Agendas%20and%20Minutes/Pre%20Meetings/2026/Agendas/06-16-2026%20Pre-Meeting%20Agenda.pdf?t=202606121421230
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Pre Meetings/2026/Agendas/07-07-2026 Pre-Meeting Agenda.pdf?t=202607021136440
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/City%20Council/Agendas%20and%20Minutes/Pre%20Meetings/2026/Agendas/07-07-2026%20Pre-Meeting%20Agenda.pdf?t=202607021136440
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Pre Meetings/2026/Agendas/07-21-2026 Pre-Meeting Agenda.pdf?t=202607171335300
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/City%20Council/Agendas%20and%20Minutes/Pre%20Meetings/2026/Agendas/07-21-2026%20Pre-Meeting%20Agenda.pdf?t=202607171335300
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Pre Meetings/2026/Agendas/08-04-2026 Pre-Meeting Agenda.pdf?t=202607311351410
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/City%20Council/Agendas%20and%20Minutes/Pre%20Meetings/2026/Agendas/08-04-2026%20Pre-Meeting%20Agenda.pdf?t=202607311351410
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Pre Meetings/2026/Agendas/08-18-2026 Pre-Meeting Agenda.pdf?t=202608141443160
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/City%20Council/Agendas%20and%20Minutes/Pre%20Meetings/2026/Agendas/08-18-2026%20Pre-Meeting%20Agenda.pdf?t=202608141443160
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Pre Meetings/2026/Agendas/09-01-2026 Pre-Meeting Agenda.pdf?t=202608281754260
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/City%20Council/Agendas%20and%20Minutes/Pre%20Meetings/2026/Agendas/09-01-2026%20Pre-Meeting%20Agenda.pdf?t=202608281754260
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Pre Meetings/2026/Agendas/09-15-2026 Pre-Meeting Agenda.pdf?t=202609111817270
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/City%20Council/Agendas%20and%20Minutes/Pre%20Meetings/2026/Agendas/09-15-2026%20Pre-Meeting%20Agenda.pdf?t=202609111817270
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Pre Meetings/2026/Agendas/10-06-2026 Pre-Meeting Agenda.pdf?t=202610051524000
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/City%20Council/Agendas%20and%20Minutes/Pre%20Meetings/2026/Agendas/10-06-2026%20Pre-Meeting%20Agenda.pdf?t=202610051524000
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Pre Meetings/2026/Agendas/10-20-2026 Pre-Meeting Agenda.pdf?t=202610161212370
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/City%20Council/Agendas%20and%20Minutes/Pre%20Meetings/2026/Agendas/10-20-2026%20Pre-Meeting%20Agenda.pdf?t=202610161212370
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Pre Meetings/2026/Agendas/11-03-2026 Pre-Meeting Agenda.pdf?t=202610301818510
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/City%20Council/Agendas%20and%20Minutes/Pre%20Meetings/2026/Agendas/11-03-2026%20Pre-Meeting%20Agenda.pdf?t=202610301818510
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Pre Meetings/2026/Agendas/11-17-2026 Pre-Meeting Agenda.pdf?t=202611131323120
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/City%20Council/Agendas%20and%20Minutes/Pre%20Meetings/2026/Agendas/11-17-2026%20Pre-Meeting%20Agenda.pdf?t=202611131323120
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Pre Meetings/2026/Agendas/3-17-2026 Pre-Meeting Agenda.pdf?t=202603131522510
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/City%20Council/Agendas%20and%20Minutes/Pre%20Meetings/2026/Agendas/3-17-2026%20Pre-Meeting%20Agenda.pdf?t=202603131522510
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Pre Meetings/2026/Agendas/3-3-2026 Pre-Meeting Agenda.pdf?t=202602271651520
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/City%20Council/Agendas%20and%20Minutes/Pre%20Meetings/2026/Agendas/3-3-2026%20Pre-Meeting%20Agenda.pdf?t=202602271651520
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Pre Meetings/2026/Agendas/4-07-26 Pre-Meeting Packet.pdf?t=202604071312260
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/City%20Council/Agendas%20and%20Minutes/Pre%20Meetings/2026/Agendas/4-07-26%20Pre-Meeting%20Packet.pdf?t=202604071312260
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Pre Meetings/2026/Packet/02-03-2026 Pre-Meeting Packet.pdf?t=202601291758010
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/City%20Council/Agendas%20and%20Minutes/Pre%20Meetings/2026/Packet/02-03-2026%20Pre-Meeting%20Packet.pdf?t=202601291758010
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Pre Meetings/2026/Packet/04-21-2026 Pre-Meeting Packet.pdf?t=202604171402180
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/City%20Council/Agendas%20and%20Minutes/Pre%20Meetings/2026/Packet/04-21-2026%20Pre-Meeting%20Packet.pdf?t=202604171402180
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Pre Meetings/2026/Packet/05-05-2026 Pre-Meeting Packet.pdf?t=202605011545030
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/City%20Council/Agendas%20and%20Minutes/Pre%20Meetings/2026/Packet/05-05-2026%20Pre-Meeting%20Packet.pdf?t=202605011545030
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Pre Meetings/2026/Packet/06-02-2026 Pre-Meeting Packet.pdf?t=202605291702590
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/City%20Council/Agendas%20and%20Minutes/Pre%20Meetings/2026/Packet/06-02-2026%20Pre-Meeting%20Packet.pdf?t=202605291702590
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Pre Meetings/2026/Packet/06-16-2026 Pre-Meeting Packet.pdf?t=202606151449420
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/City%20Council/Agendas%20and%20Minutes/Pre%20Meetings/2026/Packet/06-16-2026%20Pre-Meeting%20Packet.pdf?t=202606151449420
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Pre Meetings/2026/Packet/07-07-2026 Pre-Meeting Packet.pdf?t=202607061140150
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/City%20Council/Agendas%20and%20Minutes/Pre%20Meetings/2026/Packet/07-07-2026%20Pre-Meeting%20Packet.pdf?t=202607061140150
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Pre Meetings/2026/Packet/07-21-2026 Pre-Meeting Packet.pdf?t=202607171335450
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/City%20Council/Agendas%20and%20Minutes/Pre%20Meetings/2026/Packet/07-21-2026%20Pre-Meeting%20Packet.pdf?t=202607171335450
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Pre Meetings/2026/Packet/09-01-2026 Pre-Meeting Packet.pdf?t=202608281754430
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/City%20Council/Agendas%20and%20Minutes/Pre%20Meetings/2026/Packet/09-01-2026%20Pre-Meeting%20Packet.pdf?t=202608281754430
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Pre Meetings/2026/Packet/09-15-2026 Pre-Meeting Packet.pdf?t=202609151048220
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/City%20Council/Agendas%20and%20Minutes/Pre%20Meetings/2026/Packet/09-15-2026%20Pre-Meeting%20Packet.pdf?t=202609151048220
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Pre Meetings/2026/Packet/10-06-2026 Pre-Meeting Packet.pdf?t=202610051525470
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/City%20Council/Agendas%20and%20Minutes/Pre%20Meetings/2026/Packet/10-06-2026%20Pre-Meeting%20Packet.pdf?t=202610051525470
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Pre Meetings/2026/Packet/10-20-2026 Pre-Meeting Packet.pdf?t=202610161543330
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/City%20Council/Agendas%20and%20Minutes/Pre%20Meetings/2026/Packet/10-20-2026%20Pre-Meeting%20Packet.pdf?t=202610161543330
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Pre Meetings/2026/Packet/11-03-2026 Pre-Meeting Packet.pdf?t=202610301908480
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/City%20Council/Agendas%20and%20Minutes/Pre%20Meetings/2026/Packet/11-03-2026%20Pre-Meeting%20Packet.pdf?t=202610301908480
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Pre Meetings/2026/Packet/11-17-2026 Pre-Meeting Packet.pdf?t=202611131324350
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/City%20Council/Agendas%20and%20Minutes/Pre%20Meetings/2026/Packet/11-17-2026%20Pre-Meeting%20Packet.pdf?t=202611131324350
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Pre Meetings/2026/Packet/3-17-2026 Pre-Meeting Packet.pdf?t=202603131523070
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/City%20Council/Agendas%20and%20Minutes/Pre%20Meetings/2026/Packet/3-17-2026%20Pre-Meeting%20Packet.pdf?t=202603131523070
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Pre Meetings/2026/Packet/3-3-2026 Pre-Meeting Packet.pdf?t=202602271652090
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/City%20Council/Agendas%20and%20Minutes/Pre%20Meetings/2026/Packet/3-3-2026%20Pre-Meeting%20Packet.pdf?t=202602271652090
+- **robots_refused** — https://cms2.revize.com/revize/casperwy/Documents/Government/City%20Council/Agendas%20and%20Minutes/Pre%20Meetings/Pre-meeting-%20East%207th%20Street%20-%20resized.pdf
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/City%20Council/Agendas%20and%20Minutes/Pre%20Meetings/Pre-meeting-%20East%207th%20Street%20-%20resized.pdf
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2021/Agendas/01-12-20 Work Session Agenda.pdf?t=202508180935500
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/City%20Council/Agendas%20and%20Minutes/Work%20Sessions/2021/Agendas/01-12-20%20Work%20Session%20Agenda.pdf?t=202508180935500
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2021/Agendas/01-26-20 Work Session Agenda.pdf?t=202508180935500
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/City%20Council/Agendas%20and%20Minutes/Work%20Sessions/2021/Agendas/01-26-20%20Work%20Session%20Agenda.pdf?t=202508180935500
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2021/Agendas/02-23-21 Work Session Agenda.pdf?t=202508180935500
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/City%20Council/Agendas%20and%20Minutes/Work%20Sessions/2021/Agendas/02-23-21%20Work%20Session%20Agenda.pdf?t=202508180935500
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2021/Agendas/03-23-21 Work Session Agenda.pdf?t=202508180935510
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/City%20Council/Agendas%20and%20Minutes/Work%20Sessions/2021/Agendas/03-23-21%20Work%20Session%20Agenda.pdf?t=202508180935510
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2021/Agendas/04-13-21 Work Session Agenda.pdf?t=202508180935510
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/City%20Council/Agendas%20and%20Minutes/Work%20Sessions/2021/Agendas/04-13-21%20Work%20Session%20Agenda.pdf?t=202508180935510
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2021/Agendas/04-27-21 Work Session Agenda (updated).pdf?t=202508180935520
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/City%20Council/Agendas%20and%20Minutes/Work%20Sessions/2021/Agendas/04-27-21%20Work%20Session%20Agenda%20(updated).pdf?t=202508180935520
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2021/Agendas/05-11-21 Work Session Agenda.pdf?t=202508180935520
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/City%20Council/Agendas%20and%20Minutes/Work%20Sessions/2021/Agendas/05-11-21%20Work%20Session%20Agenda.pdf?t=202508180935520
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2021/Agendas/05-25-21 Work Session Agenda.pdf?t=202508180935520
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/City%20Council/Agendas%20and%20Minutes/Work%20Sessions/2021/Agendas/05-25-21%20Work%20Session%20Agenda.pdf?t=202508180935520
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2021/Agendas/06-08-21 Work Session Agenda.pdf?t=202508180935520
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/City%20Council/Agendas%20and%20Minutes/Work%20Sessions/2021/Agendas/06-08-21%20Work%20Session%20Agenda.pdf?t=202508180935520
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2021/Agendas/06-22-21 Work Session Agenda.pdf?t=202508180935530
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/City%20Council/Agendas%20and%20Minutes/Work%20Sessions/2021/Agendas/06-22-21%20Work%20Session%20Agenda.pdf?t=202508180935530
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2021/Agendas/07-13-21 Work Session Agenda.pdf?t=202508180935530
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/City%20Council/Agendas%20and%20Minutes/Work%20Sessions/2021/Agendas/07-13-21%20Work%20Session%20Agenda.pdf?t=202508180935530
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2021/Agendas/07-27-21 Work Session Agenda - updated.pdf?t=202508180935530
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/City%20Council/Agendas%20and%20Minutes/Work%20Sessions/2021/Agendas/07-27-21%20Work%20Session%20Agenda%20-%20updated.pdf?t=202508180935530
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2021/Agendas/08-10-21 Work Session Agenda (updated).pdf?t=202508180935540
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/City%20Council/Agendas%20and%20Minutes/Work%20Sessions/2021/Agendas/08-10-21%20Work%20Session%20Agenda%20(updated).pdf?t=202508180935540
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2021/Agendas/08-24-21 Work Session Agenda (Updated).pdf?t=202508180935540
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/City%20Council/Agendas%20and%20Minutes/Work%20Sessions/2021/Agendas/08-24-21%20Work%20Session%20Agenda%20(Updated).pdf?t=202508180935540
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2021/Agendas/09-14-21 Work Session Agenda.pdf?t=202508180935540
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/City%20Council/Agendas%20and%20Minutes/Work%20Sessions/2021/Agendas/09-14-21%20Work%20Session%20Agenda.pdf?t=202508180935540
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2021/Agendas/09-28-21 Work Session Agenda.pdf?t=202508180935540
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/City%20Council/Agendas%20and%20Minutes/Work%20Sessions/2021/Agendas/09-28-21%20Work%20Session%20Agenda.pdf?t=202508180935540
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2021/Agendas/10-12-21 Work Session Agenda (updated).pdf?t=202508180935550
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/City%20Council/Agendas%20and%20Minutes/Work%20Sessions/2021/Agendas/10-12-21%20Work%20Session%20Agenda%20(updated).pdf?t=202508180935550
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2021/Agendas/10-26-21 Work Session Agenda.pdf?t=202508180935550
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/City%20Council/Agendas%20and%20Minutes/Work%20Sessions/2021/Agendas/10-26-21%20Work%20Session%20Agenda.pdf?t=202508180935550
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2021/Agendas/11-09-21 Work Session Agenda.pdf?t=202508180935550
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/City%20Council/Agendas%20and%20Minutes/Work%20Sessions/2021/Agendas/11-09-21%20Work%20Session%20Agenda.pdf?t=202508180935550
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2021/Agendas/11-30-21 Work Session Agenda.pdf?t=202508180935550
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/City%20Council/Agendas%20and%20Minutes/Work%20Sessions/2021/Agendas/11-30-21%20Work%20Session%20Agenda.pdf?t=202508180935550
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2021/Agendas/12-14-21 Work Session Agenda.pdf?t=202508180935560
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/City%20Council/Agendas%20and%20Minutes/Work%20Sessions/2021/Agendas/12-14-21%20Work%20Session%20Agenda.pdf?t=202508180935560
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2021/Minutes/01-12-21 Work Session Minutes.pdf?t=202508180935500
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/City%20Council/Agendas%20and%20Minutes/Work%20Sessions/2021/Minutes/01-12-21%20Work%20Session%20Minutes.pdf?t=202508180935500
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2021/Minutes/01-26-21 Work Session Minutes.pdf?t=202508180935500
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/City%20Council/Agendas%20and%20Minutes/Work%20Sessions/2021/Minutes/01-26-21%20Work%20Session%20Minutes.pdf?t=202508180935500
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2021/Minutes/03-09-21 Work Session Minutes.pdf?t=202508180935510
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/City%20Council/Agendas%20and%20Minutes/Work%20Sessions/2021/Minutes/03-09-21%20Work%20Session%20Minutes.pdf?t=202508180935510
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2021/Minutes/03-23-21 Work Session Minutes.pdf?t=202508180935510
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/City%20Council/Agendas%20and%20Minutes/Work%20Sessions/2021/Minutes/03-23-21%20Work%20Session%20Minutes.pdf?t=202508180935510
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2021/Minutes/04-13-21 Work Session Minutes.pdf?t=202508180935510
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/City%20Council/Agendas%20and%20Minutes/Work%20Sessions/2021/Minutes/04-13-21%20Work%20Session%20Minutes.pdf?t=202508180935510
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2021/Minutes/05-11-21 Work Session Minutes.pdf?t=202508180935520
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/City%20Council/Agendas%20and%20Minutes/Work%20Sessions/2021/Minutes/05-11-21%20Work%20Session%20Minutes.pdf?t=202508180935520
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2021/Minutes/05-19-21 Special Work Session Minutes (Budget).pdf?t=202508180935520
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/City%20Council/Agendas%20and%20Minutes/Work%20Sessions/2021/Minutes/05-19-21%20Special%20Work%20Session%20Minutes%20(Budget).pdf?t=202508180935520
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2021/Minutes/05-25-21 Work Session Minutes.pdf?t=202508180935520
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/City%20Council/Agendas%20and%20Minutes/Work%20Sessions/2021/Minutes/05-25-21%20Work%20Session%20Minutes.pdf?t=202508180935520
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2021/Minutes/06-08-21 Work Session Minutes.pdf?t=202508180935520
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/City%20Council/Agendas%20and%20Minutes/Work%20Sessions/2021/Minutes/06-08-21%20Work%20Session%20Minutes.pdf?t=202508180935520
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2021/Minutes/06-22-21 Work Session Minutes.pdf?t=202508180935530
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/City%20Council/Agendas%20and%20Minutes/Work%20Sessions/2021/Minutes/06-22-21%20Work%20Session%20Minutes.pdf?t=202508180935530
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2021/Minutes/07-13-21 Work Session Minutes.pdf?t=202508180935530
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/City%20Council/Agendas%20and%20Minutes/Work%20Sessions/2021/Minutes/07-13-21%20Work%20Session%20Minutes.pdf?t=202508180935530
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2021/Minutes/07-27-21 Work Session Minutes.pdf?t=202508180935530
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/City%20Council/Agendas%20and%20Minutes/Work%20Sessions/2021/Minutes/07-27-21%20Work%20Session%20Minutes.pdf?t=202508180935530
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2021/Minutes/08-10-21 Work Session Minutes.pdf?t=202508180935540
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/City%20Council/Agendas%20and%20Minutes/Work%20Sessions/2021/Minutes/08-10-21%20Work%20Session%20Minutes.pdf?t=202508180935540
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2021/Minutes/08-24-21 Work Session Minutes.pdf?t=202508180935540
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/City%20Council/Agendas%20and%20Minutes/Work%20Sessions/2021/Minutes/08-24-21%20Work%20Session%20Minutes.pdf?t=202508180935540
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2021/Minutes/09-14-21 Work Session Minutes.pdf?t=202508180935540
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/City%20Council/Agendas%20and%20Minutes/Work%20Sessions/2021/Minutes/09-14-21%20Work%20Session%20Minutes.pdf?t=202508180935540
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2021/Minutes/09-28-21 Work Session Minutes.pdf?t=202508180935540
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/City%20Council/Agendas%20and%20Minutes/Work%20Sessions/2021/Minutes/09-28-21%20Work%20Session%20Minutes.pdf?t=202508180935540
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2021/Minutes/10-12-21 Work Session Minutes.pdf?t=202508180935550
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/City%20Council/Agendas%20and%20Minutes/Work%20Sessions/2021/Minutes/10-12-21%20Work%20Session%20Minutes.pdf?t=202508180935550
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2021/Minutes/10-26-21 Work Session Minutes.pdf?t=202508180935550
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/City%20Council/Agendas%20and%20Minutes/Work%20Sessions/2021/Minutes/10-26-21%20Work%20Session%20Minutes.pdf?t=202508180935550
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2021/Minutes/11-09-21 Work Session Minutes.pdf?t=202508180935550
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/City%20Council/Agendas%20and%20Minutes/Work%20Sessions/2021/Minutes/11-09-21%20Work%20Session%20Minutes.pdf?t=202508180935550
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2021/Minutes/11-30-21 Work Session Minutes.pdf?t=202508180935550
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/City%20Council/Agendas%20and%20Minutes/Work%20Sessions/2021/Minutes/11-30-21%20Work%20Session%20Minutes.pdf?t=202508180935550
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2021/Minutes/12-14-21 Work Session Minutes.pdf?t=202508180935560
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/City%20Council/Agendas%20and%20Minutes/Work%20Sessions/2021/Minutes/12-14-21%20Work%20Session%20Minutes.pdf?t=202508180935560
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2021/Packet/01-12-21 Work Session Packet.pdf?t=202508180935500
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/City%20Council/Agendas%20and%20Minutes/Work%20Sessions/2021/Packet/01-12-21%20Work%20Session%20Packet.pdf?t=202508180935500
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2021/Packet/01-26-20 Work Session Packet (Updated).pdf?t=202508180935500
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/City%20Council/Agendas%20and%20Minutes/Work%20Sessions/2021/Packet/01-26-20%20Work%20Session%20Packet%20(Updated).pdf?t=202508180935500
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2021/Packet/02-09-21 Work Session Packet.pdf?t=202508180935500
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/City%20Council/Agendas%20and%20Minutes/Work%20Sessions/2021/Packet/02-09-21%20Work%20Session%20Packet.pdf?t=202508180935500
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2021/Packet/02-23-21 Work Session Packet (updated).pdf?t=202508180935500
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/City%20Council/Agendas%20and%20Minutes/Work%20Sessions/2021/Packet/02-23-21%20Work%20Session%20Packet%20(updated).pdf?t=202508180935500
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2021/Packet/03-23-21 Work Session Packet (updated).pdf?t=202508180935510
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/City%20Council/Agendas%20and%20Minutes/Work%20Sessions/2021/Packet/03-23-21%20Work%20Session%20Packet%20(updated).pdf?t=202508180935510
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2021/Packet/04-13-21 Work Session Packet.pdf?t=202508180935510
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/City%20Council/Agendas%20and%20Minutes/Work%20Sessions/2021/Packet/04-13-21%20Work%20Session%20Packet.pdf?t=202508180935510
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2021/Packet/04-27-21 Work Session Packet (updated).pdf?t=202508180935520
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/City%20Council/Agendas%20and%20Minutes/Work%20Sessions/2021/Packet/04-27-21%20Work%20Session%20Packet%20(updated).pdf?t=202508180935520
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2021/Packet/05-11-21 Work Session Packet (updated 2).pdf?t=202508180935520
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/City%20Council/Agendas%20and%20Minutes/Work%20Sessions/2021/Packet/05-11-21%20Work%20Session%20Packet%20(updated%202).pdf?t=202508180935520
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2021/Packet/05-19-21 Special Work Session Packet (updated 2).pdf?t=202508180935520
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/City%20Council/Agendas%20and%20Minutes/Work%20Sessions/2021/Packet/05-19-21%20Special%20Work%20Session%20Packet%20(updated%202).pdf?t=202508180935520
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2021/Packet/05-25-21 Work Session Packet.pdf?t=202508180935520
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/City%20Council/Agendas%20and%20Minutes/Work%20Sessions/2021/Packet/05-25-21%20Work%20Session%20Packet.pdf?t=202508180935520
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2021/Packet/06-08-21 Work Session Packet (updated).pdf?t=202508180935520
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/City%20Council/Agendas%20and%20Minutes/Work%20Sessions/2021/Packet/06-08-21%20Work%20Session%20Packet%20(updated).pdf?t=202508180935520
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2021/Packet/06-22-21 Work Session Packet.pdf?t=202508180935530
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/City%20Council/Agendas%20and%20Minutes/Work%20Sessions/2021/Packet/06-22-21%20Work%20Session%20Packet.pdf?t=202508180935530
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2021/Packet/07-13-21 Work Session Packet - updated 2.pdf?t=202508180935530
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/City%20Council/Agendas%20and%20Minutes/Work%20Sessions/2021/Packet/07-13-21%20Work%20Session%20Packet%20-%20updated%202.pdf?t=202508180935530
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2021/Packet/07-27-21 Work Session Packet (updated).pdf?t=202508180935530
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/City%20Council/Agendas%20and%20Minutes/Work%20Sessions/2021/Packet/07-27-21%20Work%20Session%20Packet%20(updated).pdf?t=202508180935530
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2021/Packet/08-10-21 Work Session Packet (updated).pdf?t=202508180935540
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/City%20Council/Agendas%20and%20Minutes/Work%20Sessions/2021/Packet/08-10-21%20Work%20Session%20Packet%20(updated).pdf?t=202508180935540
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2021/Packet/08-24-21 Work Session Packet (Updated).pdf?t=202508180935540
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/City%20Council/Agendas%20and%20Minutes/Work%20Sessions/2021/Packet/08-24-21%20Work%20Session%20Packet%20(Updated).pdf?t=202508180935540
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2021/Packet/09-14-21 Work Session Packet.pdf?t=202508180935540
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/City%20Council/Agendas%20and%20Minutes/Work%20Sessions/2021/Packet/09-14-21%20Work%20Session%20Packet.pdf?t=202508180935540
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2021/Packet/09-28-21 Work Session Packet (updated).pdf?t=202508180935540
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/City%20Council/Agendas%20and%20Minutes/Work%20Sessions/2021/Packet/09-28-21%20Work%20Session%20Packet%20(updated).pdf?t=202508180935540
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2021/Packet/10-12-21 Work Session Packet (updated).pdf?t=202508180935550
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/City%20Council/Agendas%20and%20Minutes/Work%20Sessions/2021/Packet/10-12-21%20Work%20Session%20Packet%20(updated).pdf?t=202508180935550
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2021/Packet/10-26-21 Work Session Packet.pdf?t=202508180935550
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/City%20Council/Agendas%20and%20Minutes/Work%20Sessions/2021/Packet/10-26-21%20Work%20Session%20Packet.pdf?t=202508180935550
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2021/Packet/11-09-21 Work Session Packet.pdf?t=202508180935550
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/City%20Council/Agendas%20and%20Minutes/Work%20Sessions/2021/Packet/11-09-21%20Work%20Session%20Packet.pdf?t=202508180935550
+- **failed** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2021/Packet/11-30-21 Work Session Packet.pdf?t=202508180935550
+  - reason: <urlopen error _ssl.c:994: The handshake operation timed out>
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2021/Packet/12-14-21 Work Session Packet.pdf?t=202508180935560
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/City%20Council/Agendas%20and%20Minutes/Work%20Sessions/2021/Packet/12-14-21%20Work%20Session%20Packet.pdf?t=202508180935560
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2022/Agendas/02-08-22 Work Session  Agenda.pdf?t=202508180935500
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/City%20Council/Agendas%20and%20Minutes/Work%20Sessions/2022/Agendas/02-08-22%20Work%20Session%20%20Agenda.pdf?t=202508180935500
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2022/Agendas/03-22-22 Work Session Agenda (updated).pdf?t=202508180935510
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/City%20Council/Agendas%20and%20Minutes/Work%20Sessions/2022/Agendas/03-22-22%20Work%20Session%20Agenda%20(updated).pdf?t=202508180935510
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2022/Agendas/04-12-22 Work Session Agenda.pdf?t=202508180935510
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/City%20Council/Agendas%20and%20Minutes/Work%20Sessions/2022/Agendas/04-12-22%20Work%20Session%20Agenda.pdf?t=202508180935510
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2022/Agendas/04-26-22 Work Session Agenda.pdf?t=202508180935520
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/City%20Council/Agendas%20and%20Minutes/Work%20Sessions/2022/Agendas/04-26-22%20Work%20Session%20Agenda.pdf?t=202508180935520
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2022/Agendas/05-10-22 Work Session Agenda.pdf?t=202508180935520
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/City%20Council/Agendas%20and%20Minutes/Work%20Sessions/2022/Agendas/05-10-22%20Work%20Session%20Agenda.pdf?t=202508180935520
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2022/Agendas/05-24-22 Work Session Agenda.pdf?t=202508180935520
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/City%20Council/Agendas%20and%20Minutes/Work%20Sessions/2022/Agendas/05-24-22%20Work%20Session%20Agenda.pdf?t=202508180935520
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2022/Agendas/06-14-22 Work Session Agenda.pdf?t=202508180935520
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/City%20Council/Agendas%20and%20Minutes/Work%20Sessions/2022/Agendas/06-14-22%20Work%20Session%20Agenda.pdf?t=202508180935520
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2022/Agendas/06-28-22 Work Session Agenda (updated).pdf?t=202508180935530
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/City%20Council/Agendas%20and%20Minutes/Work%20Sessions/2022/Agendas/06-28-22%20Work%20Session%20Agenda%20(updated).pdf?t=202508180935530
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2022/Agendas/07-12-22 Work Session Agenda.pdf?t=202508180935530
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/City%20Council/Agendas%20and%20Minutes/Work%20Sessions/2022/Agendas/07-12-22%20Work%20Session%20Agenda.pdf?t=202508180935530
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2022/Agendas/07-26-22 Work Session Agenda.pdf?t=202508180935530
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/City%20Council/Agendas%20and%20Minutes/Work%20Sessions/2022/Agendas/07-26-22%20Work%20Session%20Agenda.pdf?t=202508180935530
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2022/Agendas/08-09-22 Work Session Agenda.pdf?t=202508180935540
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/City%20Council/Agendas%20and%20Minutes/Work%20Sessions/2022/Agendas/08-09-22%20Work%20Session%20Agenda.pdf?t=202508180935540
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2022/Agendas/08-23-22 Work Session Agenda.pdf?t=202508180935540
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/City%20Council/Agendas%20and%20Minutes/Work%20Sessions/2022/Agendas/08-23-22%20Work%20Session%20Agenda.pdf?t=202508180935540
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2022/Agendas/09-13-22 Work Session Agenda (updated).pdf?t=202508180935540
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/City%20Council/Agendas%20and%20Minutes/Work%20Sessions/2022/Agendas/09-13-22%20Work%20Session%20Agenda%20(updated).pdf?t=202508180935540
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2022/Agendas/09-27-22 Work Session Agenda.pdf?t=202508180935540
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/City%20Council/Agendas%20and%20Minutes/Work%20Sessions/2022/Agendas/09-27-22%20Work%20Session%20Agenda.pdf?t=202508180935540
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2022/Agendas/10-11-22 Work Session Agenda.pdf?t=202508180935550
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/City%20Council/Agendas%20and%20Minutes/Work%20Sessions/2022/Agendas/10-11-22%20Work%20Session%20Agenda.pdf?t=202508180935550
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2022/Agendas/10-25-22 Work Session Agenda.pdf?t=202508180935550
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/City%20Council/Agendas%20and%20Minutes/Work%20Sessions/2022/Agendas/10-25-22%20Work%20Session%20Agenda.pdf?t=202508180935550
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2022/Agendas/11-08-22 Work Session Agenda (updated).pdf?t=202508180935550
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/City%20Council/Agendas%20and%20Minutes/Work%20Sessions/2022/Agendas/11-08-22%20Work%20Session%20Agenda%20(updated).pdf?t=202508180935550
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2022/Agendas/11-22-22 Work Session Agenda.pdf?t=202508180935550
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/City%20Council/Agendas%20and%20Minutes/Work%20Sessions/2022/Agendas/11-22-22%20Work%20Session%20Agenda.pdf?t=202508180935550
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2022/Agendas/12-13-22 Work Session Agenda - updated 2.pdf?t=202508180935560
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/City%20Council/Agendas%20and%20Minutes/Work%20Sessions/2022/Agendas/12-13-22%20Work%20Session%20Agenda%20-%20updated%202.pdf?t=202508180935560
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2022/Minutes/01-25-22 Work Session Minutes.pdf?t=202508180935500
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/City%20Council/Agendas%20and%20Minutes/Work%20Sessions/2022/Minutes/01-25-22%20Work%20Session%20Minutes.pdf?t=202508180935500
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2022/Minutes/02-22-22 Work Session Minutes.pdf?t=202508180935500
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/City%20Council/Agendas%20and%20Minutes/Work%20Sessions/2022/Minutes/02-22-22%20Work%20Session%20Minutes.pdf?t=202508180935500
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2022/Minutes/04-12-22 Work Session Minutes.pdf?t=202508180935510
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/City%20Council/Agendas%20and%20Minutes/Work%20Sessions/2022/Minutes/04-12-22%20Work%20Session%20Minutes.pdf?t=202508180935510
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2022/Minutes/04-26-22 Work Session Minutes.pdf?t=202508180935520
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/City%20Council/Agendas%20and%20Minutes/Work%20Sessions/2022/Minutes/04-26-22%20Work%20Session%20Minutes.pdf?t=202508180935520
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2022/Minutes/06-14-22 Work Session Minutes.pdf?t=202508180935520
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/City%20Council/Agendas%20and%20Minutes/Work%20Sessions/2022/Minutes/06-14-22%20Work%20Session%20Minutes.pdf?t=202508180935520
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2022/Minutes/06-28-22 Work Session Minutes.pdf?t=202508180935530
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/City%20Council/Agendas%20and%20Minutes/Work%20Sessions/2022/Minutes/06-28-22%20Work%20Session%20Minutes.pdf?t=202508180935530
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2022/Minutes/07-12-22 Work Session Minutes.pdf?t=202508180935530
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/City%20Council/Agendas%20and%20Minutes/Work%20Sessions/2022/Minutes/07-12-22%20Work%20Session%20Minutes.pdf?t=202508180935530
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2022/Minutes/09-13-22 Work Session Minutes.pdf?t=202508180935540
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/City%20Council/Agendas%20and%20Minutes/Work%20Sessions/2022/Minutes/09-13-22%20Work%20Session%20Minutes.pdf?t=202508180935540
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2022/Minutes/10-11-22 Work Session Minutes.pdf?t=202508180935550
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/City%20Council/Agendas%20and%20Minutes/Work%20Sessions/2022/Minutes/10-11-22%20Work%20Session%20Minutes.pdf?t=202508180935550
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2022/Minutes/10-25-22 Work Session Minutes.pdf?t=202508180935550
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/City%20Council/Agendas%20and%20Minutes/Work%20Sessions/2022/Minutes/10-25-22%20Work%20Session%20Minutes.pdf?t=202508180935550
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2022/Minutes/11-22-22 Work Session Minutes.pdf?t=202508180935550
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/City%20Council/Agendas%20and%20Minutes/Work%20Sessions/2022/Minutes/11-22-22%20Work%20Session%20Minutes.pdf?t=202508180935550
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2022/Minutes/11-8-22 Work Session Minutes.pdf?t=202508180935560
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/City%20Council/Agendas%20and%20Minutes/Work%20Sessions/2022/Minutes/11-8-22%20Work%20Session%20Minutes.pdf?t=202508180935560
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2022/Minutes/12-13-22 Work Session Minutes.pdf?t=202508180935560
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/City%20Council/Agendas%20and%20Minutes/Work%20Sessions/2022/Minutes/12-13-22%20Work%20Session%20Minutes.pdf?t=202508180935560
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2022/Minutes/3-22-22 Work Session Minutes.pdf?t=202508180935580
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/City%20Council/Agendas%20and%20Minutes/Work%20Sessions/2022/Minutes/3-22-22%20Work%20Session%20Minutes.pdf?t=202508180935580
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2022/Minutes/5-10-22 Work Session Minutes.pdf?t=202508180935580
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/City%20Council/Agendas%20and%20Minutes/Work%20Sessions/2022/Minutes/5-10-22%20Work%20Session%20Minutes.pdf?t=202508180935580
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2022/Minutes/5-24-22 Work Session Minutes.pdf?t=202508180935580
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/City%20Council/Agendas%20and%20Minutes/Work%20Sessions/2022/Minutes/5-24-22%20Work%20Session%20Minutes.pdf?t=202508180935580
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2022/Minutes/5-31-22 Special Work Session Minutes.pdf?t=202508180935580
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/City%20Council/Agendas%20and%20Minutes/Work%20Sessions/2022/Minutes/5-31-22%20Special%20Work%20Session%20Minutes.pdf?t=202508180935580
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2022/Minutes/7-26-22 Work Session Minutes.pdf?t=202508180935580
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/City%20Council/Agendas%20and%20Minutes/Work%20Sessions/2022/Minutes/7-26-22%20Work%20Session%20Minutes.pdf?t=202508180935580
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2022/Minutes/8-23-22 Work Session Minutes.pdf?t=202508180935580
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/City%20Council/Agendas%20and%20Minutes/Work%20Sessions/2022/Minutes/8-23-22%20Work%20Session%20Minutes.pdf?t=202508180935580
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2022/Minutes/8-9-22 Work Session Minutes.pdf?t=202508180935580
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/City%20Council/Agendas%20and%20Minutes/Work%20Sessions/2022/Minutes/8-9-22%20Work%20Session%20Minutes.pdf?t=202508180935580
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2022/Minutes/9-27-22 Work Session Minutes.pdf?t=202508180935580
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/City%20Council/Agendas%20and%20Minutes/Work%20Sessions/2022/Minutes/9-27-22%20Work%20Session%20Minutes.pdf?t=202508180935580
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2022/Packet/02-22-22 Work Session Packet.pdf?t=202508180935500
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/City%20Council/Agendas%20and%20Minutes/Work%20Sessions/2022/Packet/02-22-22%20Work%20Session%20Packet.pdf?t=202508180935500
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2022/Packet/03-22-22 Work Session Packet (updated 3).pdf?t=202508180935510
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/City%20Council/Agendas%20and%20Minutes/Work%20Sessions/2022/Packet/03-22-22%20Work%20Session%20Packet%20(updated%203).pdf?t=202508180935510
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2022/Packet/04-12-22 Work Session Packet (updated).pdf?t=202508180935510
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/City%20Council/Agendas%20and%20Minutes/Work%20Sessions/2022/Packet/04-12-22%20Work%20Session%20Packet%20(updated).pdf?t=202508180935510
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2022/Packet/04-26-22 Work Session Packet.pdf?t=202508180935520
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/City%20Council/Agendas%20and%20Minutes/Work%20Sessions/2022/Packet/04-26-22%20Work%20Session%20Packet.pdf?t=202508180935520
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2022/Packet/05-10-22 Work Session Packet (updated 2).pdf?t=202508180935520
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/City%20Council/Agendas%20and%20Minutes/Work%20Sessions/2022/Packet/05-10-22%20Work%20Session%20Packet%20(updated%202).pdf?t=202508180935520
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2022/Packet/05-24-22 Work Session Packet.pdf?t=202508180935520
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/City%20Council/Agendas%20and%20Minutes/Work%20Sessions/2022/Packet/05-24-22%20Work%20Session%20Packet.pdf?t=202508180935520
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2022/Packet/05-31-22 Work Session Packet - updated.pdf?t=202508180935520
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/City%20Council/Agendas%20and%20Minutes/Work%20Sessions/2022/Packet/05-31-22%20Work%20Session%20Packet%20-%20updated.pdf?t=202508180935520
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2022/Packet/06-14-22 Work Session Packet (updated).pdf?t=202508180935520
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/City%20Council/Agendas%20and%20Minutes/Work%20Sessions/2022/Packet/06-14-22%20Work%20Session%20Packet%20(updated).pdf?t=202508180935520
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2022/Packet/06-28-22 Work Session Packet (updated).pdf?t=202508180935530
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/City%20Council/Agendas%20and%20Minutes/Work%20Sessions/2022/Packet/06-28-22%20Work%20Session%20Packet%20(updated).pdf?t=202508180935530
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2022/Packet/07-12-22 Work Session Packet.pdf?t=202508180935530
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/City%20Council/Agendas%20and%20Minutes/Work%20Sessions/2022/Packet/07-12-22%20Work%20Session%20Packet.pdf?t=202508180935530
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2022/Packet/07-26-22 Work Session Packet.pdf?t=202508180935530
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/City%20Council/Agendas%20and%20Minutes/Work%20Sessions/2022/Packet/07-26-22%20Work%20Session%20Packet.pdf?t=202508180935530
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2022/Packet/08-09-22 Work Session Packet (updated).pdf?t=202508180935540
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/City%20Council/Agendas%20and%20Minutes/Work%20Sessions/2022/Packet/08-09-22%20Work%20Session%20Packet%20(updated).pdf?t=202508180935540
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2022/Packet/09-13-22 Work Session Packet (updated).pdf?t=202508180935540
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/City%20Council/Agendas%20and%20Minutes/Work%20Sessions/2022/Packet/09-13-22%20Work%20Session%20Packet%20(updated).pdf?t=202508180935540
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2022/Packet/10-11-22 Work Session Packet (updated).pdf?t=202508180935550
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/City%20Council/Agendas%20and%20Minutes/Work%20Sessions/2022/Packet/10-11-22%20Work%20Session%20Packet%20(updated).pdf?t=202508180935550
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2022/Packet/10-25-22 Work Session Packet.pdf?t=202508180935550
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/City%20Council/Agendas%20and%20Minutes/Work%20Sessions/2022/Packet/10-25-22%20Work%20Session%20Packet.pdf?t=202508180935550
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2022/Packet/11-08-22 Work Session Packet (updated 3).pdf?t=202508180935550
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/City%20Council/Agendas%20and%20Minutes/Work%20Sessions/2022/Packet/11-08-22%20Work%20Session%20Packet%20(updated%203).pdf?t=202508180935550
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2022/Packet/11-22-22 Work Session Packet.pdf?t=202508180935550
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/City%20Council/Agendas%20and%20Minutes/Work%20Sessions/2022/Packet/11-22-22%20Work%20Session%20Packet.pdf?t=202508180935550
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2022/Packet/12-13-22 Work Session Packet updated 2.pdf?t=202508180935560
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/City%20Council/Agendas%20and%20Minutes/Work%20Sessions/2022/Packet/12-13-22%20Work%20Session%20Packet%20updated%202.pdf?t=202508180935560
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2022/Packet/12-20-22 Council Meeting Packet.pdf?t=202508180935560
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/City%20Council/Agendas%20and%20Minutes/Work%20Sessions/2022/Packet/12-20-22%20Council%20Meeting%20Packet.pdf?t=202508180935560
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2023/Agendas/01-10-23 Work Session Agenda.pdf?t=202508180935500
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/City%20Council/Agendas%20and%20Minutes/Work%20Sessions/2023/Agendas/01-10-23%20Work%20Session%20Agenda.pdf?t=202508180935500
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2023/Agendas/01-24-23 Work Session Agenda.pdf?t=202508180935500
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/City%20Council/Agendas%20and%20Minutes/Work%20Sessions/2023/Agendas/01-24-23%20Work%20Session%20Agenda.pdf?t=202508180935500
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2023/Agendas/03-14-23 Work Session Agenda - updated 2.pdf?t=202508180935510
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/City%20Council/Agendas%20and%20Minutes/Work%20Sessions/2023/Agendas/03-14-23%20Work%20Session%20Agenda%20-%20updated%202.pdf?t=202508180935510
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2023/Agendas/04-11-23 Work Session Agenda (Updated).pdf?t=202508180935510
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/City%20Council/Agendas%20and%20Minutes/Work%20Sessions/2023/Agendas/04-11-23%20Work%20Session%20Agenda%20(Updated).pdf?t=202508180935510
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2023/Agendas/04-25-23 Work Session Agenda.pdf?t=202508180935510
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/City%20Council/Agendas%20and%20Minutes/Work%20Sessions/2023/Agendas/04-25-23%20Work%20Session%20Agenda.pdf?t=202508180935510
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2023/Agendas/05-09-23 Work Session Agenda.pdf?t=202508180935520
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/City%20Council/Agendas%20and%20Minutes/Work%20Sessions/2023/Agendas/05-09-23%20Work%20Session%20Agenda.pdf?t=202508180935520
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2023/Agendas/06-13-23 Work Session Agenda.pdf?t=202508180935520
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/City%20Council/Agendas%20and%20Minutes/Work%20Sessions/2023/Agendas/06-13-23%20Work%20Session%20Agenda.pdf?t=202508180935520
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2023/Agendas/06-27-23 Work Session Agenda.pdf?t=202508180935530
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/City%20Council/Agendas%20and%20Minutes/Work%20Sessions/2023/Agendas/06-27-23%20Work%20Session%20Agenda.pdf?t=202508180935530
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2023/Agendas/07-11-23 Work Session Agenda (updated).pdf?t=202508180935530
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/City%20Council/Agendas%20and%20Minutes/Work%20Sessions/2023/Agendas/07-11-23%20Work%20Session%20Agenda%20(updated).pdf?t=202508180935530
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2023/Agendas/07-25-23 Work Session Agenda (updated).pdf?t=202508180935530
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/City%20Council/Agendas%20and%20Minutes/Work%20Sessions/2023/Agendas/07-25-23%20Work%20Session%20Agenda%20(updated).pdf?t=202508180935530
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2023/Agendas/08-08-23 Work Session Agenda (Updated).pdf?t=202508180935540
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/City%20Council/Agendas%20and%20Minutes/Work%20Sessions/2023/Agendas/08-08-23%20Work%20Session%20Agenda%20(Updated).pdf?t=202508180935540
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2023/Agendas/08-22-23 Work Session Agenda.pdf?t=202508180935540
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/City%20Council/Agendas%20and%20Minutes/Work%20Sessions/2023/Agendas/08-22-23%20Work%20Session%20Agenda.pdf?t=202508180935540
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2023/Agendas/09-12-23 Work Session Agenda (UPDATED).pdf?t=202508180935540
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/City%20Council/Agendas%20and%20Minutes/Work%20Sessions/2023/Agendas/09-12-23%20Work%20Session%20Agenda%20(UPDATED).pdf?t=202508180935540
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2023/Agendas/09-26-23 Work Session Agenda.pdf?t=202508180935540
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/City%20Council/Agendas%20and%20Minutes/Work%20Sessions/2023/Agendas/09-26-23%20Work%20Session%20Agenda.pdf?t=202508180935540
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2023/Agendas/10-10-23 Work Session Agenda.pdf?t=202508180935550
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/City%20Council/Agendas%20and%20Minutes/Work%20Sessions/2023/Agendas/10-10-23%20Work%20Session%20Agenda.pdf?t=202508180935550
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2023/Agendas/10-24-23 Work Session Agenda.pdf?t=202508180935550
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/City%20Council/Agendas%20and%20Minutes/Work%20Sessions/2023/Agendas/10-24-23%20Work%20Session%20Agenda.pdf?t=202508180935550
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2023/Agendas/11-14-23 Work Session Agenda (updated).pdf?t=202508180935550
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/City%20Council/Agendas%20and%20Minutes/Work%20Sessions/2023/Agendas/11-14-23%20Work%20Session%20Agenda%20(updated).pdf?t=202508180935550
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2023/Agendas/11-28-23 Work Session Agenda (updated 2).pdf?t=202508180935550
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/City%20Council/Agendas%20and%20Minutes/Work%20Sessions/2023/Agendas/11-28-23%20Work%20Session%20Agenda%20(updated%202).pdf?t=202508180935550
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2023/Agendas/12-12-23 Work Session Agenda (updated 2).pdf?t=202508180935560
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/City%20Council/Agendas%20and%20Minutes/Work%20Sessions/2023/Agendas/12-12-23%20Work%20Session%20Agenda%20(updated%202).pdf?t=202508180935560
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2023/Minutes/01-10-2023 Work Session Minutes.pdf?t=202508180935500
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/City%20Council/Agendas%20and%20Minutes/Work%20Sessions/2023/Minutes/01-10-2023%20Work%20Session%20Minutes.pdf?t=202508180935500
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2023/Minutes/01-24-23 Work Session Minutes.pdf?t=202508180935500
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/City%20Council/Agendas%20and%20Minutes/Work%20Sessions/2023/Minutes/01-24-23%20Work%20Session%20Minutes.pdf?t=202508180935500
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2023/Minutes/05-23-23 Work Session Minutes.pdf?t=202508180935520
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/City%20Council/Agendas%20and%20Minutes/Work%20Sessions/2023/Minutes/05-23-23%20Work%20Session%20Minutes.pdf?t=202508180935520
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2023/Minutes/06-13-23 Work Session Minutes.pdf?t=202508180935520
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/City%20Council/Agendas%20and%20Minutes/Work%20Sessions/2023/Minutes/06-13-23%20Work%20Session%20Minutes.pdf?t=202508180935520
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2023/Minutes/07-11-23 Work Session Minutes.pdf?t=202508180935530
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/City%20Council/Agendas%20and%20Minutes/Work%20Sessions/2023/Minutes/07-11-23%20Work%20Session%20Minutes.pdf?t=202508180935530
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2023/Minutes/08-08-2023 Work Session Minutes.pdf?t=202508180935540
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/City%20Council/Agendas%20and%20Minutes/Work%20Sessions/2023/Minutes/08-08-2023%20Work%20Session%20Minutes.pdf?t=202508180935540
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2023/Minutes/08-22-23 Work Session Minutes.pdf?t=202509191232520
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/City%20Council/Agendas%20and%20Minutes/Work%20Sessions/2023/Minutes/08-22-23%20Work%20Session%20Minutes.pdf?t=202509191232520
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2023/Minutes/09.26.23 Work Session Minutes.pdf?t=202508180935540
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/City%20Council/Agendas%20and%20Minutes/Work%20Sessions/2023/Minutes/09.26.23%20Work%20Session%20Minutes.pdf?t=202508180935540
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2023/Minutes/10.10.23 Work Session Minutes.pdf?t=202508180935550
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/City%20Council/Agendas%20and%20Minutes/Work%20Sessions/2023/Minutes/10.10.23%20Work%20Session%20Minutes.pdf?t=202508180935550
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2023/Minutes/10.24.23 Work Session Minutes.pdf?t=202508180935550
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/City%20Council/Agendas%20and%20Minutes/Work%20Sessions/2023/Minutes/10.24.23%20Work%20Session%20Minutes.pdf?t=202508180935550
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2023/Minutes/11-14-23 Work Session Minutes.pdf?t=202508180935550
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/City%20Council/Agendas%20and%20Minutes/Work%20Sessions/2023/Minutes/11-14-23%20Work%20Session%20Minutes.pdf?t=202508180935550
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2023/Minutes/11-28-23 Work Session Minutes.pdf?t=202508180935550
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/City%20Council/Agendas%20and%20Minutes/Work%20Sessions/2023/Minutes/11-28-23%20Work%20Session%20Minutes.pdf?t=202508180935550
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2023/Minutes/12.12.23 Work Session Minutes.pdf?t=202508180935560
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/City%20Council/Agendas%20and%20Minutes/Work%20Sessions/2023/Minutes/12.12.23%20Work%20Session%20Minutes.pdf?t=202508180935560
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2023/Minutes/2-28-23 Work Session Minutes.pdf?t=202508180935560
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/City%20Council/Agendas%20and%20Minutes/Work%20Sessions/2023/Minutes/2-28-23%20Work%20Session%20Minutes.pdf?t=202508180935560
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2023/Minutes/3-14-23 Work Session Minutes.pdf?t=202508180935580
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/City%20Council/Agendas%20and%20Minutes/Work%20Sessions/2023/Minutes/3-14-23%20Work%20Session%20Minutes.pdf?t=202508180935580
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2023/Minutes/4-11-23 Work Session Minutes (updated).pdf?t=202508180935580
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/City%20Council/Agendas%20and%20Minutes/Work%20Sessions/2023/Minutes/4-11-23%20Work%20Session%20Minutes%20(updated).pdf?t=202508180935580
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2023/Minutes/5-9-23 Work Session Minutes.pdf?t=202508180935580
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/City%20Council/Agendas%20and%20Minutes/Work%20Sessions/2023/Minutes/5-9-23%20Work%20Session%20Minutes.pdf?t=202508180935580
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2023/Minutes/6-27-23 Work Session Minutes.pdf?t=202508180935580
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/City%20Council/Agendas%20and%20Minutes/Work%20Sessions/2023/Minutes/6-27-23%20Work%20Session%20Minutes.pdf?t=202508180935580
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2023/Minutes/7-25-23 Work Session Minutes.pdf?t=202508180935580
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/City%20Council/Agendas%20and%20Minutes/Work%20Sessions/2023/Minutes/7-25-23%20Work%20Session%20Minutes.pdf?t=202508180935580
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2023/Minutes/April 25 Work Session Minutes.pdf?t=202508180936000
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/City%20Council/Agendas%20and%20Minutes/Work%20Sessions/2023/Minutes/April%2025%20Work%20Session%20Minutes.pdf?t=202508180936000
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2023/Packet/01-10-23 Work Session Packet (updated).pdf?t=202508180935500
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/City%20Council/Agendas%20and%20Minutes/Work%20Sessions/2023/Packet/01-10-23%20Work%20Session%20Packet%20(updated).pdf?t=202508180935500
+- **failed** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2023/Packet/01-24-23 Work Session Packet.pdf?t=202508180935500
+  - reason: <urlopen error _ssl.c:994: The handshake operation timed out>
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2023/Packet/02-14-23 Work Session Packet.pdf?t=202508180935500
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/City%20Council/Agendas%20and%20Minutes/Work%20Sessions/2023/Packet/02-14-23%20Work%20Session%20Packet.pdf?t=202508180935500
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2023/Packet/02-28-23 Work Session Packet - updated.pdf?t=202508180935500
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/City%20Council/Agendas%20and%20Minutes/Work%20Sessions/2023/Packet/02-28-23%20Work%20Session%20Packet%20-%20updated.pdf?t=202508180935500
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2023/Packet/03-14-23 Work Session Packet - updated.pdf?t=202508180935510
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/City%20Council/Agendas%20and%20Minutes/Work%20Sessions/2023/Packet/03-14-23%20Work%20Session%20Packet%20-%20updated.pdf?t=202508180935510
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2023/Packet/04-11-23 Work Session Packet.pdf?t=202508180935510
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/City%20Council/Agendas%20and%20Minutes/Work%20Sessions/2023/Packet/04-11-23%20Work%20Session%20Packet.pdf?t=202508180935510
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2023/Packet/04-25-23 Work Session Packet.pdf?t=202508180935510
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/City%20Council/Agendas%20and%20Minutes/Work%20Sessions/2023/Packet/04-25-23%20Work%20Session%20Packet.pdf?t=202508180935510
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2023/Packet/05-09-23 Work Session Packet.pdf?t=202508180935520
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/City%20Council/Agendas%20and%20Minutes/Work%20Sessions/2023/Packet/05-09-23%20Work%20Session%20Packet.pdf?t=202508180935520
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2023/Packet/06-13-23 Work Session Packet.pdf?t=202508180935520
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/City%20Council/Agendas%20and%20Minutes/Work%20Sessions/2023/Packet/06-13-23%20Work%20Session%20Packet.pdf?t=202508180935520
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2023/Packet/06-27-23 Work Session Packet.pdf?t=202508180935530
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/City%20Council/Agendas%20and%20Minutes/Work%20Sessions/2023/Packet/06-27-23%20Work%20Session%20Packet.pdf?t=202508180935530
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2023/Packet/07-11-23 Work Session Packet (updated).pdf?t=202508180935530
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/City%20Council/Agendas%20and%20Minutes/Work%20Sessions/2023/Packet/07-11-23%20Work%20Session%20Packet%20(updated).pdf?t=202508180935530
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2023/Packet/07-25-23 Work Session Packet (updated).pdf?t=202508180935530
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/City%20Council/Agendas%20and%20Minutes/Work%20Sessions/2023/Packet/07-25-23%20Work%20Session%20Packet%20(updated).pdf?t=202508180935530
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2023/Packet/08-08-23 Work Session Packet.pdf?t=202508180935540
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/City%20Council/Agendas%20and%20Minutes/Work%20Sessions/2023/Packet/08-08-23%20Work%20Session%20Packet.pdf?t=202508180935540
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2023/Packet/08-22-23 Work Session Packet.pdf?t=202508180935540
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/City%20Council/Agendas%20and%20Minutes/Work%20Sessions/2023/Packet/08-22-23%20Work%20Session%20Packet.pdf?t=202508180935540
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2023/Packet/09-12-23 Work Session Packet (Updated).pdf?t=202508180935540
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/City%20Council/Agendas%20and%20Minutes/Work%20Sessions/2023/Packet/09-12-23%20Work%20Session%20Packet%20(Updated).pdf?t=202508180935540
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2023/Packet/09-26-2023 Work Session Packet (updated 2).pdf?t=202508180935540
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/City%20Council/Agendas%20and%20Minutes/Work%20Sessions/2023/Packet/09-26-2023%20Work%20Session%20Packet%20(updated%202).pdf?t=202508180935540
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2023/Packet/10-10-23 Work Session Packet (Updated).pdf?t=202508180935550
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/City%20Council/Agendas%20and%20Minutes/Work%20Sessions/2023/Packet/10-10-23%20Work%20Session%20Packet%20(Updated).pdf?t=202508180935550
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2023/Packet/10-24-23 Work Session Packet.pdf?t=202508180935550
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/City%20Council/Agendas%20and%20Minutes/Work%20Sessions/2023/Packet/10-24-23%20Work%20Session%20Packet.pdf?t=202508180935550
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2023/Packet/11-14-23 Work Session Packet (updated 2).pdf?t=202508180935550
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/City%20Council/Agendas%20and%20Minutes/Work%20Sessions/2023/Packet/11-14-23%20Work%20Session%20Packet%20(updated%202).pdf?t=202508180935550
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2023/Packet/11-28-23 Work Session Packet (updated 2).pdf?t=202508180935550
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/City%20Council/Agendas%20and%20Minutes/Work%20Sessions/2023/Packet/11-28-23%20Work%20Session%20Packet%20(updated%202).pdf?t=202508180935550
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2023/Packet/12-12-23 Work Session Packet (updated 3).pdf?t=202508180935560
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/City%20Council/Agendas%20and%20Minutes/Work%20Sessions/2023/Packet/12-12-23%20Work%20Session%20Packet%20(updated%203).pdf?t=202508180935560
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2024/Agendas/01-09-24 Work Session Agenda (updated).pdf?t=202508180935490
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/City%20Council/Agendas%20and%20Minutes/Work%20Sessions/2024/Agendas/01-09-24%20Work%20Session%20Agenda%20(updated).pdf?t=202508180935490
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2024/Agendas/01-23-24 Work Session Agenda (updated 2).pdf?t=202508180935500
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/City%20Council/Agendas%20and%20Minutes/Work%20Sessions/2024/Agendas/01-23-24%20Work%20Session%20Agenda%20(updated%202).pdf?t=202508180935500
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2024/Agendas/02-13-24 Work Session Agenda.pdf?t=202508180935500
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/City%20Council/Agendas%20and%20Minutes/Work%20Sessions/2024/Agendas/02-13-24%20Work%20Session%20Agenda.pdf?t=202508180935500
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2024/Agendas/02-27-24 Work Session Agenda (updated 4).pdf?t=202508180935500
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/City%20Council/Agendas%20and%20Minutes/Work%20Sessions/2024/Agendas/02-27-24%20Work%20Session%20Agenda%20(updated%204).pdf?t=202508180935500
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2024/Agendas/03-12-24 Work Session Agenda.pdf?t=202508180935510
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/City%20Council/Agendas%20and%20Minutes/Work%20Sessions/2024/Agendas/03-12-24%20Work%20Session%20Agenda.pdf?t=202508180935510
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2024/Agendas/03-26-24 Work Session Agenda.pdf?t=202508180935510
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/City%20Council/Agendas%20and%20Minutes/Work%20Sessions/2024/Agendas/03-26-24%20Work%20Session%20Agenda.pdf?t=202508180935510
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2024/Agendas/04-09-24 Work Session Agenda.pdf?t=202508180935510
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/City%20Council/Agendas%20and%20Minutes/Work%20Sessions/2024/Agendas/04-09-24%20Work%20Session%20Agenda.pdf?t=202508180935510
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2024/Agendas/04-23-24 Work Session Agenda (updated).pdf?t=202508180935510
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/City%20Council/Agendas%20and%20Minutes/Work%20Sessions/2024/Agendas/04-23-24%20Work%20Session%20Agenda%20(updated).pdf?t=202508180935510
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2024/Agendas/05-14-24 Work Session Agenda.pdf?t=202508180935520
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/City%20Council/Agendas%20and%20Minutes/Work%20Sessions/2024/Agendas/05-14-24%20Work%20Session%20Agenda.pdf?t=202508180935520
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2024/Agendas/06-11-24 Work Session Agenda.pdf?t=202508180935520
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/City%20Council/Agendas%20and%20Minutes/Work%20Sessions/2024/Agendas/06-11-24%20Work%20Session%20Agenda.pdf?t=202508180935520
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2024/Agendas/06-25-24 Work Session Agenda.pdf?t=202508180935530
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/City%20Council/Agendas%20and%20Minutes/Work%20Sessions/2024/Agendas/06-25-24%20Work%20Session%20Agenda.pdf?t=202508180935530
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2024/Agendas/07-09-24 Work Session Agenda.pdf?t=202508180935530
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/City%20Council/Agendas%20and%20Minutes/Work%20Sessions/2024/Agendas/07-09-24%20Work%20Session%20Agenda.pdf?t=202508180935530
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2024/Agendas/07-23-24 Work Session Agenda (Updated 3).pdf?t=202508180935530
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/City%20Council/Agendas%20and%20Minutes/Work%20Sessions/2024/Agendas/07-23-24%20Work%20Session%20Agenda%20(Updated%203).pdf?t=202508180935530
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2024/Agendas/08-13-24 Work Session Agenda.pdf?t=202508180935540
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/City%20Council/Agendas%20and%20Minutes/Work%20Sessions/2024/Agendas/08-13-24%20Work%20Session%20Agenda.pdf?t=202508180935540
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2024/Agendas/08-27-24 Work Session Agenda (updated).pdf?t=202508180935540
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/City%20Council/Agendas%20and%20Minutes/Work%20Sessions/2024/Agendas/08-27-24%20Work%20Session%20Agenda%20(updated).pdf?t=202508180935540
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2024/Agendas/09-10-24 Work Session Agenda.pdf?t=202508180935540
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/City%20Council/Agendas%20and%20Minutes/Work%20Sessions/2024/Agendas/09-10-24%20Work%20Session%20Agenda.pdf?t=202508180935540
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2024/Agendas/09-24-24 Work Session Agenda.pdf?t=202508180935540
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/City%20Council/Agendas%20and%20Minutes/Work%20Sessions/2024/Agendas/09-24-24%20Work%20Session%20Agenda.pdf?t=202508180935540
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2024/Agendas/10-08-24 Work Session Agenda.pdf?t=202508180935550
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/City%20Council/Agendas%20and%20Minutes/Work%20Sessions/2024/Agendas/10-08-24%20Work%20Session%20Agenda.pdf?t=202508180935550
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2024/Agendas/10-22-24 Work Session Agenda (updated).pdf?t=202508180935550
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/City%20Council/Agendas%20and%20Minutes/Work%20Sessions/2024/Agendas/10-22-24%20Work%20Session%20Agenda%20(updated).pdf?t=202508180935550
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2024/Agendas/11-12-24 Work Session Agenda.pdf?t=202508180935550
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/City%20Council/Agendas%20and%20Minutes/Work%20Sessions/2024/Agendas/11-12-24%20Work%20Session%20Agenda.pdf?t=202508180935550
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2024/Agendas/12-10-24 Work Session Agenda.pdf?t=202508180935560
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/City%20Council/Agendas%20and%20Minutes/Work%20Sessions/2024/Agendas/12-10-24%20Work%20Session%20Agenda.pdf?t=202508180935560
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2024/Minutes/02-13-24 Work Session Minutes.pdf?t=202508180935500
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/City%20Council/Agendas%20and%20Minutes/Work%20Sessions/2024/Minutes/02-13-24%20Work%20Session%20Minutes.pdf?t=202508180935500
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2024/Minutes/03-12-24 Work Session Minutes.pdf?t=202508180935510
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/City%20Council/Agendas%20and%20Minutes/Work%20Sessions/2024/Minutes/03-12-24%20Work%20Session%20Minutes.pdf?t=202508180935510
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2024/Minutes/04-09-24 Work Session Minutes.pdf?t=202508180935510
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/City%20Council/Agendas%20and%20Minutes/Work%20Sessions/2024/Minutes/04-09-24%20Work%20Session%20Minutes.pdf?t=202508180935510
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2024/Minutes/04-23-24 Work Session Minutes.pdf?t=202508180935510
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/City%20Council/Agendas%20and%20Minutes/Work%20Sessions/2024/Minutes/04-23-24%20Work%20Session%20Minutes.pdf?t=202508180935510
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2024/Minutes/05-14-24 Work Session Minutes.pdf?t=202508180935520
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/City%20Council/Agendas%20and%20Minutes/Work%20Sessions/2024/Minutes/05-14-24%20Work%20Session%20Minutes.pdf?t=202508180935520
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2024/Minutes/07-23-24 Work Session Minutes.pdf?t=202508180935530
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/City%20Council/Agendas%20and%20Minutes/Work%20Sessions/2024/Minutes/07-23-24%20Work%20Session%20Minutes.pdf?t=202508180935530
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2024/Minutes/08-13-24 Work Session Minutes.pdf?t=202508180935540
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/City%20Council/Agendas%20and%20Minutes/Work%20Sessions/2024/Minutes/08-13-24%20Work%20Session%20Minutes.pdf?t=202508180935540
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2024/Minutes/08-27-24 Work Session Minutes.pdf?t=202508180935540
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/City%20Council/Agendas%20and%20Minutes/Work%20Sessions/2024/Minutes/08-27-24%20Work%20Session%20Minutes.pdf?t=202508180935540
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2024/Minutes/09-10-24 Work Session Minutes.pdf?t=202508180935540
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/City%20Council/Agendas%20and%20Minutes/Work%20Sessions/2024/Minutes/09-10-24%20Work%20Session%20Minutes.pdf?t=202508180935540
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2024/Minutes/1.23.24 Work Session Minutes.pdf?t=202508180935550
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/City%20Council/Agendas%20and%20Minutes/Work%20Sessions/2024/Minutes/1.23.24%20Work%20Session%20Minutes.pdf?t=202508180935550
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2024/Minutes/1.9.24 Work Session Minutes.pdf?t=202508180935550
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/City%20Council/Agendas%20and%20Minutes/Work%20Sessions/2024/Minutes/1.9.24%20Work%20Session%20Minutes.pdf?t=202508180935550
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2024/Minutes/10-08-24 Work Session Minutes.pdf?t=202508180935550
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/City%20Council/Agendas%20and%20Minutes/Work%20Sessions/2024/Minutes/10-08-24%20Work%20Session%20Minutes.pdf?t=202508180935550
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2024/Minutes/10-22-24 Work Session Minutes.pdf?t=202508180935550
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/City%20Council/Agendas%20and%20Minutes/Work%20Sessions/2024/Minutes/10-22-24%20Work%20Session%20Minutes.pdf?t=202508180935550
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2024/Minutes/11-12-24 Work Session Minutes.pdf?t=202508180935550
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/City%20Council/Agendas%20and%20Minutes/Work%20Sessions/2024/Minutes/11-12-24%20Work%20Session%20Minutes.pdf?t=202508180935550
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2024/Minutes/12-10-24 Work Session Minutes.pdf?t=202508180935560
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/City%20Council/Agendas%20and%20Minutes/Work%20Sessions/2024/Minutes/12-10-24%20Work%20Session%20Minutes.pdf?t=202508180935560
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2024/Minutes/2.27.24 Work Session Minutes.pdf?t=202508180935560
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/City%20Council/Agendas%20and%20Minutes/Work%20Sessions/2024/Minutes/2.27.24%20Work%20Session%20Minutes.pdf?t=202508180935560
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2024/Minutes/3.26.2024 Work Session Mintues.pdf?t=202508180935580
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/City%20Council/Agendas%20and%20Minutes/Work%20Sessions/2024/Minutes/3.26.2024%20Work%20Session%20Mintues.pdf?t=202508180935580
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2024/Minutes/5.28.24 Work Session Minutes.pdf?t=202508180935580
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/City%20Council/Agendas%20and%20Minutes/Work%20Sessions/2024/Minutes/5.28.24%20Work%20Session%20Minutes.pdf?t=202508180935580
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2024/Minutes/6-11-24 Work Session Minutes.pdf?t=202508180935580
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/City%20Council/Agendas%20and%20Minutes/Work%20Sessions/2024/Minutes/6-11-24%20Work%20Session%20Minutes.pdf?t=202508180935580
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2024/Minutes/6-25-24 Work Session Minutes.pdf?t=202508180935580
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/City%20Council/Agendas%20and%20Minutes/Work%20Sessions/2024/Minutes/6-25-24%20Work%20Session%20Minutes.pdf?t=202508180935580
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2024/Minutes/7-9-24 Work Session Minutes.pdf?t=202508180935580
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/City%20Council/Agendas%20and%20Minutes/Work%20Sessions/2024/Minutes/7-9-24%20Work%20Session%20Minutes.pdf?t=202508180935580
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2024/Minutes/9-24-24 Work Session Minutes.pdf?t=202508180935580
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/City%20Council/Agendas%20and%20Minutes/Work%20Sessions/2024/Minutes/9-24-24%20Work%20Session%20Minutes.pdf?t=202508180935580
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2024/Packet/01-09-24 Work Session Packet (updated 2).pdf?t=202508180935500
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/City%20Council/Agendas%20and%20Minutes/Work%20Sessions/2024/Packet/01-09-24%20Work%20Session%20Packet%20(updated%202).pdf?t=202508180935500
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2024/Packet/01-23-24 Work Session Packet (updated 2).pdf?t=202508180935500
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/City%20Council/Agendas%20and%20Minutes/Work%20Sessions/2024/Packet/01-23-24%20Work%20Session%20Packet%20(updated%202).pdf?t=202508180935500
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2024/Packet/02-13-24 Work Session Packet.pdf?t=202508180935500
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/City%20Council/Agendas%20and%20Minutes/Work%20Sessions/2024/Packet/02-13-24%20Work%20Session%20Packet.pdf?t=202508180935500
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2024/Packet/02-27-24 Work Session Packet (updated 6).pdf?t=202508180935500
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/City%20Council/Agendas%20and%20Minutes/Work%20Sessions/2024/Packet/02-27-24%20Work%20Session%20Packet%20(updated%206).pdf?t=202508180935500
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2024/Packet/03-12-24 Work Session Packet.pdf?t=202508180935510
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/City%20Council/Agendas%20and%20Minutes/Work%20Sessions/2024/Packet/03-12-24%20Work%20Session%20Packet.pdf?t=202508180935510
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2024/Packet/03-26-24 Work Session Packet (updated).pdf?t=202508180935510
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/City%20Council/Agendas%20and%20Minutes/Work%20Sessions/2024/Packet/03-26-24%20Work%20Session%20Packet%20(updated).pdf?t=202508180935510
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2024/Packet/04-09-24 Work Session Packet (updated).pdf?t=202508180935510
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/City%20Council/Agendas%20and%20Minutes/Work%20Sessions/2024/Packet/04-09-24%20Work%20Session%20Packet%20(updated).pdf?t=202508180935510
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2024/Packet/04-23-24 Work Session Packet (updated).pdf?t=202508180935510
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/City%20Council/Agendas%20and%20Minutes/Work%20Sessions/2024/Packet/04-23-24%20Work%20Session%20Packet%20(updated).pdf?t=202508180935510
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2024/Packet/05-14-24 Work Session Packet.pdf?t=202508180935520
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/City%20Council/Agendas%20and%20Minutes/Work%20Sessions/2024/Packet/05-14-24%20Work%20Session%20Packet.pdf?t=202508180935520
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2024/Packet/06-11-24 Work Session Packet.pdf?t=202508180935520
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/City%20Council/Agendas%20and%20Minutes/Work%20Sessions/2024/Packet/06-11-24%20Work%20Session%20Packet.pdf?t=202508180935520
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2024/Packet/06-25-24 Work Session Packet.pdf?t=202508180935530
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/City%20Council/Agendas%20and%20Minutes/Work%20Sessions/2024/Packet/06-25-24%20Work%20Session%20Packet.pdf?t=202508180935530
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2024/Packet/07-09-24 Work Session Packet.pdf?t=202508180935530
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/City%20Council/Agendas%20and%20Minutes/Work%20Sessions/2024/Packet/07-09-24%20Work%20Session%20Packet.pdf?t=202508180935530
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2024/Packet/07-23-24 Work Session Packet (Final).pdf?t=202508180935530
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/City%20Council/Agendas%20and%20Minutes/Work%20Sessions/2024/Packet/07-23-24%20Work%20Session%20Packet%20(Final).pdf?t=202508180935530
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2024/Packet/08-13-24 Work Session Packet (updated).pdf?t=202508180935540
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/City%20Council/Agendas%20and%20Minutes/Work%20Sessions/2024/Packet/08-13-24%20Work%20Session%20Packet%20(updated).pdf?t=202508180935540
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2024/Packet/08-27-24 Work Session Packet (Updated 3).pdf?t=202508180935540
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/City%20Council/Agendas%20and%20Minutes/Work%20Sessions/2024/Packet/08-27-24%20Work%20Session%20Packet%20(Updated%203).pdf?t=202508180935540
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2024/Packet/09-24-24 Work Session Packet.pdf?t=202508180935540
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/City%20Council/Agendas%20and%20Minutes/Work%20Sessions/2024/Packet/09-24-24%20Work%20Session%20Packet.pdf?t=202508180935540
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2024/Packet/10-08-24 Work Session Packet.pdf?t=202508180935550
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/City%20Council/Agendas%20and%20Minutes/Work%20Sessions/2024/Packet/10-08-24%20Work%20Session%20Packet.pdf?t=202508180935550
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2024/Packet/10-22-24 Work Session Packet (updated).pdf?t=202508180935550
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/City%20Council/Agendas%20and%20Minutes/Work%20Sessions/2024/Packet/10-22-24%20Work%20Session%20Packet%20(updated).pdf?t=202508180935550
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2024/Packet/11-12-24 Work Session Packet (updated).pdf?t=202508180935550
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/City%20Council/Agendas%20and%20Minutes/Work%20Sessions/2024/Packet/11-12-24%20Work%20Session%20Packet%20(updated).pdf?t=202508180935550
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2024/Packet/12-10-24 Work Session Packet (updated 2).pdf?t=202508180935560
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/City%20Council/Agendas%20and%20Minutes/Work%20Sessions/2024/Packet/12-10-24%20Work%20Session%20Packet%20(updated%202).pdf?t=202508180935560
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2025/Agendas/01-08-25 Special Work Session Agenda.pdf?t=202508180935490
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/City%20Council/Agendas%20and%20Minutes/Work%20Sessions/2025/Agendas/01-08-25%20Special%20Work%20Session%20Agenda.pdf?t=202508180935490
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2025/Agendas/01-14-25 Work Session Agenda.pdf?t=202508180935500
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/City%20Council/Agendas%20and%20Minutes/Work%20Sessions/2025/Agendas/01-14-25%20Work%20Session%20Agenda.pdf?t=202508180935500
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2025/Agendas/01-28-25 Work Session Agenda.pdf?t=202508180935500
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/City%20Council/Agendas%20and%20Minutes/Work%20Sessions/2025/Agendas/01-28-25%20Work%20Session%20Agenda.pdf?t=202508180935500
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2025/Agendas/02-12-25 Special Work Session Agenda.pdf?t=202508180935500
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/City%20Council/Agendas%20and%20Minutes/Work%20Sessions/2025/Agendas/02-12-25%20Special%20Work%20Session%20Agenda.pdf?t=202508180935500
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2025/Agendas/02-24-25 Special Work Session Agenda.pdf?t=202508180935500
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/City%20Council/Agendas%20and%20Minutes/Work%20Sessions/2025/Agendas/02-24-25%20Special%20Work%20Session%20Agenda.pdf?t=202508180935500
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2025/Agendas/02-25-25 Work Session Agenda.pdf?t=202508180935500
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/City%20Council/Agendas%20and%20Minutes/Work%20Sessions/2025/Agendas/02-25-25%20Work%20Session%20Agenda.pdf?t=202508180935500
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2025/Agendas/03-11-25 Work Session Agenda.pdf?t=202508180935510
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/City%20Council/Agendas%20and%20Minutes/Work%20Sessions/2025/Agendas/03-11-25%20Work%20Session%20Agenda.pdf?t=202508180935510
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2025/Agendas/03-25-25 Work Session Agenda.pdf?t=202508180935510
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/City%20Council/Agendas%20and%20Minutes/Work%20Sessions/2025/Agendas/03-25-25%20Work%20Session%20Agenda.pdf?t=202508180935510
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2025/Agendas/04-08-25 Work Session Agenda.pdf?t=202508180935510
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/City%20Council/Agendas%20and%20Minutes/Work%20Sessions/2025/Agendas/04-08-25%20Work%20Session%20Agenda.pdf?t=202508180935510
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2025/Agendas/04-22-25 Work Session Agenda.pdf?t=202508180935510
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/City%20Council/Agendas%20and%20Minutes/Work%20Sessions/2025/Agendas/04-22-25%20Work%20Session%20Agenda.pdf?t=202508180935510
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2025/Agendas/05-13-25 Work Session Agenda.pdf?t=202508180935520
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/City%20Council/Agendas%20and%20Minutes/Work%20Sessions/2025/Agendas/05-13-25%20Work%20Session%20Agenda.pdf?t=202508180935520
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2025/Agendas/05-27-25 Work Session Agenda.pdf?t=202508180935520
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/City%20Council/Agendas%20and%20Minutes/Work%20Sessions/2025/Agendas/05-27-25%20Work%20Session%20Agenda.pdf?t=202508180935520
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2025/Agendas/06-10-25 Work Session Agenda.pdf?t=202508180935520
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/City%20Council/Agendas%20and%20Minutes/Work%20Sessions/2025/Agendas/06-10-25%20Work%20Session%20Agenda.pdf?t=202508180935520
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2025/Agendas/06-24-25 Work Session Agenda.pdf?t=202508180935530
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/City%20Council/Agendas%20and%20Minutes/Work%20Sessions/2025/Agendas/06-24-25%20Work%20Session%20Agenda.pdf?t=202508180935530
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2025/Agendas/07-08-25 Work Session Agenda.pdf?t=202508180935530
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/City%20Council/Agendas%20and%20Minutes/Work%20Sessions/2025/Agendas/07-08-25%20Work%20Session%20Agenda.pdf?t=202508180935530
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2025/Agendas/07-22-25 Work Session Agenda.pdf?t=202508180935530
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/City%20Council/Agendas%20and%20Minutes/Work%20Sessions/2025/Agendas/07-22-25%20Work%20Session%20Agenda.pdf?t=202508180935530
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2025/Agendas/07-29-25 Special Work Session Agenda.pdf?t=202508180935530
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/City%20Council/Agendas%20and%20Minutes/Work%20Sessions/2025/Agendas/07-29-25%20Special%20Work%20Session%20Agenda.pdf?t=202508180935530
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2025/Agendas/08-12-25 Work Session Agenda.pdf?t=202508180935540
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/City%20Council/Agendas%20and%20Minutes/Work%20Sessions/2025/Agendas/08-12-25%20Work%20Session%20Agenda.pdf?t=202508180935540
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2025/Agendas/08-26-25 Work Session Agenda.pdf?t=202508221525140
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/City%20Council/Agendas%20and%20Minutes/Work%20Sessions/2025/Agendas/08-26-25%20Work%20Session%20Agenda.pdf?t=202508221525140
+- **failed** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2025/Agendas/08-26-25 Work Session Packet.pdf?t=202508221525330
+  - reason: <urlopen error _ssl.c:994: The handshake operation timed out>
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2025/Agendas/09-09-25 Work Session Agenda.pdf?t=202509051759140
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/City%20Council/Agendas%20and%20Minutes/Work%20Sessions/2025/Agendas/09-09-25%20Work%20Session%20Agenda.pdf?t=202509051759140
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2025/Agendas/09-23-25 Work Session Agenda.pdf?t=202509191846560
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/City%20Council/Agendas%20and%20Minutes/Work%20Sessions/2025/Agendas/09-23-25%20Work%20Session%20Agenda.pdf?t=202509191846560
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2025/Agendas/10-14-25 Work Session Agenda.pdf?t=202510141235210
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/City%20Council/Agendas%20and%20Minutes/Work%20Sessions/2025/Agendas/10-14-25%20Work%20Session%20Agenda.pdf?t=202510141235210
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2025/Agendas/10-28-25 Work Session Agenda.pdf?t=202510241903530
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/City%20Council/Agendas%20and%20Minutes/Work%20Sessions/2025/Agendas/10-28-25%20Work%20Session%20Agenda.pdf?t=202510241903530
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2025/Agendas/11-12-25 Work Session Agenda.pdf?t=202511101202490
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/City%20Council/Agendas%20and%20Minutes/Work%20Sessions/2025/Agendas/11-12-25%20Work%20Session%20Agenda.pdf?t=202511101202490
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2025/Agendas/12-09-25 Work Session Agenda.pdf?t=202512051833370
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/City%20Council/Agendas%20and%20Minutes/Work%20Sessions/2025/Agendas/12-09-25%20Work%20Session%20Agenda.pdf?t=202512051833370
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2025/Minutes/04-08-25 Work Session Minutes.pdf?t=202601091152260
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/City%20Council/Agendas%20and%20Minutes/Work%20Sessions/2025/Minutes/04-08-25%20Work%20Session%20Minutes.pdf?t=202601091152260
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2025/Minutes/04-22-25 Work Session Minutes.pdf?t=202601091150500
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/City%20Council/Agendas%20and%20Minutes/Work%20Sessions/2025/Minutes/04-22-25%20Work%20Session%20Minutes.pdf?t=202601091150500
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2025/Minutes/05.27.25 Work Session Minutes.pdf?t=202601091147530
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/City%20Council/Agendas%20and%20Minutes/Work%20Sessions/2025/Minutes/05.27.25%20Work%20Session%20Minutes.pdf?t=202601091147530
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2025/Minutes/06-24-25 Work Session Minutes.pdf?t=202601091146230
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/City%20Council/Agendas%20and%20Minutes/Work%20Sessions/2025/Minutes/06-24-25%20Work%20Session%20Minutes.pdf?t=202601091146230
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2025/Minutes/07-22-25 Work Session Minutes.pdf?t=202601081857260
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/City%20Council/Agendas%20and%20Minutes/Work%20Sessions/2025/Minutes/07-22-25%20Work%20Session%20Minutes.pdf?t=202601081857260
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2025/Minutes/07-29-25 Work Session Minutes.pdf?t=202601081856250
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/City%20Council/Agendas%20and%20Minutes/Work%20Sessions/2025/Minutes/07-29-25%20Work%20Session%20Minutes.pdf?t=202601081856250
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2025/Minutes/07.08.25 Work Session Minutes.pdf?t=202601091145110
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/City%20Council/Agendas%20and%20Minutes/Work%20Sessions/2025/Minutes/07.08.25%20Work%20Session%20Minutes.pdf?t=202601091145110
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2025/Minutes/09-09-25 Work Session Minutes.pdf?t=202601081854230
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/City%20Council/Agendas%20and%20Minutes/Work%20Sessions/2025/Minutes/09-09-25%20Work%20Session%20Minutes.pdf?t=202601081854230
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2025/Minutes/09-23-25 Work Session Minutes.pdf?t=202601081850580
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/City%20Council/Agendas%20and%20Minutes/Work%20Sessions/2025/Minutes/09-23-25%20Work%20Session%20Minutes.pdf?t=202601081850580
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2025/Minutes/1-14-25 Work Session Minutes.pdf?t=202508180935540
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/City%20Council/Agendas%20and%20Minutes/Work%20Sessions/2025/Minutes/1-14-25%20Work%20Session%20Minutes.pdf?t=202508180935540
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2025/Minutes/1-28-25 Work Session Minutes.pdf?t=202508180935540
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/City%20Council/Agendas%20and%20Minutes/Work%20Sessions/2025/Minutes/1-28-25%20Work%20Session%20Minutes.pdf?t=202508180935540
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2025/Minutes/10-14-25 Work Session Minutes.pdf?t=202601081852080
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/City%20Council/Agendas%20and%20Minutes/Work%20Sessions/2025/Minutes/10-14-25%20Work%20Session%20Minutes.pdf?t=202601081852080
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2025/Minutes/10-28-25 Work Session Minutes.pdf?t=202601081853200
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/City%20Council/Agendas%20and%20Minutes/Work%20Sessions/2025/Minutes/10-28-25%20Work%20Session%20Minutes.pdf?t=202601081853200
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2025/Minutes/11-12-25 Work Session Minutes.pdf?t=202601081849530
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/City%20Council/Agendas%20and%20Minutes/Work%20Sessions/2025/Minutes/11-12-25%20Work%20Session%20Minutes.pdf?t=202601081849530
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2025/Minutes/12-09-25 Work Session Minutes.pdf?t=202602231608040
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/City%20Council/Agendas%20and%20Minutes/Work%20Sessions/2025/Minutes/12-09-25%20Work%20Session%20Minutes.pdf?t=202602231608040
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2025/Minutes/12-30-25 Special Work Session Minutes.pdf?t=202602231550180
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/City%20Council/Agendas%20and%20Minutes/Work%20Sessions/2025/Minutes/12-30-25%20Special%20Work%20Session%20Minutes.pdf?t=202602231550180
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2025/Minutes/2-12-25 Special work session.pdf?t=202602041509250
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/City%20Council/Agendas%20and%20Minutes/Work%20Sessions/2025/Minutes/2-12-25%20Special%20work%20session.pdf?t=202602041509250
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2025/Minutes/2-25-25 Work Session Minutes.pdf?t=202508180935560
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/City%20Council/Agendas%20and%20Minutes/Work%20Sessions/2025/Minutes/2-25-25%20Work%20Session%20Minutes.pdf?t=202508180935560
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2025/Minutes/3-11-25 Work Session Minutes.pdf?t=202509181723030
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/City%20Council/Agendas%20and%20Minutes/Work%20Sessions/2025/Minutes/3-11-25%20Work%20Session%20Minutes.pdf?t=202509181723030
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2025/Minutes/3-25-25 Work Session Minutes.pdf?t=202508180935580
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/City%20Council/Agendas%20and%20Minutes/Work%20Sessions/2025/Minutes/3-25-25%20Work%20Session%20Minutes.pdf?t=202508180935580
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2025/Minutes/5-13-25 Work Session Minutes.pdf?t=202509181727560
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/City%20Council/Agendas%20and%20Minutes/Work%20Sessions/2025/Minutes/5-13-25%20Work%20Session%20Minutes.pdf?t=202509181727560
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2025/Minutes/8-12-2025-Work Session Minutes.pdf?t=202601081746370
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/City%20Council/Agendas%20and%20Minutes/Work%20Sessions/2025/Minutes/8-12-2025-Work%20Session%20Minutes.pdf?t=202601081746370
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2025/Minutes/8.26.25 Work Session Minutes.pdf?t=202601081855230
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/City%20Council/Agendas%20and%20Minutes/Work%20Sessions/2025/Minutes/8.26.25%20Work%20Session%20Minutes.pdf?t=202601081855230
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2025/Packet/01-14-25 Work Session Packet.pdf?t=202508180935500
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/City%20Council/Agendas%20and%20Minutes/Work%20Sessions/2025/Packet/01-14-25%20Work%20Session%20Packet.pdf?t=202508180935500
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2025/Packet/01-28-25 Work Session Packet (FINAL).pdf?t=202508180935500
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/City%20Council/Agendas%20and%20Minutes/Work%20Sessions/2025/Packet/01-28-25%20Work%20Session%20Packet%20(FINAL).pdf?t=202508180935500
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2025/Packet/02-25-25 Work Sesion Packet.pdf?t=202508180935500
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/City%20Council/Agendas%20and%20Minutes/Work%20Sessions/2025/Packet/02-25-25%20Work%20Sesion%20Packet.pdf?t=202508180935500
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2025/Packet/03-11-25 Work Session Packet.pdf?t=202508180935510
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/City%20Council/Agendas%20and%20Minutes/Work%20Sessions/2025/Packet/03-11-25%20Work%20Session%20Packet.pdf?t=202508180935510
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2025/Packet/03-25-25 Work Session Packet (updated).pdf?t=202508180935510
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/City%20Council/Agendas%20and%20Minutes/Work%20Sessions/2025/Packet/03-25-25%20Work%20Session%20Packet%20(updated).pdf?t=202508180935510
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2025/Packet/04-08-25 Work Session Packet (FINAL).pdf?t=202508180935510
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/City%20Council/Agendas%20and%20Minutes/Work%20Sessions/2025/Packet/04-08-25%20Work%20Session%20Packet%20(FINAL).pdf?t=202508180935510
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2025/Packet/04-22-25 Work Session Packet.pdf?t=202508180935510
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/City%20Council/Agendas%20and%20Minutes/Work%20Sessions/2025/Packet/04-22-25%20Work%20Session%20Packet.pdf?t=202508180935510
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2025/Packet/05-13-25 Work Session Packet.pdf?t=202508180935520
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/City%20Council/Agendas%20and%20Minutes/Work%20Sessions/2025/Packet/05-13-25%20Work%20Session%20Packet.pdf?t=202508180935520
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2025/Packet/05-27-25 Work Session Packet (updated).pdf?t=202508180935520
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/City%20Council/Agendas%20and%20Minutes/Work%20Sessions/2025/Packet/05-27-25%20Work%20Session%20Packet%20(updated).pdf?t=202508180935520
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2025/Packet/06-10-25 Work Session Packet.pdf?t=202508180935520
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/City%20Council/Agendas%20and%20Minutes/Work%20Sessions/2025/Packet/06-10-25%20Work%20Session%20Packet.pdf?t=202508180935520
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2025/Packet/06-24-25 Work Session Packet.pdf?t=202508180935530
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/City%20Council/Agendas%20and%20Minutes/Work%20Sessions/2025/Packet/06-24-25%20Work%20Session%20Packet.pdf?t=202508180935530
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2025/Packet/07-08-25 Work Session Packet.pdf?t=202508180935530
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/City%20Council/Agendas%20and%20Minutes/Work%20Sessions/2025/Packet/07-08-25%20Work%20Session%20Packet.pdf?t=202508180935530
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2025/Packet/07-22-25 Work Session Packet.pdf?t=202508180935530
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/City%20Council/Agendas%20and%20Minutes/Work%20Sessions/2025/Packet/07-22-25%20Work%20Session%20Packet.pdf?t=202508180935530
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2025/Packet/07-29-25 Special Work Session Packet.pdf?t=202508180935530
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/City%20Council/Agendas%20and%20Minutes/Work%20Sessions/2025/Packet/07-29-25%20Special%20Work%20Session%20Packet.pdf?t=202508180935530
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2025/Packet/08-12-25 Work Session Packet.pdf?t=202508180935540
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/City%20Council/Agendas%20and%20Minutes/Work%20Sessions/2025/Packet/08-12-25%20Work%20Session%20Packet.pdf?t=202508180935540
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2025/Packet/09-09-25 Work Session Packet.pdf?t=202509051759410
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/City%20Council/Agendas%20and%20Minutes/Work%20Sessions/2025/Packet/09-09-25%20Work%20Session%20Packet.pdf?t=202509051759410
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2025/Packet/09-23-25 Work Session Packet.pdf?t=202509231100110
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/City%20Council/Agendas%20and%20Minutes/Work%20Sessions/2025/Packet/09-23-25%20Work%20Session%20Packet.pdf?t=202509231100110
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2025/Packet/10-14-25 Work Session Packet.pdf?t=202510141458180
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/City%20Council/Agendas%20and%20Minutes/Work%20Sessions/2025/Packet/10-14-25%20Work%20Session%20Packet.pdf?t=202510141458180
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2025/Packet/10-28-25 Work Session Packet.pdf?t=202510241904170
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/City%20Council/Agendas%20and%20Minutes/Work%20Sessions/2025/Packet/10-28-25%20Work%20Session%20Packet.pdf?t=202510241904170
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2025/Packet/11-12-25 Work Session Packet.pdf?t=202511101203410
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/City%20Council/Agendas%20and%20Minutes/Work%20Sessions/2025/Packet/11-12-25%20Work%20Session%20Packet.pdf?t=202511101203410
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2025/Packet/12-09-25 Work Session Packet.pdf?t=202512091340180
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/City%20Council/Agendas%20and%20Minutes/Work%20Sessions/2025/Packet/12-09-25%20Work%20Session%20Packet.pdf?t=202512091340180
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2026/Agendas/01-13-26 Work Session Agenda.pdf?t=202601091521260
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/City%20Council/Agendas%20and%20Minutes/Work%20Sessions/2026/Agendas/01-13-26%20Work%20Session%20Agenda.pdf?t=202601091521260
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2026/Agendas/01-24-26 Special Work Session Agenda.pdf?t=202601211236280
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/City%20Council/Agendas%20and%20Minutes/Work%20Sessions/2026/Agendas/01-24-26%20Special%20Work%20Session%20Agenda.pdf?t=202601211236280
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2026/Agendas/02-10-26 Work Session Agenda.pdf?t=202602091434050
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/City%20Council/Agendas%20and%20Minutes/Work%20Sessions/2026/Agendas/02-10-26%20Work%20Session%20Agenda.pdf?t=202602091434050
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2026/Agendas/02-24-26 Work Session Agenda.pdf?t=202602201749510
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/City%20Council/Agendas%20and%20Minutes/Work%20Sessions/2026/Agendas/02-24-26%20Work%20Session%20Agenda.pdf?t=202602201749510
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2026/Agendas/03-10-26 Work Session Agenda.pdf?t=202603091516150
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/City%20Council/Agendas%20and%20Minutes/Work%20Sessions/2026/Agendas/03-10-26%20Work%20Session%20Agenda.pdf?t=202603091516150
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2026/Agendas/03-24-26 Work Session Agenda.pdf?t=202603201041590
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/City%20Council/Agendas%20and%20Minutes/Work%20Sessions/2026/Agendas/03-24-26%20Work%20Session%20Agenda.pdf?t=202603201041590
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2026/Agendas/04-14-26 Work Session Agenda.pdf?t=202604101400120
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/City%20Council/Agendas%20and%20Minutes/Work%20Sessions/2026/Agendas/04-14-26%20Work%20Session%20Agenda.pdf?t=202604101400120
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2026/Agendas/04-28-26 Work Session Agenda.pdf?t=202604241703240
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/City%20Council/Agendas%20and%20Minutes/Work%20Sessions/2026/Agendas/04-28-26%20Work%20Session%20Agenda.pdf?t=202604241703240
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2026/Agendas/04-28-26 Work Session Packet.pdf?t=202604241703390
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/City%20Council/Agendas%20and%20Minutes/Work%20Sessions/2026/Agendas/04-28-26%20Work%20Session%20Packet.pdf?t=202604241703390
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2026/Agendas/05-12-26 Work Session Agenda.pdf?t=202605081420250
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/City%20Council/Agendas%20and%20Minutes/Work%20Sessions/2026/Agendas/05-12-26%20Work%20Session%20Agenda.pdf?t=202605081420250
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2026/Agendas/05-26-26 Work Session Agenda.pdf?t=202605221537320
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/City%20Council/Agendas%20and%20Minutes/Work%20Sessions/2026/Agendas/05-26-26%20Work%20Session%20Agenda.pdf?t=202605221537320
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2026/Agendas/06-09-26 Work Session Agenda.pdf?t=202606051408150
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/City%20Council/Agendas%20and%20Minutes/Work%20Sessions/2026/Agendas/06-09-26%20Work%20Session%20Agenda.pdf?t=202606051408150
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2026/Agendas/06-23-26 Work Session Agenda.pdf?t=202606191205500
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/City%20Council/Agendas%20and%20Minutes/Work%20Sessions/2026/Agendas/06-23-26%20Work%20Session%20Agenda.pdf?t=202606191205500
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2026/Agendas/07-28-26 Work Session Agenda.pdf?t=202607241413150
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/City%20Council/Agendas%20and%20Minutes/Work%20Sessions/2026/Agendas/07-28-26%20Work%20Session%20Agenda.pdf?t=202607241413150
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2026/Agendas/08-11-26 Work Session Agenda.pdf?t=202608071211170
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/City%20Council/Agendas%20and%20Minutes/Work%20Sessions/2026/Agendas/08-11-26%20Work%20Session%20Agenda.pdf?t=202608071211170
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2026/Agendas/08-25-26 Work Session Agenda.pdf?t=202608251355010
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/City%20Council/Agendas%20and%20Minutes/Work%20Sessions/2026/Agendas/08-25-26%20Work%20Session%20Agenda.pdf?t=202608251355010
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2026/Agendas/09-08-26 Work Session Agenda.pdf?t=202609041454480
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/City%20Council/Agendas%20and%20Minutes/Work%20Sessions/2026/Agendas/09-08-26%20Work%20Session%20Agenda.pdf?t=202609041454480
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2026/Agendas/09-22-26 Work Session Agenda.pdf?t=202609181646350
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/City%20Council/Agendas%20and%20Minutes/Work%20Sessions/2026/Agendas/09-22-26%20Work%20Session%20Agenda.pdf?t=202609181646350
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2026/Agendas/10-13-26 Work Session Agenda.pdf?t=202610091409340
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/City%20Council/Agendas%20and%20Minutes/Work%20Sessions/2026/Agendas/10-13-26%20Work%20Session%20Agenda.pdf?t=202610091409340
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2026/Agendas/10-27-26 Work Session Agenda.pdf?t=202610271255250
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/City%20Council/Agendas%20and%20Minutes/Work%20Sessions/2026/Agendas/10-27-26%20Work%20Session%20Agenda.pdf?t=202610271255250
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2026/Agendas/11-10-26 Work Session Agenda.pdf?t=202611061358420
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/City%20Council/Agendas%20and%20Minutes/Work%20Sessions/2026/Agendas/11-10-26%20Work%20Session%20Agenda.pdf?t=202611061358420
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2026/Agendas/11-24-26 Work Session Agenda.pdf?t=202611201603270
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/City%20Council/Agendas%20and%20Minutes/Work%20Sessions/2026/Agendas/11-24-26%20Work%20Session%20Agenda.pdf?t=202611201603270
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2026/Minutes/01-13-26 Work Session Minutes.pdf?t=202602231642420
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/City%20Council/Agendas%20and%20Minutes/Work%20Sessions/2026/Minutes/01-13-26%20Work%20Session%20Minutes.pdf?t=202602231642420
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2026/Minutes/01-27-26 Work Session Minutes.pdf?t=202602231719270
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/City%20Council/Agendas%20and%20Minutes/Work%20Sessions/2026/Minutes/01-27-26%20Work%20Session%20Minutes.pdf?t=202602231719270
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2026/Minutes/02-10-26 Work Session Minutes.pdf?t=202602231758390
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/City%20Council/Agendas%20and%20Minutes/Work%20Sessions/2026/Minutes/02-10-26%20Work%20Session%20Minutes.pdf?t=202602231758390
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2026/Minutes/02-24-26 Work Session Minutes.pdf?t=202603311155350
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/City%20Council/Agendas%20and%20Minutes/Work%20Sessions/2026/Minutes/02-24-26%20Work%20Session%20Minutes.pdf?t=202603311155350
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2026/Minutes/03-10-26 Work Session Minutes.pdf?t=202604281209320
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/City%20Council/Agendas%20and%20Minutes/Work%20Sessions/2026/Minutes/03-10-26%20Work%20Session%20Minutes.pdf?t=202604281209320
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2026/Minutes/03-24-26 Work Session Minutes.pdf?t=202608181533250
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/City%20Council/Agendas%20and%20Minutes/Work%20Sessions/2026/Minutes/03-24-26%20Work%20Session%20Minutes.pdf?t=202608181533250
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2026/Minutes/04-14-26 Work Session Minutes.pdf?t=202606081526180
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/City%20Council/Agendas%20and%20Minutes/Work%20Sessions/2026/Minutes/04-14-26%20Work%20Session%20Minutes.pdf?t=202606081526180
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2026/Minutes/04-28-26 Work Session Minutes.pdf?t=202606081525380
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/City%20Council/Agendas%20and%20Minutes/Work%20Sessions/2026/Minutes/04-28-26%20Work%20Session%20Minutes.pdf?t=202606081525380
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2026/Minutes/05-12-26 Work Session Minutes.pdf?t=202608181511260
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/City%20Council/Agendas%20and%20Minutes/Work%20Sessions/2026/Minutes/05-12-26%20Work%20Session%20Minutes.pdf?t=202608181511260
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2026/Minutes/05-26-26 Work Session Minutes.pdf?t=202606221845370
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/City%20Council/Agendas%20and%20Minutes/Work%20Sessions/2026/Minutes/05-26-26%20Work%20Session%20Minutes.pdf?t=202606221845370
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2026/Minutes/06-09-26 Work Session Minutes.pdf?t=202607211114500
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/City%20Council/Agendas%20and%20Minutes/Work%20Sessions/2026/Minutes/06-09-26%20Work%20Session%20Minutes.pdf?t=202607211114500
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2026/Minutes/06-23-26 Work Session Minutes.pdf?t=202610011648510
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/City%20Council/Agendas%20and%20Minutes/Work%20Sessions/2026/Minutes/06-23-26%20Work%20Session%20Minutes.pdf?t=202610011648510
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2026/Minutes/07-14-26 Work Session Minutes.pdf?t=202608201246040
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/City%20Council/Agendas%20and%20Minutes/Work%20Sessions/2026/Minutes/07-14-26%20Work%20Session%20Minutes.pdf?t=202608201246040
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2026/Minutes/07-28-26 Work Session Minutes.pdf?t=202608201255360
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/City%20Council/Agendas%20and%20Minutes/Work%20Sessions/2026/Minutes/07-28-26%20Work%20Session%20Minutes.pdf?t=202608201255360
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2026/Minutes/08-11-26 Work Session Minutes.pdf?t=202610061653550
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/City%20Council/Agendas%20and%20Minutes/Work%20Sessions/2026/Minutes/08-11-26%20Work%20Session%20Minutes.pdf?t=202610061653550
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2026/Minutes/08-25-26 Work Session Minutes.pdf?t=202611091200270
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/City%20Council/Agendas%20and%20Minutes/Work%20Sessions/2026/Minutes/08-25-26%20Work%20Session%20Minutes.pdf?t=202611091200270
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2026/Minutes/09-08-26 Work Session Minutes.pdf?t=202611091244240
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/City%20Council/Agendas%20and%20Minutes/Work%20Sessions/2026/Minutes/09-08-26%20Work%20Session%20Minutes.pdf?t=202611091244240
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2026/Minutes/09-22-26 Work Session Minutes.pdf?t=202610272050310
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/City%20Council/Agendas%20and%20Minutes/Work%20Sessions/2026/Minutes/09-22-26%20Work%20Session%20Minutes.pdf?t=202610272050310
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2026/Minutes/10-13-26 Work Session Minutes.pdf?t=202611091334500
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/City%20Council/Agendas%20and%20Minutes/Work%20Sessions/2026/Minutes/10-13-26%20Work%20Session%20Minutes.pdf?t=202611091334500
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2026/Minutes/10-27-26 Work Session Minutes.pdf?t=202611091429090
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/City%20Council/Agendas%20and%20Minutes/Work%20Sessions/2026/Minutes/10-27-26%20Work%20Session%20Minutes.pdf?t=202611091429090
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2026/Packets/01-13-26 Work Session Packet.pdf?t=202601091512570
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/City%20Council/Agendas%20and%20Minutes/Work%20Sessions/2026/Packets/01-13-26%20Work%20Session%20Packet.pdf?t=202601091512570
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2026/Packets/01-27-26 Work Session Packet.pdf?t=202601231524180
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/City%20Council/Agendas%20and%20Minutes/Work%20Sessions/2026/Packets/01-27-26%20Work%20Session%20Packet.pdf?t=202601231524180
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2026/Packets/02-10-26 Work Session Packet.pdf?t=202602091434190
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/City%20Council/Agendas%20and%20Minutes/Work%20Sessions/2026/Packets/02-10-26%20Work%20Session%20Packet.pdf?t=202602091434190
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2026/Packets/02-24-26 Work Session Packet.pdf?t=202602241609270
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/City%20Council/Agendas%20and%20Minutes/Work%20Sessions/2026/Packets/02-24-26%20Work%20Session%20Packet.pdf?t=202602241609270
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2026/Packets/03-10-26 Work Session Packet.pdf?t=202603091637030
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/City%20Council/Agendas%20and%20Minutes/Work%20Sessions/2026/Packets/03-10-26%20Work%20Session%20Packet.pdf?t=202603091637030
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2026/Packets/03-24-26 Work Session Packet.pdf?t=202603201042320
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/City%20Council/Agendas%20and%20Minutes/Work%20Sessions/2026/Packets/03-24-26%20Work%20Session%20Packet.pdf?t=202603201042320
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2026/Packets/04-14-26 Work Session Packet.pdf?t=202604101400280
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/City%20Council/Agendas%20and%20Minutes/Work%20Sessions/2026/Packets/04-14-26%20Work%20Session%20Packet.pdf?t=202604101400280
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2026/Packets/05-12-26 Work Session Packet.pdf?t=202605081423560
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/City%20Council/Agendas%20and%20Minutes/Work%20Sessions/2026/Packets/05-12-26%20Work%20Session%20Packet.pdf?t=202605081423560
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2026/Packets/05-26-26 Work Session Packet.pdf?t=202605261055050
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/City%20Council/Agendas%20and%20Minutes/Work%20Sessions/2026/Packets/05-26-26%20Work%20Session%20Packet.pdf?t=202605261055050
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2026/Packets/06-09-26 Work Session Packet.pdf?t=202606051408220
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/City%20Council/Agendas%20and%20Minutes/Work%20Sessions/2026/Packets/06-09-26%20Work%20Session%20Packet.pdf?t=202606051408220
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2026/Packets/06-23-26 Work Session Packet.pdf?t=202606191205590
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/City%20Council/Agendas%20and%20Minutes/Work%20Sessions/2026/Packets/06-23-26%20Work%20Session%20Packet.pdf?t=202606191205590
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2026/Packets/07-14-26 Work Session Packet.pdf?t=202607141739260
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/City%20Council/Agendas%20and%20Minutes/Work%20Sessions/2026/Packets/07-14-26%20Work%20Session%20Packet.pdf?t=202607141739260
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2026/Packets/08-11-26 Work Session Packet.pdf?t=202608071211300
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/City%20Council/Agendas%20and%20Minutes/Work%20Sessions/2026/Packets/08-11-26%20Work%20Session%20Packet.pdf?t=202608071211300
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2026/Packets/10-13-26 Work Session Packet.pdf?t=202610091744150
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/City%20Council/Agendas%20and%20Minutes/Work%20Sessions/2026/Packets/10-13-26%20Work%20Session%20Packet.pdf?t=202610091744150
+- **failed** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2026/Packets/10-27-26 Work Session Packet.pdf?t=202610271256170
+  - reason: <urlopen error _ssl.c:994: The handshake operation timed out>
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2026/Packets/11-24-26 Work Session Packet.pdf?t=202611201603580
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/City%20Council/Agendas%20and%20Minutes/Work%20Sessions/2026/Packets/11-24-26%20Work%20Session%20Packet.pdf?t=202611201603580
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2026/Packets/7.28.26 Work Session Packet.pdf?t=202607241413460
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/City%20Council/Agendas%20and%20Minutes/Work%20Sessions/2026/Packets/7.28.26%20Work%20Session%20Packet.pdf?t=202607241413460
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2026/Packets/8-25-26 Work Session Packet.pdf?t=202608251355170
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/City%20Council/Agendas%20and%20Minutes/Work%20Sessions/2026/Packets/8-25-26%20Work%20Session%20Packet.pdf?t=202608251355170
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2026/Packets/9-22-26 Work Session Packet.pdf?t=202609221515320
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/City%20Council/Agendas%20and%20Minutes/Work%20Sessions/2026/Packets/9-22-26%20Work%20Session%20Packet.pdf?t=202609221515320
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/Work Sessions/2026/Packets/9-8-26 Work Session Packet.pdf?t=202609041455030
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/City%20Council/Agendas%20and%20Minutes/Work%20Sessions/2026/Packets/9-8-26%20Work%20Session%20Packet.pdf?t=202609041455030
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/City Council/Council Goals Summary Document - 23-25.pdf?t=202508180936030
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/City%20Council/Council%20Goals%20Summary%20Document%20-%2023-25.pdf?t=202508180936030
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/City Council/Documents/Appendix_FINAL_v3.pdf?t=202508180936000
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/City%20Council/Documents/Appendix_FINAL_v3.pdf?t=202508180936000
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/City Council/Documents/FY26 Council Priorities.pdf?t=202508180936050
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/City%20Council/Documents/FY26%20Council%20Priorities.pdf?t=202508180936050
+- **robots_refused** — https://cms2.revize.com/revize/casperwy/Documents/Government/City%20Council/Elections/Municipal_Offices_Application_for_Nomination_by_Primary%20(2).pdf
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/City%20Council/Elections/Municipal_Offices_Application_for_Nomination_by_Primary%20(2).pdf
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/City Council/Gaming Location Survey.pdf?t=202609141130230
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/City%20Council/Gaming%20Location%20Survey.pdf?t=202609141130230
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/City Council/Proclamations/Proclamation Example A (Arbor Day) 2023.pdf
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/City%20Council/Proclamations/Proclamation%20Example%20A%20(Arbor%20Day)%202023.pdf
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/City Council/Proclamations/Proclamation Example B 2023.pdf
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/City%20Council/Proclamations/Proclamation%20Example%20B%202023.pdf
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/City Council/Proclamations/Proclamation Example C 2023.pdf
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/City%20Council/Proclamations/Proclamation%20Example%20C%202023.pdf
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/City Council/Weekly Information Packets/2023/Packet/10.06.23 IP.pdf?t=202508180935550
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/City%20Council/Weekly%20Information%20Packets/2023/Packet/10.06.23%20IP.pdf?t=202508180935550
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/City Council/Weekly Information Packets/2023/Packet/10.13.23 Information Packet.pdf?t=202508180935550
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/City%20Council/Weekly%20Information%20Packets/2023/Packet/10.13.23%20Information%20Packet.pdf?t=202508180935550
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/City Council/Weekly Information Packets/2023/Packet/10.20.23 IP.pdf?t=202508180935550
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/City%20Council/Weekly%20Information%20Packets/2023/Packet/10.20.23%20IP.pdf?t=202508180935550
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/City Council/Weekly Information Packets/2023/Packet/11.03.23 IP.pdf?t=202508180935560
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/City%20Council/Weekly%20Information%20Packets/2023/Packet/11.03.23%20IP.pdf?t=202508180935560
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/City Council/Weekly Information Packets/2023/Packet/11.17.23 IP.pdf?t=202508180935560
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/City%20Council/Weekly%20Information%20Packets/2023/Packet/11.17.23%20IP.pdf?t=202508180935560
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/City Council/Weekly Information Packets/2023/Packet/11.9.23 IP.pdf?t=202508180935560
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/City%20Council/Weekly%20Information%20Packets/2023/Packet/11.9.23%20IP.pdf?t=202508180935560
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/City Council/Weekly Information Packets/2023/Packet/12.1.23 IP Updated.pdf?t=202508180935560
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/City%20Council/Weekly%20Information%20Packets/2023/Packet/12.1.23%20IP%20Updated.pdf?t=202508180935560
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/City Council/Weekly Information Packets/2023/Packet/12.15.23 IP.pdf?t=202508180935560
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/City%20Council/Weekly%20Information%20Packets/2023/Packet/12.15.23%20IP.pdf?t=202508180935560
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/City Council/Weekly Information Packets/2023/Packet/12.22.23 IP.pdf?t=202508180935560
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/City%20Council/Weekly%20Information%20Packets/2023/Packet/12.22.23%20IP.pdf?t=202508180935560
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/City Council/Weekly Information Packets/2023/Packet/12.8.23 IP.pdf?t=202508180935560
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/City%20Council/Weekly%20Information%20Packets/2023/Packet/12.8.23%20IP.pdf?t=202508180935560
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/City Council/Weekly Information Packets/2023/Packet/IP 10.27.23.pdf?t=202508180936060
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/City%20Council/Weekly%20Information%20Packets/2023/Packet/IP%2010.27.23.pdf?t=202508180936060
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/City Council/Weekly Information Packets/2023/Packet/TOC 12-29-23 ( No Packet).pdf?t=202508180936140
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/City%20Council/Weekly%20Information%20Packets/2023/Packet/TOC%2012-29-23%20(%20No%20Packet).pdf?t=202508180936140
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/City Council/Weekly Information Packets/2024/Packet/1.12.24 IP.pdf?t=202508180935540
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/City%20Council/Weekly%20Information%20Packets/2024/Packet/1.12.24%20IP.pdf?t=202508180935540
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/City Council/Weekly Information Packets/2024/Packet/1.19.24 IP.pdf?t=202508180935540
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/City%20Council/Weekly%20Information%20Packets/2024/Packet/1.19.24%20IP.pdf?t=202508180935540
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/City Council/Weekly Information Packets/2024/Packet/1.26.24 IP.pdf?t=202508180935550
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/City%20Council/Weekly%20Information%20Packets/2024/Packet/1.26.24%20IP.pdf?t=202508180935550
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/City Council/Weekly Information Packets/2024/Packet/1.4.24 IP.pdf?t=202508180935550
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/City%20Council/Weekly%20Information%20Packets/2024/Packet/1.4.24%20IP.pdf?t=202508180935550
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/City Council/Weekly Information Packets/2024/Packet/10.11.24 IP.pdf?t=202508180935550
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/City%20Council/Weekly%20Information%20Packets/2024/Packet/10.11.24%20IP.pdf?t=202508180935550
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/City Council/Weekly Information Packets/2024/Packet/10.17.24 IP.pdf?t=202508180935550
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/City%20Council/Weekly%20Information%20Packets/2024/Packet/10.17.24%20IP.pdf?t=202508180935550
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/City Council/Weekly Information Packets/2024/Packet/10.25.24 IP.pdf?t=202508180935550
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/City%20Council/Weekly%20Information%20Packets/2024/Packet/10.25.24%20IP.pdf?t=202508180935550
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/City Council/Weekly Information Packets/2024/Packet/10.4.24 IP.pdf?t=202508180935550
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/City%20Council/Weekly%20Information%20Packets/2024/Packet/10.4.24%20IP.pdf?t=202508180935550
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/City Council/Weekly Information Packets/2024/Packet/11.15.24 IP.pdf?t=202508180935560
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/City%20Council/Weekly%20Information%20Packets/2024/Packet/11.15.24%20IP.pdf?t=202508180935560
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/City Council/Weekly Information Packets/2024/Packet/11.21.24 IP.pdf?t=202508180935560
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/City%20Council/Weekly%20Information%20Packets/2024/Packet/11.21.24%20IP.pdf?t=202508180935560
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/City Council/Weekly Information Packets/2024/Packet/11.8.24 IP.pdf?t=202508180935560
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/City%20Council/Weekly%20Information%20Packets/2024/Packet/11.8.24%20IP.pdf?t=202508180935560
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/City Council/Weekly Information Packets/2024/Packet/12.13.24 IP.pdf?t=202508180935560
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/City%20Council/Weekly%20Information%20Packets/2024/Packet/12.13.24%20IP.pdf?t=202508180935560
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/City Council/Weekly Information Packets/2024/Packet/12.20.24 IP.pdf?t=202508180935560
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/City%20Council/Weekly%20Information%20Packets/2024/Packet/12.20.24%20IP.pdf?t=202508180935560
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/City Council/Weekly Information Packets/2024/Packet/12.27.24 IP.pdf?t=202508180935560
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/City%20Council/Weekly%20Information%20Packets/2024/Packet/12.27.24%20IP.pdf?t=202508180935560
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/City Council/Weekly Information Packets/2024/Packet/12.6.24 IP.pdf?t=202508180935560
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/City%20Council/Weekly%20Information%20Packets/2024/Packet/12.6.24%20IP.pdf?t=202508180935560
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/City Council/Weekly Information Packets/2024/Packet/2.16.24 IP.pdf?t=202508180935560
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/City%20Council/Weekly%20Information%20Packets/2024/Packet/2.16.24%20IP.pdf?t=202508180935560
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/City Council/Weekly Information Packets/2024/Packet/2.2.24 IP.pdf?t=202508180935560
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/City%20Council/Weekly%20Information%20Packets/2024/Packet/2.2.24%20IP.pdf?t=202508180935560
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/City Council/Weekly Information Packets/2024/Packet/2.23.24 IP.pdf?t=202508180935560
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/City%20Council/Weekly%20Information%20Packets/2024/Packet/2.23.24%20IP.pdf?t=202508180935560
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/City Council/Weekly Information Packets/2024/Packet/2.9.24 IP.pdf?t=202508180935560
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/City%20Council/Weekly%20Information%20Packets/2024/Packet/2.9.24%20IP.pdf?t=202508180935560
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/City Council/Weekly Information Packets/2024/Packet/3.1.24 IP.pdf?t=202508180935580
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/City%20Council/Weekly%20Information%20Packets/2024/Packet/3.1.24%20IP.pdf?t=202508180935580
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/City Council/Weekly Information Packets/2024/Packet/3.15.24 IP.pdf?t=202508180935580
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/City%20Council/Weekly%20Information%20Packets/2024/Packet/3.15.24%20IP.pdf?t=202508180935580
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/City Council/Weekly Information Packets/2024/Packet/3.22.24 IP.pdf?t=202508180935580
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/City%20Council/Weekly%20Information%20Packets/2024/Packet/3.22.24%20IP.pdf?t=202508180935580
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/City Council/Weekly Information Packets/2024/Packet/3.29.24 IP.pdf?t=202508180935580
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/City%20Council/Weekly%20Information%20Packets/2024/Packet/3.29.24%20IP.pdf?t=202508180935580
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/City Council/Weekly Information Packets/2024/Packet/3.8.24 IP.pdf?t=202508180935580
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/City%20Council/Weekly%20Information%20Packets/2024/Packet/3.8.24%20IP.pdf?t=202508180935580
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/City Council/Weekly Information Packets/2024/Packet/4.12.24 IP.pdf?t=202508180935580
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/City%20Council/Weekly%20Information%20Packets/2024/Packet/4.12.24%20IP.pdf?t=202508180935580
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/City Council/Weekly Information Packets/2024/Packet/4.19.24 IP.pdf?t=202508180935580
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/City%20Council/Weekly%20Information%20Packets/2024/Packet/4.19.24%20IP.pdf?t=202508180935580
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/City Council/Weekly Information Packets/2024/Packet/4.26.24 IP.pdf?t=202508180935580
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/City%20Council/Weekly%20Information%20Packets/2024/Packet/4.26.24%20IP.pdf?t=202508180935580
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/City Council/Weekly Information Packets/2024/Packet/4.5.24 IP.pdf?t=202508180935580
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/City%20Council/Weekly%20Information%20Packets/2024/Packet/4.5.24%20IP.pdf?t=202508180935580
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/City Council/Weekly Information Packets/2024/Packet/5.10.24 IP.pdf?t=202508180935580
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/City%20Council/Weekly%20Information%20Packets/2024/Packet/5.10.24%20IP.pdf?t=202508180935580
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/City Council/Weekly Information Packets/2024/Packet/5.17.24 IP1.pdf?t=202508180935580
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/City%20Council/Weekly%20Information%20Packets/2024/Packet/5.17.24%20IP1.pdf?t=202508180935580
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/City Council/Weekly Information Packets/2024/Packet/5.24.24 IP.pdf?t=202508180935580
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/City%20Council/Weekly%20Information%20Packets/2024/Packet/5.24.24%20IP.pdf?t=202508180935580
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/City Council/Weekly Information Packets/2024/Packet/5.31.24 IP.pdf?t=202508180935580
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/City%20Council/Weekly%20Information%20Packets/2024/Packet/5.31.24%20IP.pdf?t=202508180935580
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/City Council/Weekly Information Packets/2024/Packet/6.14.24 IP.pdf?t=202508180935580
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/City%20Council/Weekly%20Information%20Packets/2024/Packet/6.14.24%20IP.pdf?t=202508180935580
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/City Council/Weekly Information Packets/2024/Packet/6.21.24 IP1.pdf?t=202508180935580
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/City%20Council/Weekly%20Information%20Packets/2024/Packet/6.21.24%20IP1.pdf?t=202508180935580
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/City Council/Weekly Information Packets/2024/Packet/6.26.24 IP.pdf?t=202508180935580
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/City%20Council/Weekly%20Information%20Packets/2024/Packet/6.26.24%20IP.pdf?t=202508180935580
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/City Council/Weekly Information Packets/2024/Packet/7.12.24 IP.pdf?t=202508180935580
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/City%20Council/Weekly%20Information%20Packets/2024/Packet/7.12.24%20IP.pdf?t=202508180935580
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/City Council/Weekly Information Packets/2024/Packet/7.26.24 IP.pdf?t=202508180935580
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/City%20Council/Weekly%20Information%20Packets/2024/Packet/7.26.24%20IP.pdf?t=202508180935580
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/City Council/Weekly Information Packets/2024/Packet/7.5.24 IP.pdf?t=202508180935580
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/City%20Council/Weekly%20Information%20Packets/2024/Packet/7.5.24%20IP.pdf?t=202508180935580
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/City Council/Weekly Information Packets/2024/Packet/8.23.24 IP.pdf?t=202508180935580
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/City%20Council/Weekly%20Information%20Packets/2024/Packet/8.23.24%20IP.pdf?t=202508180935580
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/City Council/Weekly Information Packets/2024/Packet/8.30.24 IP.pdf?t=202508180935580
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/City%20Council/Weekly%20Information%20Packets/2024/Packet/8.30.24%20IP.pdf?t=202508180935580
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/City Council/Weekly Information Packets/2024/Packet/8.9.24 IP.pdf?t=202508180935580
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/City%20Council/Weekly%20Information%20Packets/2024/Packet/8.9.24%20IP.pdf?t=202508180935580
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/City Council/Weekly Information Packets/2024/Packet/9.13.24 IP.pdf?t=202508180935580
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/City%20Council/Weekly%20Information%20Packets/2024/Packet/9.13.24%20IP.pdf?t=202508180935580
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/City Council/Weekly Information Packets/2024/Packet/9.27.24 IP.pdf?t=202508180935580
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/City%20Council/Weekly%20Information%20Packets/2024/Packet/9.27.24%20IP.pdf?t=202508180935580
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/City Council/Weekly Information Packets/2024/Packet/9.6.24 IP.pdf?t=202508180935580
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/City%20Council/Weekly%20Information%20Packets/2024/Packet/9.6.24%20IP.pdf?t=202508180935580
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/City Council/Weekly Information Packets/2025/Packet/05-16-25 IP.pdf?t=202508180935520
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/City%20Council/Weekly%20Information%20Packets/2025/Packet/05-16-25%20IP.pdf?t=202508180935520
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/City Council/Weekly Information Packets/2025/Packet/06.06.25 Info Packet.pdf?t=202508180935530
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/City%20Council/Weekly%20Information%20Packets/2025/Packet/06.06.25%20Info%20Packet.pdf?t=202508180935530
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/City Council/Weekly Information Packets/2025/Packet/1.10.25 IP.pdf?t=202508180935540
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/City%20Council/Weekly%20Information%20Packets/2025/Packet/1.10.25%20IP.pdf?t=202508180935540
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/City Council/Weekly Information Packets/2025/Packet/1.17.25 IP.pdf?t=202508180935540
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/City%20Council/Weekly%20Information%20Packets/2025/Packet/1.17.25%20IP.pdf?t=202508180935540
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/City Council/Weekly Information Packets/2025/Packet/1.24.25 IP.pdf?t=202508180935550
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/City%20Council/Weekly%20Information%20Packets/2025/Packet/1.24.25%20IP.pdf?t=202508180935550
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/City Council/Weekly Information Packets/2025/Packet/1.31.25 IP.pdf?t=202508180935550
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/City%20Council/Weekly%20Information%20Packets/2025/Packet/1.31.25%20IP.pdf?t=202508180935550
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/City Council/Weekly Information Packets/2025/Packet/2.14.25 IP.pdf?t=202508180935560
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/City%20Council/Weekly%20Information%20Packets/2025/Packet/2.14.25%20IP.pdf?t=202508180935560
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/City Council/Weekly Information Packets/2025/Packet/2.21.25 IP.pdf?t=202508180935560
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/City%20Council/Weekly%20Information%20Packets/2025/Packet/2.21.25%20IP.pdf?t=202508180935560
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/City Council/Weekly Information Packets/2025/Packet/2.28.25 IP.pdf?t=202508180935560
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/City%20Council/Weekly%20Information%20Packets/2025/Packet/2.28.25%20IP.pdf?t=202508180935560
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/City Council/Weekly Information Packets/2025/Packet/2.7.25 IP.pdf?t=202508180935560
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/City%20Council/Weekly%20Information%20Packets/2025/Packet/2.7.25%20IP.pdf?t=202508180935560
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/City Council/Weekly Information Packets/2025/Packet/3.14.25 IP.pdf?t=202508180935580
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/City%20Council/Weekly%20Information%20Packets/2025/Packet/3.14.25%20IP.pdf?t=202508180935580
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/City Council/Weekly Information Packets/2025/Packet/3.21.25 IP.pdf?t=202508180935580
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/City%20Council/Weekly%20Information%20Packets/2025/Packet/3.21.25%20IP.pdf?t=202508180935580
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/City Council/Weekly Information Packets/2025/Packet/3.28.25 IP.pdf?t=202508180935580
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/City%20Council/Weekly%20Information%20Packets/2025/Packet/3.28.25%20IP.pdf?t=202508180935580
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/City Council/Weekly Information Packets/2025/Packet/3.7.25 IP.pdf?t=202508180935580
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/City%20Council/Weekly%20Information%20Packets/2025/Packet/3.7.25%20IP.pdf?t=202508180935580
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/City Council/Weekly Information Packets/2025/Packet/4.11.25 IP.pdf?t=202508180935580
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/City%20Council/Weekly%20Information%20Packets/2025/Packet/4.11.25%20IP.pdf?t=202508180935580
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/City Council/Weekly Information Packets/2025/Packet/4.18.25 IP.pdf?t=202508180935580
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/City%20Council/Weekly%20Information%20Packets/2025/Packet/4.18.25%20IP.pdf?t=202508180935580
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/City Council/Weekly Information Packets/2025/Packet/4.25.25 IP.pdf?t=202508180935580
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/City%20Council/Weekly%20Information%20Packets/2025/Packet/4.25.25%20IP.pdf?t=202508180935580
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/City Council/Weekly Information Packets/2025/Packet/4.4.25 IP.pdf?t=202508180935580
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/City%20Council/Weekly%20Information%20Packets/2025/Packet/4.4.25%20IP.pdf?t=202508180935580
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/City Council/Weekly Information Packets/2025/Packet/5.2.25 IP.pdf?t=202508180935580
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/City%20Council/Weekly%20Information%20Packets/2025/Packet/5.2.25%20IP.pdf?t=202508180935580
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/City Council/Weekly Information Packets/2025/Packet/5.23.25 IP.pdf?t=202508180935580
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/City%20Council/Weekly%20Information%20Packets/2025/Packet/5.23.25%20IP.pdf?t=202508180935580
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/City Council/Weekly Information Packets/2025/Packet/5.30.25 IP.pdf?t=202508180935580
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/City%20Council/Weekly%20Information%20Packets/2025/Packet/5.30.25%20IP.pdf?t=202508180935580
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/City Council/Weekly Information Packets/2025/Packet/5.9.25 IP.pdf?t=202508180935580
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/City%20Council/Weekly%20Information%20Packets/2025/Packet/5.9.25%20IP.pdf?t=202508180935580
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/City Council/Weekly Information Packets/2025/Packet/6.13.25 IP.pdf?t=202508180935580
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/City%20Council/Weekly%20Information%20Packets/2025/Packet/6.13.25%20IP.pdf?t=202508180935580
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/City Council/Weekly Information Packets/2025/Packet/6.27.25 IP.pdf?t=202508180935580
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/City%20Council/Weekly%20Information%20Packets/2025/Packet/6.27.25%20IP.pdf?t=202508180935580
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/City Council/Weekly Information Packets/2025/Packet/7.3.25 IP.pdf?t=202508180935580
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/City%20Council/Weekly%20Information%20Packets/2025/Packet/7.3.25%20IP.pdf?t=202508180935580
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/Finance/CAPITAL BOOK - FY 2026 - WORK SESSION - 25 03 04.pdf?t=202508180936010
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/Finance/CAPITAL%20BOOK%20-%20FY%202026%20-%20WORK%20SESSION%20-%2025%2003%2004.pdf?t=202508180936010
+- **robots_refused** — https://cms2.revize.com/revize/casperwy/Documents/Government/Finance/Current%20Budget%20Year/FY%202027%20City%20of%20Casper%20Adopted%20Budget.pdf?t=202609111747070
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/Finance/Current%20Budget%20Year/FY%202027%20City%20of%20Casper%20Adopted%20Budget.pdf?t=202609111747070
+- **robots_refused** — https://cms2.revize.com/revize/casperwy/Documents/Government/Finance/Current%20Budget%20Year/FY2026%20Adopted%20Budget.pdf
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/Finance/Current%20Budget%20Year/FY2026%20Adopted%20Budget.pdf
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/Finance/Current Budget Year/FY25 Budget Adopted.pdf
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/Finance/Current%20Budget%20Year/FY25%20Budget%20Adopted.pdf
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/Finance/Fiscal Year 2024 Casper ACFR.pdf?t=202508180936050
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/Finance/Fiscal%20Year%202024%20Casper%20ACFR.pdf?t=202508180936050
+- **robots_refused** — https://cms2.revize.com/revize/casperwy/Documents/Government/Finance/Fiscal%20Year%202025%20Casper%20ACFR.pdf?t=202603131402130&t=202603131402130
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/Finance/Fiscal%20Year%202025%20Casper%20ACFR.pdf?t=202603131402130&t=202603131402130
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/Finance/Five Year Capital Improvement Plan/Capital Book - Adopted - FY25 - 24 07 22.pdf?t=202508180936010
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/Finance/Five%20Year%20Capital%20Improvement%20Plan/Capital%20Book%20-%20Adopted%20-%20FY25%20-%2024%2007%2022.pdf?t=202508180936010
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/Finance/Five Year Capital Improvement Plan/CAPITAL BOOK - FY 2026 - WORK SESSION - 25 03 04.pdf?t=202508180936010
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/Finance/Five%20Year%20Capital%20Improvement%20Plan/CAPITAL%20BOOK%20-%20FY%202026%20-%20WORK%20SESSION%20-%2025%2003%2004.pdf?t=202508180936010
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/Finance/FY26 Proposed Budget.pdf?t=202508180936050
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/Finance/FY26%20Proposed%20Budget.pdf?t=202508180936050
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/Finance/Monthly Financial Reports/April 2025 Financial Report.pdf?t=202508180936000
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/Finance/Monthly%20Financial%20Reports/April%202025%20Financial%20Report.pdf?t=202508180936000
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/Finance/Monthly Financial Reports/August 2024 Financial Report.pdf?t=202508180936000
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/Finance/Monthly%20Financial%20Reports/August%202024%20Financial%20Report.pdf?t=202508180936000
+- **robots_refused** — https://cms2.revize.com/revize/casperwy/Documents/Government/Finance/Monthly%20Financial%20Reports/August%202025%20Financial%20Report.pdf
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/Finance/Monthly%20Financial%20Reports/August%202025%20Financial%20Report.pdf
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/Finance/Monthly Financial Reports/Council Financial Reports_Dec 2024.pdf?t=202508180936030
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/Finance/Monthly%20Financial%20Reports/Council%20Financial%20Reports_Dec%202024.pdf?t=202508180936030
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/Finance/Monthly Financial Reports/Council Financial Reports_Working2-May2025.pdf?t=202508180936030
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/Finance/Monthly%20Financial%20Reports/Council%20Financial%20Reports_Working2-May2025.pdf?t=202508180936030
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/Finance/Monthly Financial Reports/February 2025 Financial Report.pdf?t=202508180936040
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/Finance/Monthly%20Financial%20Reports/February%202025%20Financial%20Report.pdf?t=202508180936040
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/Finance/Monthly Financial Reports/January 2025 Financial Report.pdf?t=202508180936060
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/Finance/Monthly%20Financial%20Reports/January%202025%20Financial%20Report.pdf?t=202508180936060
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/Finance/Monthly Financial Reports/July 2024 - Financial Report.pdf?t=202508180936070
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/Finance/Monthly%20Financial%20Reports/July%202024%20-%20Financial%20Report.pdf?t=202508180936070
+- **robots_refused** — https://cms2.revize.com/revize/casperwy/Documents/Government/Finance/Monthly%20Financial%20Reports/July%202025-%20Financial%20Report.pdf
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/Finance/Monthly%20Financial%20Reports/July%202025-%20Financial%20Report.pdf
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/Finance/Monthly Financial Reports/March 2025 Financial Report.pdf?t=202508180936070
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/Finance/Monthly%20Financial%20Reports/March%202025%20Financial%20Report.pdf?t=202508180936070
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/Finance/Monthly Financial Reports/November 2024 Financial Reports.pdf?t=202508180936090
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/Finance/Monthly%20Financial%20Reports/November%202024%20Financial%20Reports.pdf?t=202508180936090
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/Finance/Monthly Financial Reports/October 2024 Financial Reports.pdf?t=202508180936090
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/Finance/Monthly%20Financial%20Reports/October%202024%20Financial%20Reports.pdf?t=202508180936090
+- **robots_refused** — https://cms2.revize.com/revize/casperwy/Documents/Government/Finance/Monthly%20Financial%20Reports/October%202025%20Financial%20Report.pdf
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/Finance/Monthly%20Financial%20Reports/October%202025%20Financial%20Report.pdf
+- **failed** — https://www.casperwy.gov/Documents/Government/Finance/Monthly Financial Reports/September 2024 Financial Report.pdf?t=202508180936120
+  - reason: <urlopen error _ssl.c:994: The handshake operation timed out>
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/Finance/Previous Years Financial Documents/2020 City of Casper Audited Financial Statements.pdf?t=202508180935570
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/Finance/Previous%20Years%20Financial%20Documents/2020%20City%20of%20Casper%20Audited%20Financial%20Statements.pdf?t=202508180935570
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/Finance/Previous Years Financial Documents/2021 FINAL Financial SECURE.pdf?t=202508180935570
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/Finance/Previous%20Years%20Financial%20Documents/2021%20FINAL%20Financial%20SECURE.pdf?t=202508180935570
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/Finance/Previous Years Financial Documents/2023 City of Casper Adopted Budget.pdf?t=202508180935570
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/Finance/Previous%20Years%20Financial%20Documents/2023%20City%20of%20Casper%20Adopted%20Budget.pdf?t=202508180935570
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/Finance/Previous Years Financial Documents/Adopted Budget FY21.pdf?t=202508180935590
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/Finance/Previous%20Years%20Financial%20Documents/Adopted%20Budget%20FY21.pdf?t=202508180935590
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/Finance/Previous Years Financial Documents/April 2024 Financial Report.pdf?t=202508180936000
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/Finance/Previous%20Years%20Financial%20Documents/April%202024%20Financial%20Report.pdf?t=202508180936000
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/Finance/Previous Years Financial Documents/August 2023 - Financial Report.pdf?t=202508180936000
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/Finance/Previous%20Years%20Financial%20Documents/August%202023%20-%20Financial%20Report.pdf?t=202508180936000
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/Finance/Previous Years Financial Documents/Budget Book FY22 - Adopted.pdf?t=202508180936000
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/Finance/Previous%20Years%20Financial%20Documents/Budget%20Book%20FY22%20-%20Adopted.pdf?t=202508180936000
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/Finance/Previous Years Financial Documents/December 2023 Financial Report.pdf?t=202508180936030
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/Finance/Previous%20Years%20Financial%20Documents/December%202023%20Financial%20Report.pdf?t=202508180936030
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/Finance/Previous Years Financial Documents/February 2024 - Financial Report.pdf?t=202508180936040
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/Finance/Previous%20Years%20Financial%20Documents/February%202024%20-%20Financial%20Report.pdf?t=202508180936040
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/Finance/Previous Years Financial Documents/Fiscal Year 2024 Casper ACFR.pdf?t=202508180936050
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/Finance/Previous%20Years%20Financial%20Documents/Fiscal%20Year%202024%20Casper%20ACFR.pdf?t=202508180936050
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/Finance/Previous Years Financial Documents/FY 22 Audited Financial Report.pdf?t=202508180936050
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/Finance/Previous%20Years%20Financial%20Documents/FY%2022%20Audited%20Financial%20Report.pdf?t=202508180936050
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/Finance/Previous Years Financial Documents/FY 23 Audited Financial Statements City of Casper - FINAL FS.pdf?t=202508180936050
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/Finance/Previous%20Years%20Financial%20Documents/FY%2023%20Audited%20Financial%20Statements%20City%20of%20Casper%20-%20FINAL%20FS.pdf?t=202508180936050
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/Finance/Previous Years Financial Documents/FY24 Adopted Budget -final.pdf?t=202508180936050
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/Finance/Previous%20Years%20Financial%20Documents/FY24%20Adopted%20Budget%20-final.pdf?t=202508180936050
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/Finance/Previous Years Financial Documents/FY25 Budget Adopted.pdf?t=202508180936050
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/Finance/Previous%20Years%20Financial%20Documents/FY25%20Budget%20Adopted.pdf?t=202508180936050
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/Finance/Previous Years Financial Documents/January 2024 Financial Report.pdf?t=202508180936060
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/Finance/Previous%20Years%20Financial%20Documents/January%202024%20Financial%20Report.pdf?t=202508180936060
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/Finance/Previous Years Financial Documents/July 2023 - Financial Report.pdf?t=202508180936060
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/Finance/Previous%20Years%20Financial%20Documents/July%202023%20-%20Financial%20Report.pdf?t=202508180936060
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/Finance/Previous Years Financial Documents/March 2024 - Financial Report.pdf?t=202508180936070
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/Finance/Previous%20Years%20Financial%20Documents/March%202024%20-%20Financial%20Report.pdf?t=202508180936070
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/Finance/Previous Years Financial Documents/May 2024 Financial Report.pdf?t=202508180936070
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/Finance/Previous%20Years%20Financial%20Documents/May%202024%20Financial%20Report.pdf?t=202508180936070
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/Finance/Previous Years Financial Documents/November 2023 - Financial Report.pdf?t=202508180936090
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/Finance/Previous%20Years%20Financial%20Documents/November%202023%20-%20Financial%20Report.pdf?t=202508180936090
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/Finance/Previous Years Financial Documents/October 2023 - Financial Report.pdf?t=202508180936090
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/Finance/Previous%20Years%20Financial%20Documents/October%202023%20-%20Financial%20Report.pdf?t=202508180936090
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/Finance/Previous Years Financial Documents/September 2023 - Financial Report.pdf?t=202508180936120
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/Finance/Previous%20Years%20Financial%20Documents/September%202023%20-%20Financial%20Report.pdf?t=202508180936120
+- **robots_refused** — https://cms2.revize.com/revize/casperwy/Documents/Government/Finance/TRIB%20AD%20FOR%20BREEZY%20BBQ.rtf
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/Finance/TRIB%20AD%20FOR%20BREEZY%20BBQ.rtf
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/Human Resources/Job Seekers/How do I apply sign up for job alerts.pdf?t=202508180936060
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/Human%20Resources/Job%20Seekers/How%20do%20I%20apply%20sign%20up%20for%20job%20alerts.pdf?t=202508180936060
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/Human Resources/Job Seekers/How to apply for a job.pdf?t=202508180936060
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/Human%20Resources/Job%20Seekers/How%20to%20apply%20for%20a%20job.pdf?t=202508180936060
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/Human Resources/Job Seekers/job-fair-flyer.pdf?t=202508201828280
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/Human%20Resources/Job%20Seekers/job-fair-flyer.pdf?t=202508201828280
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/Human Resources/Job Seekers/Minors Reference Sheet 2.6.2025.pdf?t=202508180936080
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/Human%20Resources/Job%20Seekers/Minors%20Reference%20Sheet%202.6.2025.pdf?t=202508180936080
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/Human Resources/Job Seekers/Why the City of Casper.pdf?t=202508180936160
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/Human%20Resources/Job%20Seekers/Why%20the%20City%20of%20Casper.pdf?t=202508180936160
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/MPO/Approved TIP with signatures.pdf?t=202508180936000
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/MPO/Approved%20TIP%20with%20signatures.pdf?t=202508180936000
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/MPO/Casper Parking Plan/DRAFT Casper Urban Center Parking Plan.pdf?t=202508180936040
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/MPO/Casper%20Parking%20Plan/DRAFT%20Casper%20Urban%20Center%20Parking%20Plan.pdf?t=202508180936040
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/MPO/Casper Parking Plan/DRAFT Executive Summary.pdf?t=202508180936040
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/MPO/Casper%20Parking%20Plan/DRAFT%20Executive%20Summary.pdf?t=202508180936040
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/MPO/Casper Parking Plan/Initial Parking Plan RFP.pdf?t=202508180936060
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/MPO/Casper%20Parking%20Plan/Initial%20Parking%20Plan%20RFP.pdf?t=202508180936060
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/MPO/Casper Parking Plan/Open House Materials - 2_13_2018.pdf?t=202508180936100
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/MPO/Casper%20Parking%20Plan/Open%20House%20Materials%20-%202_13_2018.pdf?t=202508180936100
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/MPO/Casper Parking Plan/Parking and Economic Development White Paper.pdf?t=202508180936100
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/MPO/Casper%20Parking%20Plan/Parking%20and%20Economic%20Development%20White%20Paper.pdf?t=202508180936100
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/MPO/Casper Parking Plan/Parking Plan Consultant Contract.pdf?t=202508180936100
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/MPO/Casper%20Parking%20Plan/Parking%20Plan%20Consultant%20Contract.pdf?t=202508180936100
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/MPO/Casper Parking Plan/Presentation to City Council - 2_13_2018.pdf?t=202508180936110
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/MPO/Casper%20Parking%20Plan/Presentation%20to%20City%20Council%20-%202_13_2018.pdf?t=202508180936110
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/MPO/Casper Parking Plan/Project Kickoff Presentation - 12_13_2017.pdf?t=202508180936110
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/MPO/Casper%20Parking%20Plan/Project%20Kickoff%20Presentation%20-%2012_13_2017.pdf?t=202508180936110
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/MPO/Casper Parking Plan/Supply-Demand Assessment Draft.pdf?t=202508180936130
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/MPO/Casper%20Parking%20Plan/Supply-Demand%20Assessment%20Draft.pdf?t=202508180936130
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/MPO/Casper Parking Plan/Town Hall Meeting Notes - 12_13_2017.pdf?t=202508180936140
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/MPO/Casper%20Parking%20Plan/Town%20Hall%20Meeting%20Notes%20-%2012_13_2017.pdf?t=202508180936140
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/MPO/Connecting Crossroads Final Plan FINAL_v4_reduced.pdf?t=202508180936030
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/MPO/Connecting%20Crossroads%20Final%20Plan%20FINAL_v4_reduced.pdf?t=202508180936030
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/MPO/FT24047 FAIN letter.pdf?t=202508180936050
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/MPO/FT24047%20FAIN%20letter.pdf?t=202508180936050
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/MPO/FY 24UPWP Final.pdf?t=202508180936050
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/MPO/FY%2024UPWP%20Final.pdf?t=202508180936050
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/MPO/FY22 - FY25 MTIP Casper Area MPO signed.pdf?t=202508180936050
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/MPO/FY22%20-%20FY25%20MTIP%20Casper%20Area%20MPO%20signed.pdf?t=202508180936050
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/MPO/FY22 UPWP FINAL.pdf?t=202508180936050
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/MPO/FY22%20UPWP%20FINAL.pdf?t=202508180936050
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/MPO/FY23 UPWP Final.pdf?t=202508180936050
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/MPO/FY23%20UPWP%20Final.pdf?t=202508180936050
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/MPO/FY24 - FY27 MTIP Casper Area MPO final signed2.pdf?t=202508180936050
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/MPO/FY24%20-%20FY27%20MTIP%20Casper%20Area%20MPO%20final%20signed2.pdf?t=202508180936050
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/MPO/Fy24-FY27 MTIP Amendment with signatures.pdf?t=202508180936050
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/MPO/Fy24-FY27%20MTIP%20Amendment%20with%20signatures.pdf?t=202508180936050
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/MPO/FY25 UPWP FINAL FHA changes.pdf?t=202508180936050
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/MPO/FY25%20UPWP%20FINAL%20FHA%20changes.pdf?t=202508180936050
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/MPO/FY26 UPWP.pdf?t=202508180936050
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/MPO/FY26%20UPWP.pdf?t=202508180936050
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/MPO/Governing Documents/Casper Area 2021 PPP Combined Reduced.pdf?t=202508180936010
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/MPO/Governing%20Documents/Casper%20Area%202021%20PPP%20Combined%20Reduced.pdf?t=202508180936010
+- **robots_refused** — https://cms2.revize.com/revize/casperwy/Documents/Government/MPO/Governing%20Documents/Casper%20Navigating%202055_Final%20Plan%2020250821.pdf
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/MPO/Governing%20Documents/Casper%20Navigating%202055_Final%20Plan%2020250821.pdf
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/MPO/Governing Documents/FT24047 FAIN letter.pdf?t=202508180936050
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/MPO/Governing%20Documents/FT24047%20FAIN%20letter.pdf?t=202508180936050
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/MPO/Governing Documents/FY24 - FY27 MTIP Casper Area MPO final signed2.pdf?t=202508180936050
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/MPO/Governing%20Documents/FY24%20-%20FY27%20MTIP%20Casper%20Area%20MPO%20final%20signed2.pdf?t=202508180936050
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/MPO/Governing Documents/FY24 Annual Performance Report.pdf
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/MPO/Governing%20Documents/FY24%20Annual%20Performance%20Report.pdf
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/MPO/Governing Documents/Fy24-FY27 MTIP Amendment with signatures.pdf?t=202508180936050
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/MPO/Governing%20Documents/Fy24-FY27%20MTIP%20Amendment%20with%20signatures.pdf?t=202508180936050
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/MPO/Governing Documents/FY25 UPWP FINAL FHA changes.pdf?t=202508180936050
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/MPO/Governing%20Documents/FY25%20UPWP%20FINAL%20FHA%20changes.pdf?t=202508180936050
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/MPO/Governing Documents/Non disccrimination Statement.pdf?t=202508180936090
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/MPO/Governing%20Documents/Non%20disccrimination%20Statement.pdf?t=202508180936090
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/MPO/Governing Documents/Signed Title VI Program 2019.pdf?t=202508180936120
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/MPO/Governing%20Documents/Signed%20Title%20VI%20Program%202019.pdf?t=202508180936120
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/MPO/Governing Documents/Statement of Rights.pdf?t=202508180936130
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/MPO/Governing%20Documents/Statement%20of%20Rights.pdf?t=202508180936130
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/MPO/Governing Documents/Title VI Complaint Form.pdf?t=202508180936140
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/MPO/Governing%20Documents/Title%20VI%20Complaint%20Form.pdf?t=202508180936140
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/MPO/Governing Documents/Title VI Complaint Process.pdf?t=202508201403300
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/MPO/Governing%20Documents/Title%20VI%20Complaint%20Process.pdf?t=202508201403300
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/MPO/Governing Documents/UPWP Budget Revision FY25.pdf?t=202508180936150
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/MPO/Governing%20Documents/UPWP%20Budget%20Revision%20FY25.pdf?t=202508180936150
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/MPO/Master Agreement with All Signatures.pdf?t=202508201342570
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/MPO/Master%20Agreement%20with%20All%20Signatures.pdf?t=202508201342570
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/MPO/mem_RobertsonRd_Meeting1Summary_v3_web.pdf?t=202508201322180
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/MPO/mem_RobertsonRd_Meeting1Summary_v3_web.pdf?t=202508201322180
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/MPO/MPO_Area.pdf?t=202508180936080
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/MPO/MPO_Area.pdf?t=202508180936080
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/MPO/Past Project Index/14050_Final Report_sm_063015.pdf?t=202508180935560
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/MPO/Past%20Project%20Index/14050_Final%20Report_sm_063015.pdf?t=202508180935560
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/MPO/Past Project Index/20120119_Bar_Nunn_Sub_Area_Planning_Study.pdf?t=202508180935560
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/MPO/Past%20Project%20Index/20120119_Bar_Nunn_Sub_Area_Planning_Study.pdf?t=202508180935560
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/MPO/Past Project Index/2015 TDP Update Final.pdf?t=202508180935560
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/MPO/Past%20Project%20Index/2015%20TDP%20Update%20Final.pdf?t=202508180935560
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/MPO/Past Project Index/2015 Traffic Counts Report for website.pdf?t=202508180935560
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/MPO/Past%20Project%20Index/2015%20Traffic%20Counts%20Report%20for%20website.pdf?t=202508180935560
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/MPO/Past Project Index/2016 Traffic COunts Report for website.pdf?t=202508180935560
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/MPO/Past%20Project%20Index/2016%20Traffic%20COunts%20Report%20for%20website.pdf?t=202508180935560
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/MPO/Past Project Index/2017 Traffic Counts Report for website.pdf?t=202508180935560
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/MPO/Past%20Project%20Index/2017%20Traffic%20Counts%20Report%20for%20website.pdf?t=202508180935560
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/MPO/Past Project Index/2018 Casper MPO_Recap.pdf?t=202508180935570
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/MPO/Past%20Project%20Index/2018%20Casper%20MPO_Recap.pdf?t=202508180935570
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/MPO/Past Project Index/2020_0401_CasperWyo_WayfindingBook_Reduced.pdf?t=202508180935570
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/MPO/Past%20Project%20Index/2020_0401_CasperWyo_WayfindingBook_Reduced.pdf?t=202508180935570
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/MPO/Past Project Index/2022_Bar Nunn Streetsacpe Revitalization Plan FINAL Reduced.pdf?t=202508180935570
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/MPO/Past%20Project%20Index/2022_Bar%20Nunn%20Streetsacpe%20Revitalization%20Plan%20FINAL%20Reduced.pdf?t=202508180935570
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/MPO/Past Project Index/2023 Traffic Counts.pdf?t=202508180935570
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/MPO/Past%20Project%20Index/2023%20Traffic%20Counts.pdf?t=202508180935570
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/MPO/Past Project Index/7-20-23_CAT Electric Fleet Conversion Study_FINAL.pdf?t=202508180935580
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/MPO/Past%20Project%20Index/7-20-23_CAT%20Electric%20Fleet%20Conversion%20Study_FINAL.pdf?t=202508180935580
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/MPO/Past Project Index/Antelope Drive and Salt Creek Highway Access Study and Plan Final.pdf?t=202508180935590
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/MPO/Past%20Project%20Index/Antelope%20Drive%20and%20Salt%20Creek%20Highway%20Access%20Study%20and%20Plan%20Final.pdf?t=202508180935590
+- **robots_refused** — https://cms2.revize.com/revize/casperwy/Documents/Government/MPO/Past%20Project%20Index/app_RobertsonRd_Corridor_2025-Nov.pdf
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/MPO/Past%20Project%20Index/app_RobertsonRd_Corridor_2025-Nov.pdf
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/MPO/Past Project Index/Bar Nunn Interchange Feasibility Study.pdf?t=202508180936000
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/MPO/Past%20Project%20Index/Bar%20Nunn%20Interchange%20Feasibility%20Study.pdf?t=202508180936000
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/MPO/Past Project Index/Bar Nunn Traffic Study - Draft Report.pdf?t=202508180936000
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/MPO/Past%20Project%20Index/Bar%20Nunn%20Traffic%20Study%20-%20Draft%20Report.pdf?t=202508180936000
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/MPO/Past Project Index/Beverly & 2nd Intersection Study 2013.pdf?t=202508180936000
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/MPO/Past%20Project%20Index/Beverly%20&%202nd%20Intersection%20Study%202013.pdf?t=202508180936000
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/MPO/Past Project Index/Casper 15th-21st Subarea Study 2013.pdf?t=202508180936010
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/MPO/Past%20Project%20Index/Casper%2015th-21st%20Subarea%20Study%202013.pdf?t=202508180936010
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/MPO/Past Project Index/Casper Area Bicycle and Pedestrian Master Plan Appendices.pdf?t=202508180936010
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/MPO/Past%20Project%20Index/Casper%20Area%20Bicycle%20and%20Pedestrian%20Master%20Plan%20Appendices.pdf?t=202508180936010
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/MPO/Past Project Index/Casper Area Bicycle and Pedestrian Master Plan.pdf?t=202508180936010
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/MPO/Past%20Project%20Index/Casper%20Area%20Bicycle%20and%20Pedestrian%20Master%20Plan.pdf?t=202508180936010
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/MPO/Past Project Index/Casper Area Trails, Path, and Bikeway Plan 2013.pdf?t=202508180936010
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/MPO/Past%20Project%20Index/Casper%20Area%20Trails,%20Path,%20and%20Bikeway%20Plan%202013.pdf?t=202508180936010
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/MPO/Past Project Index/Casper Complete Streets Plan and Policy Appendix.pdf?t=202508180936010
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/MPO/Past%20Project%20Index/Casper%20Complete%20Streets%20Plan%20and%20Policy%20Appendix.pdf?t=202508180936010
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/MPO/Past Project Index/Casper Fare Study Final Report.pdf?t=202508180936010
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/MPO/Past%20Project%20Index/Casper%20Fare%20Study%20Final%20Report.pdf?t=202508180936010
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/MPO/Past Project Index/Casper High Hazard Intersection Study Final Report 4-9-09.pdf?t=202508180936010
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/MPO/Past%20Project%20Index/Casper%20High%20Hazard%20Intersection%20Study%20Final%20Report%204-9-09.pdf?t=202508180936010
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/MPO/Past Project Index/Casper Impact Fee Feasiblity Study July 23 Final.pdf?t=202508180936010
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/MPO/Past%20Project%20Index/Casper%20Impact%20Fee%20Feasiblity%20Study%20July%2023%20Final.pdf?t=202508180936010
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/MPO/Past Project Index/Casper Rail-Trail_Report_FINAL v9.pdf?t=202508180936010
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/MPO/Past%20Project%20Index/Casper%20Rail-Trail_Report_FINAL%20v9.pdf?t=202508180936010
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/MPO/Past Project Index/Casper Streets Enhancement Study - Complete Document.pdf?t=202508180936010
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/MPO/Past%20Project%20Index/Casper%20Streets%20Enhancement%20Study%20-%20Complete%20Document.pdf?t=202508180936010
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/MPO/Past Project Index/Casper TSDP report FINAL.pdf?t=202508180936010
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/MPO/Past%20Project%20Index/Casper%20TSDP%20report%20FINAL.pdf?t=202508180936010
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/MPO/Past Project Index/CasperWY_SafeRoutesToSchool_final.pdf?t=202508180936010
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/MPO/Past%20Project%20Index/CasperWY_SafeRoutesToSchool_final.pdf?t=202508180936010
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/MPO/Past Project Index/Chamberlin Road Planning and Enviormental Linkage Study FINAL.pdf?t=202508180936010
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/MPO/Past%20Project%20Index/Chamberlin%20Road%20Planning%20and%20Enviormental%20Linkage%20Study%20FINAL.pdf?t=202508180936010
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/MPO/Past Project Index/Downtown Casper Two-Way Traffic Study FINAL.pdf?t=202508180936040
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/MPO/Past%20Project%20Index/Downtown%20Casper%20Two-Way%20Traffic%20Study%20FINAL.pdf?t=202508180936040
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/MPO/Past Project Index/Elkhorn Report_final.pdf?t=202508180936040
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/MPO/Past%20Project%20Index/Elkhorn%20Report_final.pdf?t=202508180936040
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/MPO/Past Project Index/Evansville-Final-reduced.pdf?t=202508180936040
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/MPO/Past%20Project%20Index/Evansville-Final-reduced.pdf?t=202508180936040
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/MPO/Past Project Index/Final Casper Routes and Schedule Analysis 1-6-17.pdf?t=202508180936040
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/MPO/Past%20Project%20Index/Final%20Casper%20Routes%20and%20Schedule%20Analysis%201-6-17.pdf?t=202508180936040
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/MPO/Past Project Index/Final Draft - Urban Center Parking Plan Report.pdf?t=202508180936040
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/MPO/Past%20Project%20Index/Final%20Draft%20-%20Urban%20Center%20Parking%20Plan%20Report.pdf?t=202508180936040
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/MPO/Past Project Index/FINAL East Yellowstone Intersection Study.pdf?t=202508180936040
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/MPO/Past%20Project%20Index/FINAL%20East%20Yellowstone%20Intersection%20Study.pdf?t=202508180936040
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/MPO/Past Project Index/Final Report Casper Signal Timing Study 4 5 16.pdf?t=202508180936040
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/MPO/Past%20Project%20Index/Final%20Report%20Casper%20Signal%20Timing%20Study%204%205%2016.pdf?t=202508180936040
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/MPO/Past Project Index/Final Texas Street Extension Corridor Report- reduced.pdf?t=202508180936040
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/MPO/Past%20Project%20Index/Final%20Texas%20Street%20Extension%20Corridor%20Report-%20reduced.pdf?t=202508180936040
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/MPO/Past Project Index/Highway 2026 Enhancement Study Dec 2008.pdf?t=202508180936060
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/MPO/Past%20Project%20Index/Highway%202026%20Enhancement%20Study%20Dec%202008.pdf?t=202508180936060
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/MPO/Past Project Index/Lathrop Road Traffic Study FINAL with Appendices.pdf?t=202508180936070
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/MPO/Past%20Project%20Index/Lathrop%20Road%20Traffic%20Study%20FINAL%20with%20Appendices.pdf?t=202508180936070
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/MPO/Past Project Index/Mills Main Street Corridor Study_Final Draft.pdf?t=202508180936080
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/MPO/Past%20Project%20Index/Mills%20Main%20Street%20Corridor%20Study_Final%20Draft.pdf?t=202508180936080
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/MPO/Past Project Index/Mills Platte River Trail Connectivity Study-FINAL.pdf?t=202508180936080
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/MPO/Past%20Project%20Index/Mills%20Platte%20River%20Trail%20Connectivity%20Study-FINAL.pdf?t=202508180936080
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/MPO/Past Project Index/North Platte Park Master Plan - Final (2023).pdf?t=202508180936090
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/MPO/Past%20Project%20Index/North%20Platte%20Park%20Master%20Plan%20-%20Final%20(2023).pdf?t=202508180936090
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/MPO/Past Project Index/Polaris PEL Report 2013.pdf?t=202508180936100
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/MPO/Past%20Project%20Index/Polaris%20PEL%20Report%202013.pdf?t=202508180936100
+- **failed** — https://www.casperwy.gov/Documents/Government/MPO/Past Project Index/Public Participation Plan FINAL.pdf?t=202508180936110
+  - reason: <urlopen error _ssl.c:994: The handshake operation timed out>
+- **robots_refused** — https://cms2.revize.com/revize/casperwy/Documents/Government/MPO/Past%20Project%20Index/rep_RobertsonRd_Corridor_2025-Nov.pdf?t=202602041123590&t=202602041123590
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/MPO/Past%20Project%20Index/rep_RobertsonRd_Corridor_2025-Nov.pdf?t=202602041123590&t=202602041123590
+- **robots_refused** — https://www.casperwy.gov/Documents/Government/MPO/Past Project Index/rep_w-app_Western_Gateway_Corridor_2023-0715.pdf?t=202508180936110
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/MPO/Past%20Project%20Index/rep_w-app_Western_Gateway_Corridor_2023-0715.pdf?t=202508180936110
 - **pending** — https://www.casperwy.gov/Documents/Government/MPO/Past Project Index/Salt Creek Report.pdf?t=202508180936120
   - reason: requeued under approved https://cms2.revize.com/revize/casperwy/ redirect rule
 - **pending** — https://www.casperwy.gov/Documents/Government/MPO/Past Project Index/Traffic Counts 2019 Master List.pdf?t=202508180936140
@@ -3544,6 +3542,10 @@ local path, SHA-256, size, fetch time, content type) is in [`manifest.json`](man
 
 - `documents/ARAJPB agendas and minutes/February 2026 Minutes.pdf` — 806.3 KiB
 - `documents/ARAJPB agendas and minutes/January 14, 2026 Board Minutes  signed.pdf` — 539.2 KiB
+
+### common — 1 documents (1.00 MiB)
+
+- `documents/common/pages/DisplayFile.aspx` — 1024.0 KiB
 
 ### misc — 3 documents (2.88 MiB)
 

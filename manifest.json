@@ -5,14 +5,14 @@
     "documents_page_url": "https://www.casperwy.gov/government/city_council/documents.php",
     "approved_redirect_prefix": "https://cms2.revize.com/revize/casperwy/"
   },
-  "generated_at": "2026-12-08T23:17:44+00:00",
+  "generated_at": "2026-12-10T02:36:21+00:00",
   "site_map": {
     "sitemaps_fetched": 0,
     "locs_total": 691,
     "sitemap_document_locs": 0,
     "sitemap_html_pages": 0,
     "sitemap_non_doc_skipped": 0,
-    "html_pages_scanned_total": 5,
+    "html_pages_scanned_total": 0,
     "html_pages_scanned_this_run": 0,
     "html_pages_remaining": 0,
     "documents_found": 1762,
@@ -26,31 +26,25 @@
     "max_new_documents": 0,
     "max_requests": 0,
     "max_run_bytes": 786432000,
-    "elapsed_seconds": 357.1,
-    "requests_made": 64,
+    "elapsed_seconds": 302.2,
+    "requests_made": 1,
     "requeued_external_skipped": 0,
-    "new_documents_archived": 5,
-    "new_bytes_archived": 54737042,
-    "skipped_already_archived": 6,
+    "new_documents_archived": 0,
+    "new_bytes_archived": 0,
+    "skipped_already_archived": 11,
     "budget_reached": false,
     "stop_reason": null,
     "needs_resume": false
   },
   "crawl_state": {
     "sweep_complete": true,
-    "scanned_pages": [
-      "www.casperwy.gov/./",
-      "www.casperwy.gov/government/city_council/agendas_minutes.php",
-      "www.casperwy.gov/government/city_council/documents.php",
-      "www.casperwy.gov/government/city_council/index.php",
-      "www.casperwy.gov/government/index.php"
-    ]
+    "scanned_pages": []
   },
   "summary": {
     "archived": 11,
     "robots_refused": 1748,
-    "oversized": 1,
-    "failed": 2
+    "oversized": 2,
+    "failed": 1
   },
   "total_archived_bytes": 60186373,
   "documents": [
@@ -280,9 +274,9 @@
     },
     {
       "url": "https://www.casperwy.gov/common/pages/DownloadFileByUrl.aspx?key=q8wvIL13MxpByBgLCWf%2fq6gHfBDwagLt9ZLL%2fxE2cMPW3cf6j2vVz5uMjibUfqzOv%2bAf8Kqt1LSGUG1Gu8jJWPmfKrPgra3TI9av4lvKiShEd1PMPncbV77B2S6NBT9m3EtZdRbiBtIvJcvWjX6y4BtMOFftXALRFJ0I8j0CyYW9v1Qf0xSvkm%2f0xC3PXVGI4r9WfLYSJZ7%2bMXgsjK1Bgz9moQJ2QKZ%2fsxCk4Jb3GzD7vYt4",
-      "status": "failed",
-      "fetched_at": "2026-12-08T23:17:26+00:00",
-      "error": "<urlopen error timed out>",
+      "status": "oversized",
+      "fetched_at": "2026-12-10T02:36:15+00:00",
+      "error": "file too large (streamed bytes: 315170476 > 52428800 bytes)",
       "source": "wayback-cdx"
     },
     {
@@ -12458,7 +12452,7 @@
     {
       "url": "https://www.casperwy.gov/robots.txt/Default.aspx",
       "status": "failed",
-      "fetched_at": "2026-12-08T23:15:04+00:00",
+      "fetched_at": "2026-12-10T02:36:21+00:00",
       "error": "[Errno 17] File exists: 'documents/robots.txt'",
       "source": "wayback-cdx"
     }

@@ -6,19 +6,19 @@ Generated from [casperwy.gov](https://www.casperwy.gov) via the site sitemaps an
 - **Sitemap `<loc>` entries:** 691
 - **Direct document `<loc>` entries in sitemaps:** 0
 - **Sitemap HTML pages queued:** 0
-- **HTML pages scanned (sweep total / this run / remaining):** 5 / 0 / 0
+- **HTML pages scanned (sweep total / this run / remaining):** 0 / 0 / 0
 - **Unique Casper documents discovered:** 1762
 - **Archived documents:** 11 (60,186,373 bytes / 57.40 MiB)
 - **Needs follow-up run to finish sweep:** no
-- **Archive run:** 2026-12-08T23:17:44+00:00
+- **Archive run:** 2026-12-10T02:36:21+00:00
 
 ## Summary
 
 | Status | Count |
 | --- | --- |
 | archived | 11 |
-| failed | 2 |
-| oversized | 1 |
+| failed | 1 |
+| oversized | 2 |
 | robots_refused | 1748 |
 
 ## Not archived
@@ -55,8 +55,8 @@ Generated from [casperwy.gov](https://www.casperwy.gov) via the site sitemaps an
   - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/CCPD%20Bylaws%2010.28.24.pdf
 - **robots_refused** — https://cms2.revize.com/revize/casperwy/Civil%20Service%20Commission%20Minutes/Civil%20Service%20Commission%20Minutes%20August%206,%202025.pdf
   - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Civil%20Service%20Commission%20Minutes/Civil%20Service%20Commission%20Minutes%20August%206,%202025.pdf
-- **failed** — https://www.casperwy.gov/common/pages/DownloadFileByUrl.aspx?key=q8wvIL13MxpByBgLCWf%2fq6gHfBDwagLt9ZLL%2fxE2cMPW3cf6j2vVz5uMjibUfqzOv%2bAf8Kqt1LSGUG1Gu8jJWPmfKrPgra3TI9av4lvKiShEd1PMPncbV77B2S6NBT9m3EtZdRbiBtIvJcvWjX6y4BtMOFftXALRFJ0I8j0CyYW9v1Qf0xSvkm%2f0xC3PXVGI4r9WfLYSJZ7%2bMXgsjK1Bgz9moQJ2QKZ%2fsxCk4Jb3GzD7vYt4
-  - reason: <urlopen error timed out>
+- **oversized** — https://www.casperwy.gov/common/pages/DownloadFileByUrl.aspx?key=q8wvIL13MxpByBgLCWf%2fq6gHfBDwagLt9ZLL%2fxE2cMPW3cf6j2vVz5uMjibUfqzOv%2bAf8Kqt1LSGUG1Gu8jJWPmfKrPgra3TI9av4lvKiShEd1PMPncbV77B2S6NBT9m3EtZdRbiBtIvJcvWjX6y4BtMOFftXALRFJ0I8j0CyYW9v1Qf0xSvkm%2f0xC3PXVGI4r9WfLYSJZ7%2bMXgsjK1Bgz9moQJ2QKZ%2fsxCk4Jb3GzD7vYt4
+  - reason: file too large (streamed bytes: 315170476 > 52428800 bytes)
 - **robots_refused** — https://cms2.revize.com/revize/casperwy/Community%20Development/Building%20Division/Annual%20Building%20Reports/2020%20Annual%20Building%20Report.pdf
   - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Community%20Development/Building%20Division/Annual%20Building%20Reports/2020%20Annual%20Building%20Report.pdf
 - **robots_refused** — https://cms2.revize.com/revize/casperwy/Community%20Development/Building%20Division/Annual%20Building%20Reports/Annual%20Building%20Report%202023.pdf?t=202602021229580

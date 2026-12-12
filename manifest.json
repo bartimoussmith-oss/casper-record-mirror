@@ -5,7 +5,7 @@
     "documents_page_url": "https://www.casperwy.gov/government/city_council/documents.php",
     "approved_redirect_prefix": "https://cms2.revize.com/revize/casperwy/"
   },
-  "generated_at": "2026-12-11T05:25:07+00:00",
+  "generated_at": "2026-12-12T05:15:37+00:00",
   "site_map": {
     "sitemaps_fetched": 0,
     "locs_total": 691,
@@ -26,7 +26,7 @@
     "max_new_documents": 0,
     "max_requests": 0,
     "max_run_bytes": 786432000,
-    "elapsed_seconds": 13.2,
+    "elapsed_seconds": 12.1,
     "requests_made": 1,
     "requeued_external_skipped": 0,
     "new_documents_archived": 0,
@@ -12452,7 +12452,7 @@
     {
       "url": "https://www.casperwy.gov/robots.txt/Default.aspx",
       "status": "failed",
-      "fetched_at": "2026-12-11T05:25:07+00:00",
+      "fetched_at": "2026-12-12T05:15:37+00:00",
       "error": "[Errno 17] File exists: 'documents/robots.txt'",
       "source": "wayback-cdx"
     }

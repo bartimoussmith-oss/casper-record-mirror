@@ -5,7 +5,7 @@
     "documents_page_url": "https://www.casperwy.gov/government/city_council/documents.php",
     "approved_redirect_prefix": "https://cms2.revize.com/revize/casperwy/"
   },
-  "generated_at": "2026-12-18T17:27:25+00:00",
+  "generated_at": "2026-12-19T16:36:58+00:00",
   "site_map": {
     "sitemaps_fetched": 0,
     "locs_total": 691,
@@ -15,7 +15,7 @@
     "html_pages_scanned_total": 0,
     "html_pages_scanned_this_run": 0,
     "html_pages_remaining": 0,
-    "documents_found": 1762,
+    "documents_found": 1763,
     "sitemap_errors": [],
     "page_scan_errors": []
   },
@@ -26,7 +26,7 @@
     "max_new_documents": 0,
     "max_requests": 0,
     "max_run_bytes": 786432000,
-    "elapsed_seconds": 29.1,
+    "elapsed_seconds": 19.0,
     "requests_made": 1,
     "requeued_external_skipped": 0,
     "new_documents_archived": 0,
@@ -44,7 +44,7 @@
     "archived": 11,
     "robots_refused": 1748,
     "oversized": 2,
-    "failed": 1
+    "failed": 2
   },
   "total_archived_bytes": 60186373,
   "documents": [
@@ -4709,6 +4709,13 @@
       "wayback_timestamp": "20261204021359",
       "wayback_url": "https://web.archive.org/web/20261204021359id_/https://cms2.revize.com/revize/casperwy/Documents/Government/City%20Council/Agendas%20and%20Minutes/2026/Agendas/12-01-26%20Regular%20Council%20Meeting%20Agenda.pdf",
       "cdx_digest": "A5FGKABVTXTZICALHN76OPNFOZ2KKKFW"
+    },
+    {
+      "url": "https://cms2.revize.com/revize/casperwy/Documents/Government/City%20Council/Agendas%20and%20Minutes/2026/Agendas/12-15-26%20Regular%20Council%20Meeting%20Agenda.pdf",
+      "status": "failed",
+      "fetched_at": "2026-12-19T16:36:52+00:00",
+      "error": "HTTP Error 503: Service Unavailable",
+      "source": "wayback-cdx"
     },
     {
       "url": "https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/2026/Agendas/2-17-2026 Regular Council Meeting Agenda.pdf?t=202602171050270",
@@ -12452,7 +12459,7 @@
     {
       "url": "https://www.casperwy.gov/robots.txt/Default.aspx",
       "status": "failed",
-      "fetched_at": "2026-12-18T17:27:25+00:00",
+      "fetched_at": "2026-12-19T16:36:58+00:00",
       "error": "[Errno 17] File exists: 'documents/robots.txt'",
       "source": "wayback-cdx"
     }

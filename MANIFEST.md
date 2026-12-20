@@ -10,16 +10,16 @@ Generated from [casperwy.gov](https://www.casperwy.gov) via the site sitemaps an
 - **Unique Casper documents discovered:** 1763
 - **Archived documents:** 11 (60,186,373 bytes / 57.40 MiB)
 - **Needs follow-up run to finish sweep:** no
-- **Archive run:** 2026-12-19T16:36:58+00:00
+- **Archive run:** 2026-12-20T16:54:54+00:00
 
 ## Summary
 
 | Status | Count |
 | --- | --- |
 | archived | 11 |
-| failed | 2 |
+| failed | 1 |
 | oversized | 2 |
-| robots_refused | 1748 |
+| robots_refused | 1749 |
 
 ## Not archived
 
@@ -1315,8 +1315,8 @@ Generated from [casperwy.gov](https://www.casperwy.gov) via the site sitemaps an
   - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/City%20Council/Agendas%20and%20Minutes/2026/Agendas/11-10-26%20Special%20Council%20Meeting%20Agenda.pdf?t=202611061404180
 - **robots_refused** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/2026/Agendas/11-17-26 Regular Council Meeting Agenda.pdf?t=202611171146560
   - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/City%20Council/Agendas%20and%20Minutes/2026/Agendas/11-17-26%20Regular%20Council%20Meeting%20Agenda.pdf?t=202611171146560
-- **failed** — https://cms2.revize.com/revize/casperwy/Documents/Government/City%20Council/Agendas%20and%20Minutes/2026/Agendas/12-15-26%20Regular%20Council%20Meeting%20Agenda.pdf
-  - reason: HTTP Error 503: Service Unavailable
+- **robots_refused** — https://cms2.revize.com/revize/casperwy/Documents/Government/City%20Council/Agendas%20and%20Minutes/2026/Agendas/12-15-26%20Regular%20Council%20Meeting%20Agenda.pdf
+  - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/City%20Council/Agendas%20and%20Minutes/2026/Agendas/12-15-26%20Regular%20Council%20Meeting%20Agenda.pdf
 - **robots_refused** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/2026/Agendas/2-17-2026 Regular Council Meeting Agenda.pdf?t=202602171050270
   - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/Documents/Government/City%20Council/Agendas%20and%20Minutes/2026/Agendas/2-17-2026%20Regular%20Council%20Meeting%20Agenda.pdf?t=202602171050270
 - **robots_refused** — https://www.casperwy.gov/Documents/Government/City Council/Agendas and Minutes/2026/Agendas/3-17-2026 Regular Council Meeting Agenda.pdf?t=202603131515220

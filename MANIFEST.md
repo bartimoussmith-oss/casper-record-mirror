@@ -10,7 +10,7 @@ Generated from [casperwy.gov](https://www.casperwy.gov) via the site sitemaps an
 - **Unique Casper documents discovered:** 1763
 - **Archived documents:** 11 (60,186,373 bytes / 57.40 MiB)
 - **Needs follow-up run to finish sweep:** no
-- **Archive run:** 2026-12-25T18:24:29+00:00
+- **Archive run:** 2026-12-26T17:25:06+00:00
 
 ## Summary
 

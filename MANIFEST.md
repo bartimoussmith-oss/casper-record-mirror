@@ -10,7 +10,7 @@ Generated from [casperwy.gov](https://www.casperwy.gov) via the site sitemaps an
 - **Unique Casper documents discovered:** 1763
 - **Archived documents:** 11 (60,186,373 bytes / 57.40 MiB)
 - **Needs follow-up run to finish sweep:** no
-- **Archive run:** 2026-12-27T17:50:31+00:00
+- **Archive run:** 2026-12-28T22:02:06+00:00
 
 ## Summary
 
@@ -3526,7 +3526,7 @@ Generated from [casperwy.gov](https://www.casperwy.gov) via the site sitemaps an
 - **robots_refused** — https://cms2.revize.com/revize/casperwy/RFP%20Washington%20Park%20%20Fort%20Caspar%20Recreation%20Area%20Master%20Plan%20Final.pdf?t=202608241520560
   - reason: disallowed by robots.txt: https://cms2.revize.com/revize/casperwy/RFP%20Washington%20Park%20%20Fort%20Caspar%20Recreation%20Area%20Master%20Plan%20Final.pdf?t=202608241520560
 - **failed** — https://www.casperwy.gov/robots.txt/Default.aspx
-  - reason: [Errno 17] File exists: 'documents/robots.txt'
+  - reason: <urlopen error [Errno 111] Connection refused>
 
 ## Documents
 
